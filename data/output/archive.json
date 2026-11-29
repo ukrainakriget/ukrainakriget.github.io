@@ -1,7 +1,85 @@
 {
-  "total_archived_events": 7571,
-  "last_archived_rotation": "2026-11-29T10:31:43.309711+00:00",
+  "total_archived_events": 7573,
+  "last_archived_rotation": "2026-11-29T11:01:54.549008+00:00",
   "events": [
+    {
+      "id": "evt-2026-11-28-985396",
+      "date": "2026-11-28",
+      "timestamp": "2026-11-28T12:54:00+02:00",
+      "title_sv": "Ryska styrkor attackerar järnvägsinfrastruktur i Zhytomyr-regionen, bränder bryter ut",
+      "title_en": "Russian forces attack railway infrastructure in Zhytomyr region, fires break out",
+      "summary_sv": "Ryska styrkor attackerade järnvägsinfrastruktur i Zhytomyr-regionen på kvällen den 27 november och satte i brand i administrativa byggnader i Korosten.",
+      "summary_en": "Russian forces attacked railway infrastructure in the Zhytomyr region on the evening of November 27, setting administrative buildings in Korosten on fire.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ukraina",
+        "ryssland",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4189538-russian-forces-attack-railway-infrastructure-in-zhytomyr-region-fires-break-out.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Infrastruktur",
+        "Ukraina"
+      ]
+    },
+    {
+      "id": "evt-2026-11-28-41b2f7",
+      "date": "2026-11-28",
+      "timestamp": "2026-11-28T12:45:00+02:00",
+      "title_sv": "Ryssland attackerar med 162 drönare, 74 av dem jetdrivna",
+      "title_en": "Russia strikes with 162 drones, 74 of them jet-powered",
+      "summary_sv": "Ryska trupper attackerade Ukraina över natten till den 28 november med 162 Shahed-attackdrönare, 74 av dem jetdrivna, samt Gerbera- och Parodiya-lockardrönare, sade flygvapnet i sin morgonrapport.",
+      "summary_en": "Russian troops attacked Ukraine overnight into Nov. 28 with 162 Shahed attack drones, 74 of them jet-powered, as well as Gerbera and Parodiya decoy drones, the Air Force said in its morning report.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "uk",
+        "ukraina",
+        "ryssland",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "strategiskt_mal",
+        "beskrivning_sv": "Strategiskt mål: Slå ut civil energiförsörjning och vinterberedskap.",
+        "beskrivning_en": "Strategic goal: Incapacitate civilian heating and electrical resilience ahead of winter."
+      },
+      "egenskaper_anfallsmal": "energiproduktion",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "The New Voice of Ukraine",
+      "kallurl": "https://english.nv.ua/nation/shahed-gerbera-drone-attack-ukrainian-air-force-downs-141-uavs-overnight-50663346.html",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Energi",
+        "Ukraina",
+        "Drönare"
+      ]
+    },
     {
       "id": "evt-2026-11-28-23400b",
       "date": "2026-11-28",
@@ -323,10 +401,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ukraina",
         "uk",
         "usa",
-        "eu"
+        "eu",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -346,8 +424,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Infrastruktur"
+        "Infrastruktur",
+        "Ukraina"
       ]
     },
     {
@@ -977,10 +1055,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
         "uk",
         "ryssland",
-        "usa"
+        "usa",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1127,11 +1205,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ukraina",
         "uk",
         "ryssland",
-        "eu",
-        "usa"
+        "ukraina",
+        "usa",
+        "eu"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1151,11 +1229,11 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
+        "Energi",
         "Kyjiv",
         "Drönare",
         "Robotanfall",
-        "Ukraina",
-        "Energi"
+        "Ukraina"
       ]
     },
     {
@@ -1513,10 +1591,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
         "uk",
         "ryssland",
-        "usa"
+        "usa",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
