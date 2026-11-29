@@ -1,7 +1,83 @@
 {
-  "total_archived_events": 7577,
-  "last_archived_rotation": "2026-11-29T12:02:44.562096+00:00",
+  "total_archived_events": 7579,
+  "last_archived_rotation": "2026-11-29T12:31:38.294862+00:00",
   "events": [
+    {
+      "id": "evt-2026-11-28-9b7baa",
+      "date": "2026-11-28",
+      "timestamp": "2026-11-28T14:21:00+02:00",
+      "title_sv": "Mer än 6 000 kunder förlorar ström efter rysk attack mot Odesas energiinfrastruktur",
+      "title_en": "More than 6,000 customers lose power after Russian strike on Odesa energy infrastructure",
+      "summary_sv": "Ryska styrkor träffade en DTEK Odesa Electric Grids energianläggning den 28 november. Mer än 6 000 kunder lämnades tillfälligt utan ström, sa Odesa oblasts guvernör Oleh Kiper, med hänvisning till företaget.",
+      "summary_en": "Russian forces struck a DTEK Odesa Electric Grids energy facility on Nov. 28. More than 6,000 customers were temporarily left without power, Odesa Oblast Governor Oleh Kiper said, citing the company.",
+      "location_name": "Odesa",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ryssland",
+        "ukraina",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "strategiskt_mal",
+        "beskrivning_sv": "Strategiskt mål: Slå ut civil energiförsörjning och vinterberedskap.",
+        "beskrivning_en": "Strategic goal: Incapacitate civilian heating and electrical resilience ahead of winter."
+      },
+      "egenskaper_anfallsmal": "energiproduktion",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "The New Voice of Ukraine",
+      "kallurl": "https://english.nv.ua/russian-war/russian-strike-leaves-over-6-000-dtek-customers-in-odesa-oblast-without-power-50663381.html",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Energi",
+        "Odesa",
+        "Ukraina"
+      ]
+    },
+    {
+      "id": "evt-2026-11-28-876be7",
+      "date": "2026-11-28",
+      "timestamp": "2026-11-28T14:08:00+02:00",
+      "title_sv": "Sex dagar lång sökoperation i Sloviansk avslutades, tio kroppar återfanns från spillror",
+      "title_en": "Six-day search operation in Sloviansk concludes, ten bodies recovered from rubble",
+      "summary_sv": "Nödräddningsinsatser har slutförts i Sloviansk efter en rysk flygattack den 22 november. Räddningspersonal hämtade kropparna av tio personer, inklusive ett barn, från spillrorna.",
+      "summary_en": "Emergency rescue operations have been completed in Sloviansk following a Russian airstrike on November 22. Rescuers recovered the bodies of ten people, including a child, from the rubble.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ryssland",
+        "ukraina",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4189556-sixday-search-operation-in-sloviansk-concludes-ten-bodies-recovered-from-rubble.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-11-28-c24243",
       "date": "2026-11-28",
@@ -557,9 +633,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ukraina",
-        "eu",
         "uk",
+        "eu",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -943,10 +1019,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
+        "ryssland",
         "ukraina",
-        "uk",
         "usa",
-        "ryssland"
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1211,10 +1287,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
         "ryssland",
-        "uk",
-        "usa"
+        "ukraina",
+        "usa",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1355,17 +1431,17 @@
       "timestamp": "2026-11-28T03:19:04+00:00",
       "title_sv": "Krigsbriefing i Ukraina: Zelenskyy kritiserar Trump för att ha kallat Putin för sin \"vän\"; Kyjiv använder ett nytt laservapen",
       "title_en": "Ukraine war briefing: Zelenskyy criticises Trump for calling Putin his ‘friend’; Kyiv deploys new laser weapon",
-      "summary_sv": "Den ukrainske ledaren liknar Putin vid Hitler; lasersystem fångar upp rysk drönare men inte redo för \"massutplacering\".",
+      "summary_sv": "Den ukrainske ledaren liknar Putin med Hitler; lasersystem fångar upp rysk drönare men inte redo för \"massutplacering\".",
       "summary_en": "Ukrainian leader likens Putin to Hitler; laser system intercepts Russian drone but not ready for ‘mass deployment’.",
       "location_name": "Kyjiv",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
+        "ryssland",
+        "uk",
         "usa",
         "eu",
-        "ukraina",
-        "uk",
-        "ryssland"
+        "ukraina"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1385,10 +1461,10 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Robotanfall",
-        "Kyjiv",
         "Energi",
+        "Kyjiv",
         "Drönare",
+        "Robotanfall",
         "Ukraina"
       ]
     },
