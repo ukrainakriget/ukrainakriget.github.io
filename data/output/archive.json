@@ -1,7 +1,89 @@
 {
-  "total_archived_events": 7580,
-  "last_archived_rotation": "2026-11-29T12:36:51.854934+00:00",
+  "total_archived_events": 7582,
+  "last_archived_rotation": "2026-11-29T13:02:10.567595+00:00",
   "events": [
+    {
+      "id": "evt-2026-11-28-2fba9e",
+      "date": "2026-11-28",
+      "timestamp": "2026-11-28T14:59:00+02:00",
+      "title_sv": "Drönare attackerar Kremenchuk, skadar industrianläggningar, bostadshus",
+      "title_en": "Drones attack Kremenchuk, damage industrial facility, residential buildings",
+      "summary_sv": "Ryska drönare har attackerat Kremenchuk i Poltava-regionen och skadat en industrianläggning, bostadshus och ett uthus.",
+      "summary_en": "Russian drones have attacked Kremenchuk in the Poltava region, damaging an industrial facility, residential buildings and an outbuilding.",
+      "location_name": "Poltava",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "usa",
+        "ryssland",
+        "uk",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "akta_syfte",
+        "beskrivning_sv": "Äkta syfte: Terrorisering och psykologisk utmattning av civilbefolkningen i urbana områden.",
+        "beskrivning_en": "Underlying purpose: Psychological attrition and terrorizing the civilian urban populace."
+      },
+      "egenskaper_anfallsmal": "helt_civila",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4189559-drones-attack-kremenchuk-damage-industrial-facility-residential-buildings.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Civila mål",
+        "Ukraina",
+        "Poltava",
+        "Drönare"
+      ]
+    },
+    {
+      "id": "evt-2026-11-28-7f3895",
+      "date": "2026-11-28",
+      "timestamp": "2026-11-28T14:49:00+02:00",
+      "title_sv": "Starshield hastighetsgränser för Ukraina orsakar stora drönarförluster och inställda operationer mot Ryssland",
+      "title_en": "Starshield speed limits for Ukraine cause heavy drone losses and canceled operations against Russia",
+      "summary_sv": "Hastighetsbegränsningar på Starlinks militära satellitkommunikationspaket, Starshield, har tvingat Ukrainas försvarsstyrkor att avbryta vissa operationer mot ryska trupper, rapporterade Kyjiv Independent den 27 november, med hänvisning till två ukrainska militärkällor.",
+      "summary_en": "Speed limits on the Starlink military satellite communications package, Starshield, have forced Ukraine's Defense Forces to cancel some operations against Russian troops, the Kyiv Independent reported on Nov. 27, citing two Ukrainian military sources.",
+      "location_name": "Kyjiv",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "ryssland",
+        "usa",
+        "ukraina",
+        "uk"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "The New Voice of Ukraine",
+      "kallurl": "https://english.nv.ua/nation/starlink-curbs-force-ukraine-to-cancel-missions-and-lose-drones-50663357.html",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Drönare",
+        "Kyjiv",
+        "Ukraina",
+        "Infrastruktur"
+      ]
+    },
     {
       "id": "evt-2026-11-28-ec14ce",
       "date": "2026-11-28",
@@ -673,9 +755,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
+        "eu",
         "usa",
         "uk",
-        "eu",
         "ukraina"
       ],
       "syfte": {
@@ -1059,10 +1141,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ryssland",
-        "ukraina",
         "usa",
-        "uk"
+        "ryssland",
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1327,8 +1409,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
         "usa",
+        "ryssland",
         "uk",
         "ukraina"
       ],
@@ -1471,17 +1553,17 @@
       "timestamp": "2026-11-28T03:19:04+00:00",
       "title_sv": "Krigsbriefing i Ukraina: Zelenskyy kritiserar Trump för att ha kallat Putin för sin \"vän\"; Kyjiv använder ett nytt laservapen",
       "title_en": "Ukraine war briefing: Zelenskyy criticises Trump for calling Putin his ‘friend’; Kyiv deploys new laser weapon",
-      "summary_sv": "Den ukrainske ledaren liknar Putin vid Hitler; lasersystem fångar upp rysk drönare men inte redo för \"massutplacering\".",
+      "summary_sv": "Den ukrainske ledaren liknar Putin med Hitler; lasersystem fångar upp rysk drönare men inte redo för \"massutplacering\".",
       "summary_en": "Ukrainian leader likens Putin to Hitler; laser system intercepts Russian drone but not ready for ‘mass deployment’.",
       "location_name": "Kyjiv",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
+        "ryssland",
         "uk",
-        "eu",
-        "usa",
         "ukraina",
-        "ryssland"
+        "usa",
+        "eu"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1501,11 +1583,11 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
+        "Kyjiv",
         "Energi",
         "Drönare",
-        "Ukraina",
-        "Kyjiv",
-        "Robotanfall"
+        "Robotanfall",
+        "Ukraina"
       ]
     },
     {
