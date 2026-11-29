@@ -1,7 +1,82 @@
 {
-  "total_archived_events": 7604,
-  "last_archived_rotation": "2026-11-29T18:31:49.254961+00:00",
+  "total_archived_events": 7606,
+  "last_archived_rotation": "2026-11-29T19:02:04.535294+00:00",
   "events": [
+    {
+      "id": "evt-2026-11-28-6e877d",
+      "date": "2026-11-28",
+      "timestamp": "2026-11-28T20:58:00+02:00",
+      "title_sv": "Rysk attack träffar spannmålslagringsanläggning i Odesa-regionen",
+      "title_en": "Russian strike hits grain storage facility in Odesa region",
+      "summary_sv": "På minnesdagen för Holodomors offer slog ryska trupper till en spannmålsdepå i Odesa-regionen, skadade byggnadens tak och förstörde större delen av skörden.",
+      "summary_en": "On the Day of Remembrance for the Victims of the Holodomor, Russian troops struck a grain depot in the Odesa region, damaging the building’s roof and destroying most of the harvest.",
+      "location_name": "Odesa",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ukraina",
+        "ryssland",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "operationellt_mal",
+        "beskrivning_sv": "Operationellt mål: Slå ut motståndarens drivmedels- och ammunitionsreserver.",
+        "beskrivning_en": "Operational goal: Sever adversary fuel stockpiles and munition supply chains."
+      },
+      "egenskaper_anfallsmal": "krigsmaterielproduktion",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4189638-russian-strike-hits-grain-storage-facility-in-odesa-region.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina",
+        "Odesa"
+      ]
+    },
+    {
+      "id": "evt-2026-11-28-65ae9f",
+      "date": "2026-11-28",
+      "timestamp": "2026-11-28T20:55:00+02:00",
+      "title_sv": "Zelenskyy signalerar ytterligare förändringar i Ukrainas militära ledning",
+      "title_en": "Zelenskyy signals further changes in Ukraine’s military leadership",
+      "summary_sv": "President Volodymyr Zelenskyy diskuterade personalförändringar i militären med biträdande chef för presidentens kansli Pavlo Palisa och tillkännagav nya utnämningar.",
+      "summary_en": "President Volodymyr Zelenskyy discussed personnel changes in the military with Deputy Head of the President’s Office Pavlo Palisa and announced new appointments.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "ukraina",
+        "uk",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "The New Voice of Ukraine",
+      "kallurl": "https://english.nv.ua/russian-war/military-personnel-changes-zelenskyy-announces-new-appointments-50663413.html",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-11-28-feca22",
       "date": "2026-11-28",
@@ -699,10 +774,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ryssland",
-        "ukraina",
-        "eu",
         "uk",
+        "ryssland",
+        "eu",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -897,10 +972,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "usa",
         "ryssland",
+        "uk",
         "ukraina",
-        "uk"
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1594,10 +1669,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "usa",
-        "eu",
+        "uk",
         "ukraina",
-        "uk"
+        "eu",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
