@@ -1,7 +1,45 @@
 {
-  "total_archived_events": 7582,
-  "last_archived_rotation": "2026-11-29T13:02:10.567595+00:00",
+  "total_archived_events": 7583,
+  "last_archived_rotation": "2026-11-29T13:18:38.334946+00:00",
   "events": [
+    {
+      "id": "evt-2026-11-28-fdd9c4",
+      "date": "2026-11-28",
+      "timestamp": "2026-11-28T15:14:00+02:00",
+      "title_sv": "Russia killed last remaining resident of Tiahynka in Kherson Oblast",
+      "title_en": "Russia killed last remaining resident of Tiahynka in Kherson Oblast",
+      "summary_sv": "The remains of the last resident of Tiahynka in Kherson Oblast were found. Russian troops killed the man, Mykola Yatsenko, head of the Tiahynka village military administration, told the local outlet MOST.",
+      "summary_en": "The remains of the last resident of Tiahynka in Kherson Oblast were found. Russian troops killed the man, Mykola Yatsenko, head of the Tiahynka village military administration, told the local outlet MOST.",
+      "location_name": "Cherson",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "ryssland",
+        "usa",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "The New Voice of Ukraine",
+      "kallurl": "https://english.nv.ua/russian-war/tiahynka-kherson-oblast-remains-of-village-s-last-resident-found-50663376.html",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina",
+        "Cherson"
+      ]
+    },
     {
       "id": "evt-2026-11-28-2fba9e",
       "date": "2026-11-28",
@@ -755,10 +793,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "eu",
-        "usa",
         "uk",
-        "ukraina"
+        "eu",
+        "ukraina",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1409,10 +1447,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "usa",
-        "ryssland",
         "uk",
-        "ukraina"
+        "ukraina",
+        "usa",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1553,17 +1591,17 @@
       "timestamp": "2026-11-28T03:19:04+00:00",
       "title_sv": "Krigsbriefing i Ukraina: Zelenskyy kritiserar Trump för att ha kallat Putin för sin \"vän\"; Kyjiv använder ett nytt laservapen",
       "title_en": "Ukraine war briefing: Zelenskyy criticises Trump for calling Putin his ‘friend’; Kyiv deploys new laser weapon",
-      "summary_sv": "Den ukrainske ledaren liknar Putin med Hitler; lasersystem fångar upp rysk drönare men inte redo för \"massutplacering\".",
+      "summary_sv": "Den ukrainske ledaren liknar Putin vid Hitler; lasersystem fångar upp rysk drönare men inte redo för \"massutplacering\".",
       "summary_en": "Ukrainian leader likens Putin to Hitler; laser system intercepts Russian drone but not ready for ‘mass deployment’.",
       "location_name": "Kyjiv",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
+        "ukraina",
+        "eu",
         "ryssland",
         "uk",
-        "ukraina",
-        "usa",
-        "eu"
+        "usa"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1583,9 +1621,9 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Kyjiv",
-        "Energi",
         "Drönare",
+        "Energi",
+        "Kyjiv",
         "Robotanfall",
         "Ukraina"
       ]
