@@ -1,7 +1,85 @@
 {
-  "total_archived_events": 7664,
-  "last_archived_rotation": "2026-11-30T12:03:09.114679+00:00",
+  "total_archived_events": 7666,
+  "last_archived_rotation": "2026-11-30T12:31:49.071064+00:00",
   "events": [
+    {
+      "id": "evt-2026-11-29-ba5669",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T14:18:00+02:00",
+      "title_sv": "Ukrainska styrkor träffade tre ryska bränslebilar i Bryansk-regionen, ammunitionsdepåer i ockuperade områden",
+      "title_en": "Ukrainian forces hit three Russian fuel trucks in Bryansk region, ammunition depots in occupied territories",
+      "summary_sv": "Ukrainas försvarsstyrkor körde på tre ryska bränslebilar i Rysslands Bryansk-region och ryska militära förrådsdepåer i de tillfälligt ockuperade områdena i Donetsk- och Luhansk-regionerna den 28 november och över natten till den 29 november.",
+      "summary_en": "Ukraine's Defense Forces struck three Russian fuel trucks in Russia's Bryansk region and Russian military supply depots in the temporarily occupied territories of the Donetsk and Luhansk regions on November 28 and overnight into November 29.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "ockuperade_ukraina",
+      "parter_intressenter": [
+        "usa",
+        "ryssland",
+        "ukraina",
+        "uk"
+      ],
+      "syfte": {
+        "kategori": "operationellt_mal",
+        "beskrivning_sv": "Operationellt mål: Slå ut motståndarens drivmedels- och ammunitionsreserver.",
+        "beskrivning_en": "Operational goal: Sever adversary fuel stockpiles and munition supply chains."
+      },
+      "egenskaper_anfallsmal": "krigsmaterielproduktion",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4189783-ukrainian-forces-hit-three-russian-fuel-trucks-in-bryansk-region-ammunition-depots-in-occupied-territories.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina"
+      ]
+    },
+    {
+      "id": "evt-2026-11-29-d20aaa",
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29T14:11:00+02:00",
+      "title_sv": "Ukraine’s military success in Benghazi raises international maritime law concerns — Politico",
+      "title_en": "Ukraine’s military success in Benghazi raises international maritime law concerns — Politico",
+      "summary_sv": "Ukraine’s naval drone attack on the Russian corvette Merkuriy at the Libyan port of Benghazi was a significant military success, but legal scholars believe it likely violated international law and Libya’s sovereignty, Politico foreign affairs columnist Jamie Dettmer wrote on Nov. 25.",
+      "summary_en": "Ukraine’s naval drone attack on the Russian corvette Merkuriy at the Libyan port of Benghazi was a significant military success, but legal scholars believe it likely violated international law and Libya’s sovereignty, Politico foreign affairs columnist Jamie Dettmer wrote on Nov. 25.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "uk",
+        "usa",
+        "ukraina",
+        "ryssland"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "The New Voice of Ukraine",
+      "kallurl": "https://english.nv.ua/nation/ukraine-s-naval-strike-on-russian-warship-in-libya-likely-violated-international-law-politico-50663531.html",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Drönare",
+        "Infrastruktur",
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-11-29-12dcdf",
       "date": "2026-11-29",
@@ -399,10 +477,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "uk",
-        "ukraina",
         "ryssland",
-        "usa"
+        "usa",
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -422,9 +500,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Kyjiv",
         "Ukraina",
-        "Energi"
+        "Energi",
+        "Kyjiv"
       ]
     },
     {
@@ -824,8 +902,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "uk",
-        "ukraina"
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -862,8 +940,8 @@
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
         "uk",
-        "ryssland",
         "eu",
+        "ryssland",
         "usa",
         "ukraina"
       ],
@@ -1362,10 +1440,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "uk",
-        "ukraina",
         "ryssland",
-        "usa"
+        "usa",
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1590,8 +1668,8 @@
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
         "uk",
-        "ryssland",
         "eu",
+        "ryssland",
         "usa",
         "ukraina"
       ],
@@ -1613,10 +1691,10 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Civila mål",
-        "Kyjiv",
+        "Drönare",
         "Ukraina",
-        "Drönare"
+        "Civila mål",
+        "Kyjiv"
       ]
     },
     {
