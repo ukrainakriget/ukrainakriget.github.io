@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-11-30T19:02:21.954450+00:00",
-  "total_active_events": 128,
+  "last_updated": "2026-11-30T19:32:59.714216+00:00",
+  "total_active_events": 127,
   "events": [
+    {
+      "id": "evt-2026-11-30-401725",
+      "date": "2026-11-30",
+      "timestamp": "2026-11-30T20:59:00+02:00",
+      "title_sv": "Meloni, Merz varnar för att krig i Ukraina sprider sig till andra regioner",
+      "title_en": "Meloni, Merz warn against war in Ukraine spreading to other regions",
+      "summary_sv": "Italiens premiärminister Giorgia Meloni och Tysklands förbundskansler Friedrich Merz har uppmanat till att förhindra att Rysslands krig mot Ukraina sprider sig till andra regioner.",
+      "summary_en": "Italian Prime Minister Giorgia Meloni and German Chancellor Friedrich Merz have called for preventing Russia's war against Ukraine from spreading to other regions.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "usa",
+        "ukraina",
+        "ryssland",
+        "uk"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-polytics/4190194-meloni-merz-warn-against-war-in-ukraine-spreading-to-other-regions.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": false,
+      "tags": [
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-11-30-ef84d8",
       "date": "2026-11-30",
@@ -14,9 +52,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
         "usa",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -51,9 +89,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
         "usa",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -73,8 +111,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Kupiansk",
-        "Ukraina"
+        "Ukraina",
+        "Kupiansk"
       ]
     },
     {
@@ -89,9 +127,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
         "usa",
         "ukraina",
+        "ryssland",
         "uk"
       ],
       "syfte": {
@@ -119,17 +157,17 @@
       "id": "evt-2026-11-30-3d272c",
       "date": "2026-11-30",
       "timestamp": "2026-11-30T19:37:00+02:00",
-      "title_sv": "Charkiv drabbades av 13 drönsattacker, sju personer skadades",
+      "title_sv": "Charkiv drabbats av 13 drönareattacker, sju personer skadades",
       "title_en": "Kharkiv hit by 13 drone strikes, seven people injured",
-      "summary_sv": "Ryska styrkor har genomfört 13 attacker på Charkiv sedan klockan 10:00 på måndagen, mestadels med hjälp av FPV-drönare samt UAV av Geran-typ. Antalet skadade i attackerna har stigit till sju.",
+      "summary_sv": "Ryska styrkor har genomfört 13 attacker mot Charkiv sedan klockan 10:00 på måndagen, mestadels med hjälp av FPV-drönare samt UAV av Geran-typ. Antalet skadade i attackerna har stigit till sju.",
       "summary_en": "Russian forces have carried out 13 strikes on Kharkiv since 10:00 on Monday, mostly using FPV drones as well as Geran-type UAVs. The number of people injured in the attacks has risen to seven.",
       "location_name": "Charkiv",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
         "usa",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -150,8 +188,8 @@
       "arkiverad": false,
       "tags": [
         "Drönare",
-        "Charkiv",
-        "Ukraina"
+        "Ukraina",
+        "Charkiv"
       ]
     },
     {
@@ -160,7 +198,7 @@
       "timestamp": "2026-11-30T19:10:00+02:00",
       "title_sv": "SBU förklarar Duka säkerhetsdetaljer, vägrar att avslöja sin tillgångsdeklaration",
       "title_en": "SBU explains Duka security detail, refuses to disclose his asset declaration",
-      "summary_sv": "Ukrainas SBU-säkerhetstjänst kommer inte att avslöja information om tillgångar och inkomster för generalmajor Serhii Duka, en misstänkt i Carthage-fallet, förrän krigstiden är slut, rapporterade utredningsbyrån Slidstvo.Info den 30 november, med hänvisning till ett svar på dess begäran. SBU avslöjade inte heller varför han hade säkerhet.",
+      "summary_sv": "Ukrainas SBU-säkerhetstjänst kommer inte att avslöja information om tillgångar och inkomster för generalmajor Serhii Duka, en misstänkt i Kartago-fallet, förrän krigstiden är slut, rapporterade utredande byrån Slidstvo.Info den 30 november, med hänvisning till ett svar på dess begäran. SBU avslöjade inte heller varför han hade säkerhet.",
       "summary_en": "Ukraine's SBU security service will not disclose information about the assets and income of Major General Serhii Duka, a suspect in the Carthage case, until wartime ends, investigative outlet Slidstvo.Info reported on Nov. 30, citing a response to its request. The SBU also did not disclose why he had security.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
@@ -188,8 +226,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
-        "Ukraina"
+        "Ukraina",
+        "Infrastruktur"
       ]
     },
     {
@@ -204,9 +242,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
         "usa",
         "ukraina",
+        "ryssland",
         "uk"
       ],
       "syfte": {
@@ -227,8 +265,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
-        "Ukraina"
+        "Ukraina",
+        "Infrastruktur"
       ]
     },
     {
@@ -243,9 +281,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
         "usa",
         "ukraina",
+        "ryssland",
         "uk"
       ],
       "syfte": {
@@ -266,8 +304,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
-        "Ukraina"
+        "Ukraina",
+        "Infrastruktur"
       ]
     },
     {
@@ -276,7 +314,7 @@
       "timestamp": "2026-11-30T18:45:00+02:00",
       "title_sv": "Ukraina inte inblandat i attacken mot Rheinmetall-anläggningen i Kuwait – UD",
       "title_en": "Ukraine not involved in attack on Rheinmetall facility in Kuwait – MFA",
-      "summary_sv": "Ukraina hade ingenting att göra med drönarattacken på en anläggning av tyska försvarsentreprenören Rheinmetall i Kuwait och avvisar kategoriskt alla grundlösa antydningar om dess inblandning.",
+      "summary_sv": "Ukraina hade ingenting att göra med drönarattacken mot en anläggning av tyska försvarsentreprenören Rheinmetall i Kuwait och avvisar kategoriskt alla grundlösa antydningar om dess inblandning.",
       "summary_en": "Ukraine had nothing to do with the drone attack on a facility of German defense contractor Rheinmetall in Kuwait and categorically rejects any baseless insinuations of its involvement.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
@@ -313,7 +351,7 @@
       "timestamp": "2026-11-30T18:30:00+02:00",
       "title_sv": "\"Akut säkerhetshot\": före detta åklagare Kravchenko vägrar parlamentarisk utfrågning, även online",
       "title_en": "‘Acute security threat’: ex-Prosecutor General Kravchenko refuses parliamentary hearing, even online",
-      "summary_sv": "Den tidigare ukrainske riksåklagaren Ruslan Kravchenko har vägrat att delta i en utfrågning av parlamentets tillfälliga utredningskommission, där hans advokater hänvisar till råd från österrikiska myndigheter angående ett säkerhetshot, sa kommissionsordföranden och lagstiftaren Oleksiy Honcharenko i sociala medier den 30 november.",
+      "summary_sv": "Den tidigare ukrainske åklagaren Ruslan Kravchenko har vägrat att delta i en utfrågning av parlamentets tillfälliga utredningskommission, där hans advokater hänvisar till råd från österrikiska myndigheter angående ett säkerhetshot, sa kommissionsordföranden och lagstiftaren Oleksiy Honcharenko i sociala medier den 30 november.",
       "summary_en": "Former Ukrainian Prosecutor General Ruslan Kravchenko has refused to participate in a hearing of parliament’s temporary investigative commission, with his lawyers citing advice from Austrian authorities over a security threat, commission chair and lawmaker Oleksiy Honcharenko said on social media on Nov. 30.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
@@ -348,9 +386,9 @@
       "id": "evt-2026-11-30-c0ef51",
       "date": "2026-11-30",
       "timestamp": "2026-11-30T18:23:00+02:00",
-      "title_sv": "Högsta justitierådet förlorar beslutförhet i januari då mandatperioden för åtta ledamöter löper ut",
+      "title_sv": "Högsta justitierådet förlorar beslutsmässighet i januari då mandatperioden för åtta ledamöter löper ut",
       "title_en": "High Council of Justice to lose quorum in January as terms of eight members expire",
-      "summary_sv": "Ukrainas Höga Justitieråd (HCJ) kommer att förlora sitt beslutförhet i januari nästa år eftersom mandatperioderna för åtta av dess medlemmar löper ut.",
+      "summary_sv": "Ukrainas Höga Justitieråd (HCJ) kommer att förlora sitt beslutförhet i januari nästa år då mandatperioderna för åtta av dess medlemmar löper ut.",
       "summary_en": "Ukraine’s High Council of Justice (HCJ) will lose its quorum in January next year as the terms of eight of its members expire.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
@@ -393,11 +431,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "eu",
-        "uk",
-        "usa",
         "ukraina",
-        "ryssland"
+        "usa",
+        "eu",
+        "ryssland",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -417,8 +455,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Kyjiv",
-        "Ukraina"
+        "Ukraina",
+        "Kyjiv"
       ]
     },
     {
@@ -454,8 +492,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
-        "Ukraina"
+        "Ukraina",
+        "Infrastruktur"
       ]
     },
     {
@@ -464,7 +502,7 @@
       "timestamp": "2026-11-30T18:05:00+02:00",
       "title_sv": "Ukrainas investeringsattraktionsindex sjunker till 2,24 av 5 under krigstidstryck",
       "title_en": "Ukraine’s Investment Attractiveness Index drops to 2.24 out of 5 amid wartime pressures",
-      "summary_sv": "Trots utmanande affärsförhållanden planerar 66 % av de tillfrågade företagen att fortsätta investera i Ukraina under kriget. Samtidigt föll Ukrainas investeringsattraktionsindex till 2,24 poäng av 5 2026, en minskning från 2,70 punkter 2025. Totalt 86 % av de tillfrågade företagsledningen anser att investeringsklimatet är ogynnsamt.",
+      "summary_sv": "Trots utmanande affärsförhållanden planerar 66 % av de tillfrågade företagen att fortsätta investera i Ukraina under kriget. Samtidigt föll Ukrainas investeringsattraktionsindex till 2,24 punkter av 5 2026, en minskning från 2,70 punkter 2025. Totalt 86 % av de tillfrågade företagsledningen anser att investeringsklimatet är ogynnsamt.",
       "summary_en": "Despite challenging business conditions, 66% of surveyed companies plan to continue investing in Ukraine during the war. At the same time, Ukraine's Investment Attractiveness Index fell to 2.24 points out of 5 in 2026, down from 2.70 points in 2025. A total of 86% of surveyed company executives consider the investment climate unfavorable.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
@@ -501,15 +539,15 @@
       "timestamp": "2026-11-30T18:00:00+02:00",
       "title_sv": "Rysk drönarattack mot Charkiv lämnar fem civila skadade",
       "title_en": "Russian drone attack on Kharkiv leaves five civilians injured",
-      "summary_sv": "Ryska styrkor har genomfört ytterligare en drönarattack mot Charkiv, vilket har lämnat fem personer skadade.",
+      "summary_sv": "Ryska styrkor har genomfört ytterligare en drönsattack mot Charkiv och lämnat fem personer skadade.",
       "summary_en": "Russian forces have carried out another drone strike on Kharkiv, leaving five people injured.",
       "location_name": "Charkiv",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
         "usa",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -530,9 +568,9 @@
       "arkiverad": false,
       "tags": [
         "Civila mål",
-        "Drönare",
+        "Ukraina",
         "Charkiv",
-        "Ukraina"
+        "Drönare"
       ]
     },
     {
@@ -547,9 +585,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
         "usa",
         "ukraina",
+        "ryssland",
         "uk"
       ],
       "syfte": {
@@ -585,9 +623,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
         "usa",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -607,8 +645,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Charkiv",
-        "Ukraina"
+        "Ukraina",
+        "Charkiv"
       ]
     },
     {
@@ -623,9 +661,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ryssland",
         "usa",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -660,9 +698,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
         "usa",
         "ukraina",
+        "ryssland",
         "uk"
       ],
       "syfte": {
@@ -683,8 +721,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Kupiansk",
-        "Ukraina"
+        "Ukraina",
+        "Kupiansk"
       ]
     },
     {
@@ -699,8 +737,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
+        "ryssland",
         "uk"
       ],
       "syfte": {
@@ -772,8 +810,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "eu",
         "usa",
+        "eu",
         "ukraina",
         "uk"
       ],
@@ -795,8 +833,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Kyjiv",
-        "Ukraina"
+        "Ukraina",
+        "Kyjiv"
       ]
     },
     {
@@ -848,9 +886,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "ryssland",
         "usa",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -871,8 +909,8 @@
       "arkiverad": false,
       "tags": [
         "Civila mål",
-        "Drönare",
-        "Ukraina"
+        "Ukraina",
+        "Drönare"
       ]
     },
     {
@@ -925,9 +963,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
         "usa",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -948,8 +986,8 @@
       "arkiverad": false,
       "tags": [
         "Drönare",
-        "Charkiv",
-        "Ukraina"
+        "Ukraina",
+        "Charkiv"
       ]
     },
     {
@@ -958,15 +996,15 @@
       "timestamp": "2026-11-30T16:38:00+02:00",
       "title_sv": "Estland stänger gränsen med Ryssland den 1 december utan undantag – inrikesminister",
       "title_en": "Estonia to close border with Russia on Dec. 1 with no exceptions – interior minister",
-      "summary_sv": "Estlands inrikesminister Igor Taro sa att inga undantag skulle göras för att korsa gränsen till Ryssland före stängningen av gränskontrollpunkterna mellan de två länderna, rapporterade Delfis nyhetsbyrå den 30 november.",
+      "summary_sv": "Estlands inrikesminister Igor Taro sa att inga undantag skulle göras för att korsa gränsen till Ryssland före stängningen av gränskontroller mellan de två länderna, rapporterade Delfi nyhetsbyrå den 30 november.",
       "summary_en": "Estonian Interior Minister Igor Taro said no exceptions would be made for crossing the border with Russia ahead of the closure of border checkpoints between the two countries, the Delfi news outlet reported on Nov. 30.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
-        "ryssland",
         "usa",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -986,8 +1024,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
-        "Ukraina"
+        "Ukraina",
+        "Infrastruktur"
       ]
     },
     {
@@ -1042,10 +1080,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ryssland",
-        "eu",
         "usa",
-        "ukraina"
+        "eu",
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "operationellt_mal",
@@ -1081,9 +1119,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
         "usa",
         "ukraina",
+        "ryssland",
         "uk"
       ],
       "syfte": {
@@ -1216,8 +1254,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
-        "Ukraina"
+        "Ukraina",
+        "Infrastruktur"
       ]
     },
     {
@@ -1419,10 +1457,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ryssland",
-        "eu",
         "usa",
-        "ukraina"
+        "eu",
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1458,12 +1496,12 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "eu",
-        "uk",
-        "usa",
-        "ukraina",
         "kina",
-        "ryssland"
+        "ukraina",
+        "usa",
+        "eu",
+        "ryssland",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1483,9 +1521,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
         "Drönare",
-        "Ukraina"
+        "Ukraina",
+        "Infrastruktur"
       ]
     },
     {
@@ -1500,9 +1538,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
         "usa",
         "ukraina",
+        "ryssland",
         "uk"
       ],
       "syfte": {
@@ -1579,9 +1617,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
         "usa",
         "ukraina",
+        "ryssland",
         "uk"
       ],
       "syfte": {
@@ -1602,8 +1640,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
-        "Ukraina"
+        "Ukraina",
+        "Infrastruktur"
       ]
     },
     {
@@ -1775,9 +1813,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
         "usa",
         "ukraina",
+        "ryssland",
         "uk"
       ],
       "syfte": {
@@ -1961,11 +1999,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "eu",
-        "uk",
-        "usa",
         "ukraina",
-        "ryssland"
+        "usa",
+        "eu",
+        "ryssland",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2000,11 +2038,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
-        "eu",
-        "uk",
-        "usa",
         "ukraina",
-        "ryssland"
+        "usa",
+        "eu",
+        "ryssland",
+        "uk"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -2025,9 +2063,9 @@
       "arkiverad": false,
       "tags": [
         "Odesa",
-        "Drönare",
         "Civila mål",
-        "Ukraina"
+        "Ukraina",
+        "Drönare"
       ]
     },
     {
@@ -2120,9 +2158,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
         "usa",
         "ukraina",
+        "ryssland",
         "uk"
       ],
       "syfte": {
@@ -2143,9 +2181,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
         "Drönare",
-        "Ukraina"
+        "Ukraina",
+        "Infrastruktur"
       ]
     },
     {
@@ -2160,9 +2198,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
         "usa",
         "ukraina",
+        "ryssland",
         "uk"
       ],
       "syfte": {
@@ -2183,9 +2221,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Kyjiv",
         "Robotanfall",
-        "Ukraina"
+        "Ukraina",
+        "Kyjiv"
       ]
     },
     {
@@ -2429,9 +2467,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
         "usa",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2451,8 +2489,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Drönare",
         "Robotanfall",
+        "Drönare",
         "Ukraina"
       ]
     },
@@ -2538,7 +2576,7 @@
       "id": "evt-2026-11-30-7d48c5",
       "date": "2026-11-30",
       "timestamp": "2026-11-30T12:26:47+00:00",
-      "title_sv": "Ukrainare är redo för tuffa reformer på vägen till EU. 74 % skulle stödja även impopulära sådana, visar undersökningen",
+      "title_sv": "Ukrainare är redo för tuffa reformer på vägen till EU. 74% skulle stödja även impopulära sådana, visar undersökningen",
       "title_en": "Ukrainians are ready for tough reforms on road to EU. 74% would back even unpopular ones, survey finds",
       "summary_sv": "Stödet tunnas ut till 57 % när reformer skulle krocka med ukrainarnas kulturella traditioner, och en tredjedel skulle då motsätta sig dem.",
       "summary_en": "Support thins to 57% when reforms would clash with Ukrainians' cultural traditions, and a third would then oppose them.",
@@ -2568,8 +2606,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
-        "Ukraina"
+        "Ukraina",
+        "Infrastruktur"
       ]
     },
     {
@@ -2605,10 +2643,10 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
         "Drönare",
+        "Ukraina",
         "Kyjiv",
-        "Ukraina"
+        "Infrastruktur"
       ]
     },
     {
@@ -2661,9 +2699,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
         "usa",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -4119,9 +4157,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ryssland",
         "usa",
         "ukraina",
+        "ryssland",
         "uk"
       ],
       "syfte": {
@@ -4859,83 +4897,6 @@
       "arkiverad": false,
       "tags": [
         "Dnipro",
-        "Civila mål",
-        "Ukraina"
-      ]
-    },
-    {
-      "id": "evt-2026-11-29-d0ec10",
-      "date": "2026-11-29",
-      "timestamp": "2026-11-29T21:28:00+02:00",
-      "title_sv": "Russian attack injures child, damages homes in Lviv community",
-      "title_en": "Russian attack injures child, damages homes in Lviv community",
-      "summary_sv": "A five-year-old boy was injured and homes were damaged in a Russian attack on the Lviv community.",
-      "summary_en": "A five-year-old boy was injured and homes were damaged in a Russian attack on the Lviv community.",
-      "location_name": "Lviv",
-      "tidshorisont": "dagligen",
-      "geografiskt_omrade": "resten_av_varlden",
-      "parter_intressenter": [
-        "ryssland",
-        "usa",
-        "ukraina"
-      ],
-      "syfte": {
-        "kategori": "taktiskt_mal",
-        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
-        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
-      },
-      "egenskaper_anfallsmal": "militara_resurser",
-      "niva_vetskap_sannolikhet": {
-        "procent": 95,
-        "niva": "hog",
-        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
-        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
-      },
-      "effekt_maluppfyllnad": "fullbordad",
-      "kalla": "Ukrinform",
-      "kallurl": "https://www.ukrinform.net/rubric-ato/4189869-russian-attack-injures-child-damages-homes-in-lviv-community.html",
-      "kallkategori": "Statlig nyhetsbyrå",
-      "arkiverad": false,
-      "tags": [
-        "Lviv",
-        "Ukraina"
-      ]
-    },
-    {
-      "id": "evt-2026-11-29-352c23",
-      "date": "2026-11-29",
-      "timestamp": "2026-11-29T21:16:00+02:00",
-      "title_sv": "Ukraina hämtar hem ytterligare 23 civila från ryskockuperade områden",
-      "title_en": "Ukraine brings home 23 more civilians from Russian-occupied territories",
-      "summary_sv": "Ytterligare 23 ukrainare återvände från tillfälligt ockuperade territorier, inklusive människor med allvarliga sjukdomar och begränsad rörlighet, sade det ukrainska parlamentets människorättskommissionär Dmytro Lubinets den 28 november.",
-      "summary_en": "Another 23 Ukrainians returned from temporarily occupied territories, including people with serious illnesses and limited mobility, Ukrainian Parliament Human Rights Commissioner Dmytro Lubinets said on Nov. 28.",
-      "location_name": "Ukraina (nationellt)",
-      "tidshorisont": "dagligen",
-      "geografiskt_omrade": "fria_ukraina",
-      "parter_intressenter": [
-        "ryssland",
-        "usa",
-        "uk",
-        "ukraina"
-      ],
-      "syfte": {
-        "kategori": "akta_syfte",
-        "beskrivning_sv": "Äkta syfte: Terrorisering och psykologisk utmattning av civilbefolkningen i urbana områden.",
-        "beskrivning_en": "Underlying purpose: Psychological attrition and terrorizing the civilian urban populace."
-      },
-      "egenskaper_anfallsmal": "helt_civila",
-      "niva_vetskap_sannolikhet": {
-        "procent": 95,
-        "niva": "hog",
-        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
-        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
-      },
-      "effekt_maluppfyllnad": "delvis",
-      "kalla": "The New Voice of Ukraine",
-      "kallurl": "https://english.nv.ua/life/lubinets-says-23-more-ukrainians-brought-back-from-occupied-territories-50663503.html",
-      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
-      "arkiverad": false,
-      "tags": [
         "Civila mål",
         "Ukraina"
       ]
