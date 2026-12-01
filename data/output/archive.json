@@ -1,7 +1,92 @@
 {
-  "total_archived_events": 7718,
-  "last_archived_rotation": "2026-12-01T05:11:06.938163+00:00",
+  "total_archived_events": 7720,
+  "last_archived_rotation": "2026-12-01T05:35:08.640312+00:00",
   "events": [
+    {
+      "id": "evt-2026-11-30-6fd9db",
+      "date": "2026-11-30",
+      "timestamp": "2026-11-30T07:28:00+02:00",
+      "title_sv": "More than 30 military surgeons and anesthesiologists complete NATO-standard training",
+      "title_en": "More than 30 military surgeons and anesthesiologists complete NATO-standard training",
+      "summary_sv": "More than 30 military surgeons and anesthesiologists have completed training in accordance with NATO international standards under the Trident program.",
+      "summary_en": "More than 30 military surgeons and anesthesiologists have completed training in accordance with NATO international standards under the Trident program.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "bekraftad",
+        "motivering_sv": "Bekräftad av 2 samstämmiga rapporter från Ukrinform samt räddningstjänsten DSNS.",
+        "motivering_en": "Confirmed by 2 corroborating reports from Ukrinform and official emergency services."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4189901-more-than-30-military-surgeons-and-anesthesiologists-complete-natostandard-training.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Infrastruktur",
+        "Ukraina"
+      ],
+      "relaterade_kallor": [
+        {
+          "kalla": "Ukrinform",
+          "titel": "More than 30 military surgeons and anesthesiologists complete NATO-standard training",
+          "url": "https://www.ukrinform.net/rubric-ato/4189901-more-than-30-military-surgeons-and-anesthesiologists-complete-natostandard-training.html"
+        },
+        {
+          "kalla": "Ukrinform",
+          "titel": "More than 30 military surgeons and anesthesiologists complete NATO-standard training",
+          "url": "https://www.ukrinform.net/rubric-society/4189901-more-than-30-military-surgeons-and-anesthesiologists-complete-natostandard-training.html"
+        }
+      ],
+      "cluster_count": 2
+    },
+    {
+      "id": "evt-2026-11-30-a2fe75",
+      "date": "2026-11-30",
+      "timestamp": "2026-11-30T07:28:00+02:00",
+      "title_sv": "Mer än 30 militärkirurger och narkosläkare genomför utbildning enligt NATO-standard",
+      "title_en": "More than 30 military surgeons and anesthesiologists complete NATO-standard training",
+      "summary_sv": "Mer än 30 militärkirurger och anestesiläkare har genomgått utbildning i enlighet med Natos internationella standarder under Trident-programmet.",
+      "summary_en": "More than 30 military surgeons and anesthesiologists have completed training in accordance with NATO international standards under the Trident program.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-society/4189901-more-than-30-military-surgeons-and-anesthesiologists-complete-natostandard-training.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina",
+        "Infrastruktur"
+      ]
+    },
     {
       "id": "evt-2026-11-30-eca75e",
       "date": "2026-11-30",
@@ -1232,9 +1317,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "eu",
         "ukraina",
-        "uk"
+        "uk",
+        "eu"
       ],
       "syfte": {
         "kategori": "operationellt_mal",
