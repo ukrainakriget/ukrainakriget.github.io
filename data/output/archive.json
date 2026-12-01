@@ -1,7 +1,45 @@
 {
-  "total_archived_events": 7713,
-  "last_archived_rotation": "2026-12-01T03:05:23.595528+00:00",
+  "total_archived_events": 7714,
+  "last_archived_rotation": "2026-12-01T03:35:22.093696+00:00",
   "events": [
+    {
+      "id": "evt-2026-11-30-4439d0",
+      "date": "2026-11-30",
+      "timestamp": "2026-11-30T05:30:00+02:00",
+      "title_sv": "Canada summons Russian ambassador over Russian missiles violating Polish airspace",
+      "title_en": "Canada summons Russian ambassador over Russian missiles violating Polish airspace",
+      "summary_sv": "Canada has summoned the Russian ambassador to the country’s foreign ministry to condemn the violation of Polish airspace by Russian missiles.",
+      "summary_en": "Canada has summoned the Russian ambassador to the country’s foreign ministry to condemn the violation of Polish airspace by Russian missiles.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "ukraina",
+        "usa",
+        "ryssland"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-polytics/4189865-canada-summons-russian-ambassador-over-russian-missiles-violating-polish-airspace.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Robotanfall",
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-11-30-5460c1",
       "date": "2026-11-30",
@@ -1046,9 +1084,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "eu",
         "ukraina",
-        "uk"
+        "uk",
+        "eu"
       ],
       "syfte": {
         "kategori": "operationellt_mal",
