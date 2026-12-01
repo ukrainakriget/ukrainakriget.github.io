@@ -1,22 +1,72 @@
 {
-  "last_updated": "2026-12-01T09:35:11.402871+00:00",
+  "last_updated": "2026-12-01T10:05:48.363574+00:00",
   "total_active_events": 143,
   "events": [
     {
-      "id": "evt-2026-12-01-058723",
+      "id": "evt-2026-12-01-eecc01",
       "date": "2026-12-01",
-      "timestamp": "2026-12-01T11:22:27+02:00",
-      "title_sv": "Five injured in Russian attacks on Kyiv",
-      "title_en": "Five injured in Russian attacks on Kyiv",
-      "summary_sv": "Five people have been injured in Russian strikes on Kyiv, the Kyiv City Military Administration (KCMA) said on Telegram, Ukrinform reports.",
-      "summary_en": "Five people have been injured in Russian strikes on Kyiv, the Kyiv City Military Administration (KCMA) said on Telegram, Ukrinform reports.",
+      "timestamp": "2026-12-01T11:52:15+02:00",
+      "title_sv": "Nine injured in Russian attacks on Kyiv",
+      "title_en": "Nine injured in Russian attacks on Kyiv",
+      "summary_sv": "Nine people have been injured in Russian strikes on Kyiv, the Kyiv City Military Administration (KCMA) said on Telegram, Ukrinform reports.",
+      "summary_en": "Nine people have been injured in Russian strikes on Kyiv, the Kyiv City Military Administration (KCMA) said on Telegram, Ukrinform reports.",
       "location_name": "Kyjiv",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
         "usa",
         "uk",
-        "ryssland",
+        "ukraina",
+        "ryssland"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "bekraftad",
+        "motivering_sv": "Bekräftad av 2 samstämmiga rapporter från Ukrinform samt räddningstjänsten DSNS.",
+        "motivering_en": "Confirmed by 2 corroborating reports from Ukrinform and official emergency services."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4190388-nine-injured-in-russian-attacks-on-kyiv.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": false,
+      "tags": [
+        "Infrastruktur",
+        "Kyjiv",
+        "Ukraina"
+      ],
+      "relaterade_kallor": [
+        {
+          "kalla": "Ukrinform",
+          "titel": "Nine injured in Russian attacks on Kyiv",
+          "url": "https://www.ukrinform.net/rubric-ato/4190388-nine-injured-in-russian-attacks-on-kyiv.html"
+        },
+        {
+          "kalla": "Ukrinform",
+          "titel": "Five injured in Russian attacks on Kyiv",
+          "url": "https://www.ukrinform.net/rubric-ato/4190372-five-injured-in-russian-attacks-on-kyiv.html"
+        }
+      ],
+      "cluster_count": 2
+    },
+    {
+      "id": "evt-2026-12-01-dddd1a",
+      "date": "2026-12-01",
+      "timestamp": "2026-12-01T11:39:00+02:00",
+      "title_sv": "Large fire at Hostomel animal shelter",
+      "title_en": "Large fire at Hostomel animal shelter",
+      "summary_sv": "A fire covering 1,000 square meters broke out at an animal shelter in Hostomel, Kyiv region.",
+      "summary_en": "A fire covering 1,000 square meters broke out at an animal shelter in Hostomel, Kyiv region.",
+      "location_name": "Kyjiv",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
         "ukraina"
       ],
       "syfte": {
@@ -31,14 +81,88 @@
         "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
         "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
       },
-      "effekt_maluppfyllnad": "fullbordad",
+      "effekt_maluppfyllnad": "delvis",
       "kalla": "Ukrinform",
-      "kallurl": "https://www.ukrinform.net/rubric-ato/4190372-five-injured-in-russian-attacks-on-kyiv.html",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4190381-large-fire-at-hostomel-animal-shelter.html",
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
         "Kyjiv",
+        "Infrastruktur",
+        "Ukraina"
+      ]
+    },
+    {
+      "id": "evt-2026-12-01-2c11d2",
+      "date": "2026-12-01",
+      "timestamp": "2026-12-01T11:39:00+02:00",
+      "title_sv": "Zelenskyy submits bill to parliament to establish Ukraine’s long-range forces command",
+      "title_en": "Zelenskyy submits bill to parliament to establish Ukraine’s long-range forces command",
+      "summary_sv": "Ukrainian President Volodymyr Zelenskyy submitted a bill to parliament to establish a Long-Range (Global) Impact Forces Command within Ukraine’s armed forces, according to the parliament’s website on Nov. 30.",
+      "summary_en": "Ukrainian President Volodymyr Zelenskyy submitted a bill to parliament to establish a Long-Range (Global) Impact Forces Command within Ukraine’s armed forces, according to the parliament’s website on Nov. 30.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ukraina",
+        "uk"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "The New Voice of Ukraine",
+      "kallurl": "https://english.nv.ua/nation/zelenskyy-proposes-creating-long-range-forces-command-50664053.html",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": false,
+      "tags": [
+        "Ukraina"
+      ]
+    },
+    {
+      "id": "evt-2026-12-01-786a86",
+      "date": "2026-12-01",
+      "timestamp": "2026-12-01T11:28:00+02:00",
+      "title_sv": "French tennis pro Adrian Mannarino defends playing in Russian exhibition tournament",
+      "title_en": "French tennis pro Adrian Mannarino defends playing in Russian exhibition tournament",
+      "summary_sv": "French tennis player Adrian Mannarino, ranked No. 59 by the ATP, defended his participation in the Northern Palmyra Trophies exhibition tournament in St. Petersburg, in an interview with Russian sports outlet Sport24.",
+      "summary_en": "French tennis player Adrian Mannarino, ranked No. 59 by the ATP, defended his participation in the Northern Palmyra Trophies exhibition tournament in St. Petersburg, in an interview with Russian sports outlet Sport24.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "usa",
+        "ukraina",
+        "ryssland"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "The New Voice of Ukraine",
+      "kallurl": "https://english.nv.ua/life/mannarino-defends-playing-in-unsanctioned-st-petersburg-tennis-exhibition-50664064.html",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": false,
+      "tags": [
+        "Infrastruktur",
         "Ukraina"
       ]
     },
@@ -56,8 +180,8 @@
       "parter_intressenter": [
         "usa",
         "uk",
-        "ryssland",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -77,8 +201,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
         "Kyjiv",
+        "Infrastruktur",
         "Drönare",
         "Ukraina"
       ]
@@ -86,7 +210,7 @@
     {
       "id": "evt-2026-12-01-902c77",
       "date": "2026-12-01",
-      "timestamp": "2026-12-01T11:12:42+02:00",
+      "timestamp": "2026-12-01T11:12:00+02:00",
       "title_sv": "Russian strike on logistics company in Pryluky sparks massive fire, injures two",
       "title_en": "Russian strike on logistics company in Pryluky sparks massive fire, injures two",
       "summary_sv": "Russian forces struck a logistics company in Pryluky, Chernihiv region, on Monday, injuring two people and sparking a massive fire that was extinguished only late in the evening.",
@@ -97,8 +221,8 @@
       "parter_intressenter": [
         "usa",
         "uk",
-        "ryssland",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -118,14 +242,14 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Tjernihiv",
-        "Ukraina"
+        "Ukraina",
+        "Tjernihiv"
       ]
     },
     {
       "id": "evt-2026-12-01-258d74",
       "date": "2026-12-01",
-      "timestamp": "2026-12-01T10:57:52+02:00",
+      "timestamp": "2026-12-01T10:57:00+02:00",
       "title_sv": "Russia plans combined attack on Ukraine using ballistic and cruise missiles, drones – Air Force",
       "title_en": "Russia plans combined attack on Ukraine using ballistic and cruise missiles, drones – Air Force",
       "summary_sv": "The Russian military is preparing a combined strike on Ukraine involving ballistic missiles, air- and ground-launched cruise missiles, and attack drones, the Ukrainian Air Force has warned.",
@@ -136,8 +260,8 @@
       "parter_intressenter": [
         "usa",
         "uk",
-        "ryssland",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -157,9 +281,9 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Robotanfall",
         "Drönare",
-        "Ukraina"
+        "Ukraina",
+        "Robotanfall"
       ]
     },
     {
@@ -176,8 +300,8 @@
       "parter_intressenter": [
         "usa",
         "uk",
-        "ryssland",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -197,8 +321,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
         "Kyjiv",
+        "Infrastruktur",
         "Ukraina"
       ]
     },
@@ -215,8 +339,8 @@
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
         "usa",
-        "uk",
-        "ukraina"
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -236,10 +360,10 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Robotanfall",
-        "Infrastruktur",
         "Kyjiv",
-        "Ukraina"
+        "Infrastruktur",
+        "Ukraina",
+        "Robotanfall"
       ]
     },
     {
@@ -254,10 +378,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "usa",
         "eu",
-        "uk",
-        "ukraina"
+        "usa",
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -294,8 +418,8 @@
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
         "usa",
-        "ryssland",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -316,14 +440,14 @@
       "arkiverad": false,
       "tags": [
         "Kyjiv",
-        "Energi",
-        "Ukraina"
+        "Ukraina",
+        "Energi"
       ]
     },
     {
       "id": "evt-2026-12-01-74d709",
       "date": "2026-12-01",
-      "timestamp": "2026-12-01T10:30:52+02:00",
+      "timestamp": "2026-12-01T10:30:00+02:00",
       "title_sv": "Zelensky submits bill to establish Ukraine’s long-range strike command",
       "title_en": "Zelensky submits bill to establish Ukraine’s long-range strike command",
       "summary_sv": "President Volodymyr Zelensky has submitted bill No. 16256 to the Verkhovna Rada, proposing the establishment of a Long-Range (Global) Strike Forces Command within the Armed Forces of Ukraine. The bill has been designated as urgent.",
@@ -332,8 +456,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "uk",
-        "ukraina"
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -368,10 +492,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "usa",
         "eu",
-        "ryssland",
-        "ukraina"
+        "usa",
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -409,8 +533,8 @@
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
         "usa",
-        "ryssland",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -430,8 +554,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
         "Kyjiv",
+        "Infrastruktur",
         "Ukraina"
       ]
     },
@@ -448,8 +572,8 @@
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
         "usa",
-        "uk",
-        "ukraina"
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -484,10 +608,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "usa",
         "eu",
-        "ryssland",
-        "ukraina"
+        "usa",
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -508,8 +632,8 @@
       "arkiverad": false,
       "tags": [
         "Zaporizjzja",
-        "Energi",
-        "Ukraina"
+        "Ukraina",
+        "Energi"
       ]
     },
     {
@@ -526,8 +650,8 @@
       "parter_intressenter": [
         "usa",
         "uk",
-        "ryssland",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -548,6 +672,85 @@
       "arkiverad": false,
       "tags": [
         "Infrastruktur",
+        "Ukraina"
+      ]
+    },
+    {
+      "id": "evt-2026-12-01-d39167",
+      "date": "2026-12-01",
+      "timestamp": "2026-12-01T09:55:20+00:00",
+      "title_sv": "Ukraina: Rekordstora ryska förluster i november – ryskt fartyg sänkt utanför Egypten – estniska gränsen till Ryssland nu stängd pga ryska attacker",
+      "title_en": "Ukraina: Rekordstora ryska förluster i november – ryskt fartyg sänkt utanför Egypten – estniska gränsen till Ryssland nu stängd pga ryska attacker",
+      "summary_sv": "Som väntat innebar november nya rekord för de ryska förlusterna med nästan 70 000 eliminerade ryssar. Ännu en rysk gunrunner ska sänkts utanför Egypten på väg till Suezkanalen med mål Indien, vilket skedde redan 11:e november men först rapporteras om nu. Estlands gräns mot Ryssland är nu stängd pga de ryska attackerna mot estnisk försvarsindustri.",
+      "summary_en": "Som väntat innebar november nya rekord för de ryska förlusterna med nästan 70 000 eliminerade ryssar. Ännu en rysk gunrunner ska sänkts utanför Egypten på väg till Suezkanalen med mål Indien, vilket skedde redan 11:e november men först rapporteras om nu. Estlands gräns mot Ryssland är nu stängd pga de ryska attackerna mot estnisk försvarsindustri.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "ryssland",
+      "parter_intressenter": [
+        "usa",
+        "uk",
+        "ukraina",
+        "ryssland"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Lars Wilderäng (Cornucopia.se)",
+      "kallurl": "https://cornucopia.se/2026/12/ukraina-rekordstora-ryska-forluster-i-november-ryskt-fartyg-sankt-utanfor-egypten-estniska-gransen-till-ryssland-nu-stangd-pga-ryska-attacker/",
+      "kallkategori": "Militäranalytiker & författare",
+      "arkiverad": false,
+      "tags": [
+        "Infrastruktur",
+        "Ukraina"
+      ]
+    },
+    {
+      "id": "evt-2026-12-01-aa7af6",
+      "date": "2026-12-01",
+      "timestamp": "2026-12-01T09:52:08+00:00",
+      "title_sv": "Estonia closes land border with Russia; explosions reported in Kyiv – Europe live",
+      "title_en": "Estonia closes land border with Russia; explosions reported in Kyiv – Europe live",
+      "summary_sv": "Kremlin promises ‘political and diplomatic measures’ against Estonia as border closes for six months The Reuters news agency has reported multiple explosions heard in the centre of Kyiv, with many residents taking shelter in the capital’s metro stations.At least nine people have been injured in Russian strikes on Kyiv so far today, and a...",
+      "summary_en": "Kremlin promises ‘political and diplomatic measures’ against Estonia as border closes for six months The Reuters news agency has reported multiple explosions heard in the centre of Kyiv, with many residents taking shelter in the capital’s metro stations.At least nine people have been injured in Russian strikes on Kyiv so far today, and a...",
+      "location_name": "Kyjiv",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "ukrainas_granser",
+      "parter_intressenter": [
+        "eu",
+        "usa",
+        "ukraina",
+        "ryssland"
+      ],
+      "syfte": {
+        "kategori": "akta_syfte",
+        "beskrivning_sv": "Äkta syfte: Terrorisering och psykologisk utmattning av civilbefolkningen i urbana områden.",
+        "beskrivning_en": "Underlying purpose: Psychological attrition and terrorizing the civilian urban populace."
+      },
+      "egenskaper_anfallsmal": "helt_civila",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "The Guardian (Ukraine)",
+      "kallurl": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
+      "kallkategori": "Internationellt nyhetsmedium",
+      "arkiverad": false,
+      "tags": [
+        "Kyjiv",
+        "Civila mål",
         "Ukraina"
       ]
     },
@@ -583,8 +786,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
         "Kyjiv",
+        "Infrastruktur",
         "Ukraina"
       ]
     },
@@ -601,8 +804,8 @@
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
         "usa",
-        "ryssland",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -622,9 +825,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Civila mål",
         "Zaporizjzja",
-        "Ukraina"
+        "Ukraina",
+        "Civila mål"
       ]
     },
     {
@@ -639,11 +842,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
-        "usa",
-        "ryssland",
-        "ukraina",
         "uk",
-        "eu"
+        "usa",
+        "eu",
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -663,8 +866,46 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
         "Polen",
+        "Infrastruktur",
+        "Ukraina"
+      ]
+    },
+    {
+      "id": "evt-2026-12-01-6d795d",
+      "date": "2026-12-01",
+      "timestamp": "2026-12-01T09:34:51+00:00",
+      "title_sv": "Russian cargo ship whose owner is sanctioned for arms runs likely sank off Egypt after a suspected drone and small-boat attack",
+      "title_en": "Russian cargo ship whose owner is sanctioned for arms runs likely sank off Egypt after a suspected drone and small-boat attack",
+      "summary_sv": "Security and maritime sources say small craft and drones likely attacked the ship, and no one has claimed responsibility since it went silent.",
+      "summary_en": "Security and maritime sources say small craft and drones likely attacked the ship, and no one has claimed responsibility since it went silent.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "usa",
+        "ukraina",
+        "ryssland"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Euromaidan Press",
+      "kallurl": "https://euromaidanpress.com/2026/12/01/russian-cargo-ship-whose-owner-is-sanctioned-for-arms-runs-likely-sank-off-egypt-after-a-suspected-drone-and-small-boat-attack/",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": false,
+      "tags": [
+        "Drönare",
         "Ukraina"
       ]
     },
@@ -681,8 +922,8 @@
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
         "usa",
-        "ryssland",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -702,8 +943,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Charkiv",
-        "Ukraina"
+        "Ukraina",
+        "Charkiv"
       ]
     },
     {
@@ -761,8 +1002,8 @@
       "parter_intressenter": [
         "usa",
         "uk",
-        "ryssland",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -797,8 +1038,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "uk",
-        "ukraina"
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -835,8 +1076,8 @@
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
         "usa",
-        "ryssland",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -856,9 +1097,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Odesa",
         "Infrastruktur",
-        "Ukraina"
+        "Ukraina",
+        "Odesa"
       ]
     },
     {
@@ -874,8 +1115,8 @@
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
         "usa",
-        "uk",
-        "ukraina"
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -911,8 +1152,8 @@
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
         "usa",
-        "ryssland",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -951,8 +1192,8 @@
       "parter_intressenter": [
         "usa",
         "uk",
-        "ryssland",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1025,11 +1266,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "usa",
-        "ryssland",
-        "ukraina",
         "uk",
-        "eu"
+        "usa",
+        "eu",
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1401,16 +1642,16 @@
       "id": "evt-2026-12-01-f6d87e",
       "date": "2026-12-01",
       "timestamp": "2026-12-01T05:02:26+00:00",
-      "title_sv": "Hypotetiskt förstaslag från Ryssland, 1 december 2026",
+      "title_sv": "Hypotetiskt förstaslag från Ryssland, 1 December 2026",
       "title_en": "Hypotetiskt förstaslag från Ryssland, 1 December 2026",
-      "summary_sv": "1 december 2026",
+      "summary_sv": "1 December 2026",
       "summary_en": "1 December 2026",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ryssland",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1437,17 +1678,17 @@
       "id": "evt-2026-12-01-1ffd7e",
       "date": "2026-12-01",
       "timestamp": "2026-12-01T05:01:33+00:00",
-      "title_sv": "Hyfotetisk första attack från Ryssland, 1 december 2026",
+      "title_sv": "Hyphotetic First Strike from Russia, 1st December 2026",
       "title_en": "Hyphotetic First Strike from Russia, 1st December 2026",
-      "summary_sv": "1 december 2026",
+      "summary_sv": "1st December 2026",
       "summary_en": "1st December 2026",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
+        "usa",
         "ukraina",
-        "usa"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1709,8 +1950,8 @@
       "parter_intressenter": [
         "usa",
         "uk",
-        "ryssland",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2053,10 +2294,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "usa",
         "eu",
-        "uk",
-        "ukraina"
+        "usa",
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2246,8 +2487,8 @@
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
         "usa",
-        "ryssland",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2855,11 +3096,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "usa",
-        "ryssland",
-        "ukraina",
         "uk",
-        "eu"
+        "usa",
+        "eu",
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -3504,10 +3745,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "usa",
         "eu",
-        "ryssland",
-        "ukraina"
+        "usa",
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "operationellt_mal",
@@ -3527,8 +3768,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Robotanfall",
-        "Ukraina"
+        "Ukraina",
+        "Robotanfall"
       ]
     },
     {
@@ -3920,12 +4161,12 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "usa",
-        "ryssland",
-        "ukraina",
         "kina",
         "uk",
-        "eu"
+        "usa",
+        "eu",
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -3964,8 +4205,8 @@
       "parter_intressenter": [
         "usa",
         "uk",
-        "ryssland",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -4043,8 +4284,8 @@
       "parter_intressenter": [
         "usa",
         "uk",
-        "ryssland",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -4239,8 +4480,8 @@
       "parter_intressenter": [
         "usa",
         "uk",
-        "ryssland",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -4313,8 +4554,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "uk",
-        "ukraina"
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -4423,11 +4664,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "usa",
-        "ryssland",
-        "ukraina",
         "uk",
-        "eu"
+        "usa",
+        "eu",
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -4462,11 +4703,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
-        "usa",
-        "ryssland",
-        "ukraina",
         "uk",
-        "eu"
+        "usa",
+        "eu",
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -4487,9 +4728,9 @@
       "arkiverad": false,
       "tags": [
         "Civila mål",
-        "Odesa",
         "Drönare",
-        "Ukraina"
+        "Ukraina",
+        "Odesa"
       ]
     },
     {
@@ -4584,8 +4825,8 @@
       "parter_intressenter": [
         "usa",
         "uk",
-        "ryssland",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -4624,8 +4865,8 @@
       "parter_intressenter": [
         "usa",
         "uk",
-        "ryssland",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -4645,9 +4886,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Robotanfall",
         "Kyjiv",
-        "Ukraina"
+        "Ukraina",
+        "Robotanfall"
       ]
     },
     {
@@ -4738,8 +4979,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "uk",
-        "ukraina"
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -4815,8 +5056,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "uk",
-        "ukraina"
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -5124,8 +5365,8 @@
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
         "usa",
-        "ryssland",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -5146,157 +5387,6 @@
       "arkiverad": false,
       "tags": [
         "Ukraina"
-      ]
-    },
-    {
-      "id": "evt-2026-11-30-7bb8e9",
-      "date": "2026-11-30",
-      "timestamp": "2026-11-30T11:55:00+02:00",
-      "title_sv": "Ryska styrkor attackerar högspänningsstationer i sex regioner – Koretskyi",
-      "title_en": "Russian forces attack high-voltage substations in six regions – Koretskyi",
-      "summary_sv": "Över natten den 30 november slog ryska styrkor högspänningstransformatorstationer i sex regioner, såväl som kritisk urban infrastruktur, bostadshus, sjukhus och företag.",
-      "summary_en": "Overnight on November 30, Russian forces struck high-voltage substations in six regions, as well as critical urban infrastructure, residential buildings, hospitals and businesses.",
-      "location_name": "Ukraina (nationellt)",
-      "tidshorisont": "dagligen",
-      "geografiskt_omrade": "fria_ukraina",
-      "parter_intressenter": [
-        "ukraina",
-        "ryssland",
-        "usa"
-      ],
-      "syfte": {
-        "kategori": "akta_syfte",
-        "beskrivning_sv": "Äkta syfte: Terrorisering och psykologisk utmattning av civilbefolkningen i urbana områden.",
-        "beskrivning_en": "Underlying purpose: Psychological attrition and terrorizing the civilian urban populace."
-      },
-      "egenskaper_anfallsmal": "helt_civila",
-      "niva_vetskap_sannolikhet": {
-        "procent": 95,
-        "niva": "hog",
-        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
-        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
-      },
-      "effekt_maluppfyllnad": "fullbordad",
-      "kalla": "Ukrinform",
-      "kallurl": "https://www.ukrinform.net/rubric-ato/4189984-russian-forces-attack-highvoltage-substations-in-six-regions-koretskyi.html",
-      "kallkategori": "Statlig nyhetsbyrå",
-      "arkiverad": false,
-      "tags": [
-        "Ukraina",
-        "Civila mål"
-      ]
-    },
-    {
-      "id": "evt-2026-11-30-fe9587",
-      "date": "2026-11-30",
-      "timestamp": "2026-11-30T11:48:00+02:00",
-      "title_sv": "Skelia troops liberate Filia and nearby areas in Dnipropetrovsk Oblast",
-      "title_en": "Skelia troops liberate Filia and nearby areas in Dnipropetrovsk Oblast",
-      "summary_sv": "Troops from the 425th Separate Assault Regiment Skelia liberated the village of Filia and nearby areas in Dnipropetrovsk Oblast, the 1st Azov Corps of Ukraine’s National Guard said on Nov. 30.",
-      "summary_en": "Troops from the 425th Separate Assault Regiment Skelia liberated the village of Filia and nearby areas in Dnipropetrovsk Oblast, the 1st Azov Corps of Ukraine’s National Guard said on Nov. 30.",
-      "location_name": "Dnipro",
-      "tidshorisont": "dagligen",
-      "geografiskt_omrade": "fria_ukraina",
-      "parter_intressenter": [
-        "ukraina",
-        "uk"
-      ],
-      "syfte": {
-        "kategori": "strategiskt_mal",
-        "beskrivning_sv": "Strategiskt mål: Konsolidera internationella allianser och försvarssamarbete.",
-        "beskrivning_en": "Strategic goal: Consolidate international alliances and security agreements."
-      },
-      "egenskaper_anfallsmal": "diplomatiskt_politiskt",
-      "niva_vetskap_sannolikhet": {
-        "procent": 95,
-        "niva": "hog",
-        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
-        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
-      },
-      "effekt_maluppfyllnad": "fullbordad",
-      "kalla": "The New Voice of Ukraine",
-      "kallurl": "https://english.nv.ua/russian-war/skelia-frees-key-dnipropetrovsk-oblast-village-near-novopavlivka-50663711.html",
-      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
-      "arkiverad": false,
-      "tags": [
-        "Dnipro",
-        "Ukraina"
-      ]
-    },
-    {
-      "id": "evt-2026-11-30-db6951",
-      "date": "2026-11-30",
-      "timestamp": "2026-11-30T11:48:00+02:00",
-      "title_sv": "Skelia-trupper befriar Filia och närliggande områden i Dnipropetrovsk oblast - video",
-      "title_en": "Skelia troops liberate Filia and nearby areas in Dnipropetrovsk Oblast - video",
-      "summary_sv": "Trupper från 425:e separata överfallsregementet Skelia befriade byn Filia och närliggande områden i Dnipropetrovsk oblast, sade 1:a Azovkåren i Ukrainas nationalgarde den 30 november.",
-      "summary_en": "Troops from the 425th Separate Assault Regiment Skelia liberated the village of Filia and nearby areas in Dnipropetrovsk Oblast, the 1st Azov Corps of Ukraine’s National Guard said on Nov. 30.",
-      "location_name": "Dnipro",
-      "tidshorisont": "dagligen",
-      "geografiskt_omrade": "fria_ukraina",
-      "parter_intressenter": [
-        "ukraina",
-        "uk"
-      ],
-      "syfte": {
-        "kategori": "strategiskt_mal",
-        "beskrivning_sv": "Strategiskt mål: Konsolidera internationella allianser och försvarssamarbete.",
-        "beskrivning_en": "Strategic goal: Consolidate international alliances and security agreements."
-      },
-      "egenskaper_anfallsmal": "diplomatiskt_politiskt",
-      "niva_vetskap_sannolikhet": {
-        "procent": 95,
-        "niva": "hog",
-        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
-        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
-      },
-      "effekt_maluppfyllnad": "fullbordad",
-      "kalla": "The New Voice of Ukraine",
-      "kallurl": "https://english.nv.ua/russian-war/skelia-frees-key-dnipropetrovsk-oblast-village-near-novopavlivka-50663711.html",
-      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
-      "arkiverad": false,
-      "tags": [
-        "Dnipro",
-        "Ukraina"
-      ]
-    },
-    {
-      "id": "evt-2026-11-30-cc3cbe",
-      "date": "2026-11-30",
-      "timestamp": "2026-11-30T11:43:00+02:00",
-      "title_sv": "Hur integrationen av en veteranbrigad stärker Ukrainas 3:e armékår nära Lyman",
-      "title_en": "How integrating a veteran brigade is strengthening Ukraine’s 3rd Army Corps near Lyman",
-      "summary_sv": "Ukrainas 3:e armékår, som kämpar nära Lyman, har formellt integrerat veteranen 66:e separata mekaniserade brigaden i sina led – ett drag som befälhavare sa till NV ökar brigadens tillgång till drönare, utbildning och modern slagfältsledning samtidigt som de stärker kårens grepp om sektorn.",
-      "summary_en": "Ukraine’s 3rd Army Corps, fighting near Lyman, has formally integrated the veteran 66th Separate Mechanized Brigade into its ranks – a move commanders told NV boosts the brigade's access to drones, training, and modern battlefield management while strengthening the corps' hold on the sector.",
-      "location_name": "Lyman-sektorn",
-      "tidshorisont": "dagligen",
-      "geografiskt_omrade": "fria_ukraina",
-      "parter_intressenter": [
-        "ukraina",
-        "uk"
-      ],
-      "syfte": {
-        "kategori": "taktiskt_mal",
-        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
-        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
-      },
-      "egenskaper_anfallsmal": "civil_infrastruktur",
-      "niva_vetskap_sannolikhet": {
-        "procent": 95,
-        "niva": "hog",
-        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
-        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
-      },
-      "effekt_maluppfyllnad": "delvis",
-      "kalla": "The New Voice of Ukraine",
-      "kallurl": "https://english.nv.ua/nation/better-drones-faster-decisions-how-joining-the-3rd-army-corps-transformed-a-veteran-brigade-50663705.html",
-      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
-      "arkiverad": false,
-      "tags": [
-        "Lyman",
-        "Drönare",
-        "Ukraina",
-        "Infrastruktur"
       ]
     },
     {
@@ -5413,92 +5503,6 @@
       "tags": [
         "Ukraina",
         "Kyjiv"
-      ]
-    },
-    {
-      "id": "evt-2026-11-30-e7e1bc",
-      "date": "2026-11-30",
-      "timestamp": "2026-11-30T09:57:16+00:00",
-      "title_sv": "Ukraina: Ukrains motoffensiv befriade byn i Dnipropetovsk, en kvar – näst blodigaste dagen för Ryssland under kriget",
-      "title_en": "Ukraina: Ukrains motoffensiv befriade byn i Dnipropetovsk, en kvar – näst blodigaste dagen för Ryssland under kriget",
-      "summary_sv": "Den ukrainska motoffensiven i Dnipropetrovsk befriade den näst sista byn som ryssarna fortfarande håller i Dnipropetrovskregionen. Samtidigt var gårdagen den näst blodigaste dagen för ryssarna under kriget.",
-      "summary_en": "Den ukrainska motoffensiven i Dnipropetrovsk befriade den näst sista byn som ryssarna fortfarande håller i Dnipropetrovskregionen. Samtidigt var gårdagen den näst blodigaste dagen för ryssarna under kriget.",
-      "location_name": "Dnipro",
-      "tidshorisont": "dagligen",
-      "geografiskt_omrade": "ryssland",
-      "parter_intressenter": [
-        "uk",
-        "ryssland",
-        "ukraina"
-      ],
-      "syfte": {
-        "kategori": "taktiskt_mal",
-        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
-        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
-      },
-      "egenskaper_anfallsmal": "militara_resurser",
-      "niva_vetskap_sannolikhet": {
-        "procent": 95,
-        "niva": "bekraftad",
-        "motivering_sv": "Bekräftad av 2 samstämmiga rapporter från Lars Wilderäng (Cornucopia.se) samt räddningstjänsten DSNS.",
-        "motivering_en": "Confirmed by 2 corroborating reports from Lars Wilderäng (Cornucopia.se) and official emergency services."
-      },
-      "effekt_maluppfyllnad": "fullbordad",
-      "kalla": "Lars Wilderäng (Cornucopia.se)",
-      "kallurl": "https://cornucopia.se/2026/11/ukraina-ukrains-motoffensiv-befriade-byn-i-dnipropetovsk-en-kvar-nast-blodigaste-dagen-for-ryssland-under-kriget/",
-      "kallkategori": "Militäranalytiker & författare",
-      "arkiverad": false,
-      "tags": [
-        "Dnipro",
-        "Ukraina"
-      ],
-      "relaterade_kallor": [
-        {
-          "kalla": "Lars Wilderäng (Cornucopia.se)",
-          "titel": "Ukraina: Ukrains motoffensiv befriade byn i Dnipropetovsk, en kvar – näst blodigaste dagen för Ryssland under kriget",
-          "url": "https://cornucopia.se/2026/11/ukraina-ukrains-motoffensiv-befriade-byn-i-dnipropetovsk-en-kvar-nast-blodigaste-dagen-for-ryssland-under-kriget/"
-        }
-      ],
-      "cluster_count": 2
-    },
-    {
-      "id": "evt-2026-11-30-bad4b6",
-      "date": "2026-11-30",
-      "timestamp": "2026-11-30T09:54:41+00:00",
-      "title_sv": "Ukraina sköt ned 77 procent av Rysslands jetplan Shaheds på en vecka, säger generalstaben",
-      "title_en": "Ukraine shot down 77% of Russia’s jet Shaheds in a week, General Staff says",
-      "summary_sv": "Ukraina sköt ned 77 % av Jet Shaheds och neutraliserade 91 % av andra ryska drönare. Enligt EP:s räkning sköts inte 255 jets ner, mot ungefär 70 andra som inte neutraliserades.",
-      "summary_en": "Ukraine shot down 77% of jet Shaheds and neutralized 91% of other Russian drones. By EP's count, 255 jets were not shot down, against roughly 70 others not neutralized.",
-      "location_name": "Ukraina (nationellt)",
-      "tidshorisont": "dagligen",
-      "geografiskt_omrade": "eu_ees",
-      "parter_intressenter": [
-        "usa",
-        "ryssland",
-        "uk",
-        "eu",
-        "ukraina"
-      ],
-      "syfte": {
-        "kategori": "taktiskt_mal",
-        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
-        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
-      },
-      "egenskaper_anfallsmal": "militara_resurser",
-      "niva_vetskap_sannolikhet": {
-        "procent": 95,
-        "niva": "hog",
-        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
-        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
-      },
-      "effekt_maluppfyllnad": "avvardad",
-      "kalla": "Euromaidan Press",
-      "kallurl": "https://euromaidanpress.com/2026/11/30/ukraine-shot-down-77-of-russias-jet-shaheds-in-a-week-general-staff-says/",
-      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
-      "arkiverad": false,
-      "tags": [
-        "Drönare",
-        "Ukraina"
       ]
     }
   ],
