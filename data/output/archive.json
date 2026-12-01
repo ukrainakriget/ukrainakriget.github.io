@@ -1,7 +1,85 @@
 {
-  "total_archived_events": 7729,
-  "last_archived_rotation": "2026-12-01T07:02:04.356842+00:00",
+  "total_archived_events": 7731,
+  "last_archived_rotation": "2026-12-01T07:35:01.065002+00:00",
   "events": [
+    {
+      "id": "evt-2026-11-30-1836e8",
+      "date": "2026-11-30",
+      "timestamp": "2026-11-30T09:27:00+02:00",
+      "title_sv": "Krigsuppdatering: 145 sammandrabbningar på frontlinjen under det senaste dygnet, tyngsta striderna i Pokrovsk-sektorn",
+      "title_en": "War update: 145 clashes on front line over past day, heaviest fighting in Pokrovsk sector",
+      "summary_sv": "Totalt 145 stridsinsatser mellan Ukrainas försvarsstyrkor och ryska inkräktare registrerades längs frontlinjen den 29 november.",
+      "summary_en": "A total of 145 combat engagements between Ukraine's Defense Forces and Russian invaders were recorded along the front line on November 29.",
+      "location_name": "Pokrovsk-sektorn",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "uk",
+        "ryssland",
+        "ukraina",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4189934-war-update-145-clashes-on-front-line-over-past-day-heaviest-fighting-in-pokrovsk-sector.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Pokrovsk",
+        "Ukraina"
+      ]
+    },
+    {
+      "id": "evt-2026-11-30-801555",
+      "date": "2026-11-30",
+      "timestamp": "2026-11-30T09:03:00+02:00",
+      "title_sv": "Nästan 60 ryska attacker slår mot Sumy-regionen på 24 timmar, civila skadades",
+      "title_en": "Nearly 60 Russian attacks pound Sumy region in 24 hours, civilians injured",
+      "summary_sv": "Ryska styrkor inledde nästan 60 attacker mot 24 bosättningar i 17 samhällen i Sumy-regionen mellan morgonen den 29 november och morgonen den 30 november, vilket lämnade flera personer skadade.",
+      "summary_en": "Russian forces launched nearly 60 attacks on 24 settlements in 17 communities across the Sumy region between the morning of November 29 and the morning of November 30, leaving several people injured.",
+      "location_name": "Sumy",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "usa",
+        "ukraina",
+        "ryssland"
+      ],
+      "syfte": {
+        "kategori": "akta_syfte",
+        "beskrivning_sv": "Äkta syfte: Terrorisering och psykologisk utmattning av civilbefolkningen i urbana områden.",
+        "beskrivning_en": "Underlying purpose: Psychological attrition and terrorizing the civilian urban populace."
+      },
+      "egenskaper_anfallsmal": "helt_civila",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4189915-nearly-60-russian-attacks-pound-sumy-region-in-24-hours-civilians-injured.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina",
+        "Civila mål",
+        "Sumy"
+      ]
+    },
     {
       "id": "evt-2026-11-30-35e0f4",
       "date": "2026-11-30",
@@ -440,18 +518,18 @@
       "id": "evt-2026-11-30-0362fb",
       "date": "2026-11-30",
       "timestamp": "2026-11-30T06:53:21+00:00",
-      "title_sv": "Ukraina krigsgenomgång: Ryska attacker dödar fem när tonåring rycktes levande från spillrorna",
+      "title_sv": "Ukraine war briefing: Russian attacks kill five as teenager pulled alive from rubble",
       "title_en": "Ukraine war briefing: Russian attacks kill five as teenager pulled alive from rubble",
-      "summary_sv": "Flicka räddad i Zaporizjzja efter flygattack dödade hennes mamma, säger guvernör; Zelenskyy säger att Moskva utnyttjar den kommande vintern.",
+      "summary_sv": "Girl rescued in Zaporizjzja after aerial strike kills her mother, says governor; Zelenskyy says Moscow taking advantage of coming winter.",
       "summary_en": "Girl rescued in Zaporizhzhia after aerial strike kills her mother, says governor; Zelenskyy says Moscow taking advantage of coming winter.",
       "location_name": "Zaporizjzja",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "usa",
-        "ryssland",
         "ukraina",
-        "uk"
+        "usa",
+        "uk",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -471,8 +549,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Zaporizjzja",
-        "Ukraina"
+        "Ukraina",
+        "Zaporizjzja"
       ]
     },
     {
