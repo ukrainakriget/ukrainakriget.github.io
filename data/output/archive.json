@@ -1,7 +1,46 @@
 {
-  "total_archived_events": 7974,
-  "last_archived_rotation": "2026-12-02T19:36:06.508820+00:00",
+  "total_archived_events": 7976,
+  "last_archived_rotation": "2026-12-02T20:06:22.242734+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-01-ae1ea0",
+      "date": "2026-12-01",
+      "timestamp": "2026-12-01T21:58:00+02:00",
+      "title_sv": "Zelenskij beordrar eskalering av attackerna mot Ryssland",
+      "title_en": "Zelensky orders escalation of strikes against Russia",
+      "summary_sv": "Den ukrainska militären har fått order om att inleda en vedergällningsattack som svar på ryska missilattacker.",
+      "summary_en": "The Ukrainian military has been ordered to launch a retaliatory strike in response to Russian missile attacks.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "ryssland",
+        "uk",
+        "ukraina",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4190647-zelensky-orders-escalation-of-strikes-against-russia.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina",
+        "Robotanfall"
+      ]
+    },
     {
       "id": "evt-2026-12-01-0b9df4",
       "date": "2026-12-01",
@@ -266,6 +305,46 @@
       ]
     },
     {
+      "id": "evt-2026-12-01-ebc4e5",
+      "date": "2026-12-01",
+      "timestamp": "2026-12-01T19:56:55+00:00",
+      "title_sv": "Europe’s top human rights court rules Russia tried to erase Ukrainian identity of 10 children from Crimea. Moscow must reveal their fate and pay each €20,000",
+      "title_en": "Europe’s top human rights court rules Russia tried to erase Ukrainian identity of 10 children from Crimea. Moscow must reveal their fate and pay each €20,000",
+      "summary_sv": "The European Court of Human Rights (ECHR) has established Russia's legal responsibility for unlawfully holding and hiding ten&#8230;",
+      "summary_en": "The European Court of Human Rights (ECHR) has established Russia's legal responsibility for unlawfully holding and hiding ten&#8230;",
+      "location_name": "Krym",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "ockuperade_ukraina",
+      "parter_intressenter": [
+        "ukraina",
+        "eu",
+        "usa",
+        "ryssland",
+        "uk"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Euromaidan Press",
+      "kallurl": "https://euromaidanpress.com/2026/12/01/europes-top-human-rights-court-rules-russia-tried-to-erase-ukrainian-identity-of-10-children-from-crimea-moscow-must-reveal-their-fate-and-pay-each-e20000/",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina",
+        "Krym"
+      ]
+    },
+    {
       "id": "evt-2026-12-01-1aefb0",
       "date": "2026-12-01",
       "timestamp": "2026-12-01T19:56:00+02:00",
@@ -514,11 +593,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "uk",
         "ukraina",
-        "ryssland",
+        "uk",
+        "eu",
         "usa",
-        "eu"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -538,8 +617,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Infrastruktur",
-        "Ukraina"
+        "Ukraina",
+        "Infrastruktur"
       ]
     },
     {
@@ -832,10 +911,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "uk",
         "ukraina",
-        "ryssland",
-        "usa"
+        "uk",
+        "usa",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -855,10 +934,10 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Drönare",
-        "Robotanfall",
         "Ukraina",
-        "Kyjiv"
+        "Drönare",
+        "Kyjiv",
+        "Robotanfall"
       ]
     },
     {
@@ -1261,10 +1340,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "uk",
         "ukraina",
-        "ryssland",
-        "usa"
+        "uk",
+        "usa",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1454,10 +1533,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "uk",
         "ukraina",
-        "ryssland",
-        "usa"
+        "uk",
+        "usa",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1477,10 +1556,10 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Infrastruktur",
-        "Robotanfall",
         "Ukraina",
-        "Kyjiv"
+        "Robotanfall",
+        "Kyjiv",
+        "Infrastruktur"
       ]
     },
     {
@@ -1966,10 +2045,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "uk",
         "ukraina",
-        "ryssland",
-        "usa"
+        "uk",
+        "usa",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -1990,9 +2069,9 @@
       "arkiverad": true,
       "tags": [
         "Civila mål",
-        "Drönare",
         "Robotanfall",
         "Ukraina",
+        "Drönare",
         "Kyjiv"
       ]
     },
@@ -2468,10 +2547,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "uk",
         "ukraina",
-        "ryssland",
-        "usa"
+        "uk",
+        "usa",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2491,8 +2570,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Infrastruktur",
-        "Ukraina"
+        "Ukraina",
+        "Infrastruktur"
       ]
     },
     {
@@ -2584,10 +2663,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "uk",
         "ukraina",
-        "ryssland",
-        "usa"
+        "uk",
+        "usa",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -2607,10 +2686,10 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Drönare",
-        "Robotanfall",
         "Ukraina",
-        "Kyjiv"
+        "Drönare",
+        "Kyjiv",
+        "Robotanfall"
       ]
     },
     {
@@ -3764,10 +3843,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "uk",
         "ukraina",
-        "ryssland",
-        "usa"
+        "uk",
+        "usa",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -3787,8 +3866,8 @@
       "kallkategori": "Militäranalytiker & författare",
       "arkiverad": true,
       "tags": [
-        "Infrastruktur",
-        "Ukraina"
+        "Ukraina",
+        "Infrastruktur"
       ]
     },
     {
