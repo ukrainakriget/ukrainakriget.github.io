@@ -1,7 +1,84 @@
 {
-  "total_archived_events": 8517,
-  "last_archived_rotation": "2026-12-06T18:32:05.545260+00:00",
+  "total_archived_events": 8519,
+  "last_archived_rotation": "2026-12-06T19:02:05.824265+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-05-59bec3",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T20:57:00+02:00",
+      "title_sv": "Two people injured in Russian attack on Izium community",
+      "title_en": "Two people injured in Russian attack on Izium community",
+      "summary_sv": "Russian forces attacked the Izium community in the Charkiv region with a drone, leaving two people injured.",
+      "summary_en": "Russian forces attacked the Izium community in the Kharkiv region with a drone, leaving two people injured.",
+      "location_name": "Charkiv",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "usa",
+        "ukraina",
+        "ryssland"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4192106-two-people-injured-in-russian-attack-on-izium-community.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina",
+        "Charkiv",
+        "Drönare"
+      ]
+    },
+    {
+      "id": "evt-2026-12-05-084cf1",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T20:34:00+02:00",
+      "title_sv": "ZNPP restores power supply from Ukraine's unified energy system",
+      "title_en": "ZNPP restores power supply from Ukraine's unified energy system",
+      "summary_sv": "The Zaporizjzja Nuclear Power Plant (ZNPP) has restored power supply for its own needs from Ukraine's unified energy system.",
+      "summary_en": "The Zaporizhzhia Nuclear Power Plant (ZNPP) has restored power supply for its own needs from Ukraine's unified energy system.",
+      "location_name": "Zaporizjzja",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "ukraina",
+        "uk"
+      ],
+      "syfte": {
+        "kategori": "strategiskt_mal",
+        "beskrivning_sv": "Strategiskt mål: Slå ut civil energiförsörjning och vinterberedskap.",
+        "beskrivning_en": "Strategic goal: Incapacitate civilian heating and electrical resilience ahead of winter."
+      },
+      "egenskaper_anfallsmal": "energiproduktion",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-economy/4192104-znpp-restores-power-supply-from-ukraines-unified-energy-system.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina",
+        "Zaporizjzja",
+        "Energi"
+      ]
+    },
     {
       "id": "evt-2026-12-05-0bd6fd",
       "date": "2026-12-05",
@@ -562,16 +639,16 @@
       "timestamp": "2026-12-05T17:05:06+00:00",
       "title_sv": "CCTV visar rysk drönareattack på människor bredvid julgranen i Ukraina – video",
       "title_en": "CCTV shows Russian drone strike on people next to Christmas tree in Ukraine – video",
-      "summary_sv": "CCTV-filmer, som släppts av den nationella polisen i Zaporizjzja, visar ögonblicket av en rysk drönareattack på människor som tar bilder av julgranen i den ukrainska staden Zaporizjzja. Det är den senaste ryska attacken mot ett otvetydigt civilt mål.",
+      "summary_sv": "CCTV-filmer, som släppts av Zaporizhzhias nationella polis, visar ögonblicket av en rysk drönareattack mot människor som tar bilder av julgranen i den ukrainska staden Zaporizjzja. Det är den senaste ryska attacken mot ett otvetydigt civilt mål.",
       "summary_en": "CCTV footage, released by Zaporizhzhia national police, shows the moment of a Russian drone strike on people taking photographs of the Christmas tree in the Ukrainian city of Zaporizhzhia.&nbsp;It is the latest Russian strike on an unambiguously civilian target.",
       "location_name": "Zaporizjzja",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
+        "ukraina",
         "usa",
         "uk",
-        "ukraina"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -591,11 +668,11 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Drönare",
-        "Civila mål",
         "Zaporizjzja",
+        "Robotanfall",
+        "Drönare",
         "Ukraina",
-        "Robotanfall"
+        "Civila mål"
       ]
     },
     {
@@ -800,10 +877,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
+        "ukraina",
         "usa",
         "uk",
-        "ukraina"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -1224,10 +1301,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ryssland",
+        "ukraina",
         "usa",
         "uk",
-        "ukraina"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -2030,10 +2107,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
-        "ryssland",
+        "ukraina",
         "usa",
         "uk",
-        "ukraina"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -2053,8 +2130,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Charkiv",
         "Drönare",
+        "Charkiv",
         "Civila mål",
         "Ukraina"
       ]
