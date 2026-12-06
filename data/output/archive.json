@@ -1,7 +1,84 @@
 {
-  "total_archived_events": 8456,
-  "last_archived_rotation": "2026-12-06T06:34:55.529252+00:00",
+  "total_archived_events": 8459,
+  "last_archived_rotation": "2026-12-06T07:04:51.207375+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-05-3795fa",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T09:02:00+02:00",
+      "title_sv": "Krigsuppdatering: 192 sammandrabbningar på frontlinjen under det senaste dygnet, hårdaste striderna i Kostiantynivka-sektorn",
+      "title_en": "War update: 192 clashes on front line over past day, fiercest fighting in Kostiantynivka sector",
+      "summary_sv": "Den 4 december registrerades totalt 192 stridsinsatser mellan den ukrainska försvarsstyrkan och ryska inkräktare längs frontlinjen.",
+      "summary_en": "On December 4, a total of 192 combat engagements between the Ukrainian Defense Forces and Russian invaders were recorded along the front line.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "usa",
+        "ukraina",
+        "ryssland",
+        "uk"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4191915-war-update-192-clashes-on-front-line-over-past-day-fiercest-fighting-in-kostiantynivka-sector.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina"
+      ]
+    },
+    {
+      "id": "evt-2026-12-05-ed1fc8",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T08:40:00+02:00",
+      "title_sv": "Ryska styrkor attackerar Dnipropetrovsk-regionen över natten och skadar energianläggningen",
+      "title_en": "Russian forces attack Dnipropetrovsk region overnight, damaging energy facility",
+      "summary_sv": "Ryska styrkor attackerade fyra distrikt i Dnipropetrovsk-regionen från kvällen och framåt och skadade en energianläggning och infrastruktur.",
+      "summary_en": "Russian forces attacked four districts of the Dnipropetrovsk region from the evening onward, damaging an energy facility and infrastructure.",
+      "location_name": "Dnipro",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "usa",
+        "ukraina",
+        "ryssland"
+      ],
+      "syfte": {
+        "kategori": "strategiskt_mal",
+        "beskrivning_sv": "Strategiskt mål: Slå ut civil energiförsörjning och vinterberedskap.",
+        "beskrivning_en": "Strategic goal: Incapacitate civilian heating and electrical resilience ahead of winter."
+      },
+      "egenskaper_anfallsmal": "energiproduktion",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4191909-russian-forces-attack-dnipropetrovsk-region-overnight-damaging-energy-facility.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Dnipro",
+        "Ukraina",
+        "Energi"
+      ]
+    },
     {
       "id": "evt-2026-12-05-2399b0",
       "date": "2026-12-05",
@@ -156,6 +233,47 @@
         "Civila mål",
         "Kyjiv",
         "Ukraina",
+        "Robotanfall"
+      ]
+    },
+    {
+      "id": "evt-2026-12-05-82c403",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T06:59:52+00:00",
+      "title_sv": "Ukraina: Stor ukrainsk motoffensiv avrapporterad – minst två mördade och 17 skadade i terrrobomgning mot Kyjiv",
+      "title_en": "Ukraina: Stor ukrainsk motoffensiv avrapporterad – minst två mördade och 17 skadade i terrrobomgning mot Kyjiv",
+      "summary_sv": "En stor ukrinsk motoffensiv på Oleksandrivkafronten har avrapporterats av de luftburna styrkorna. Minst två har mördats och sjutton skadats när Ryssland sköt ballistiska robotar mot bostadshus i Ukrainas huvudstad Kyjiv.",
+      "summary_en": "En stor ukrinsk motoffensiv på Oleksandrivkafronten har avrapporterats av de luftburna styrkorna. Minst två har mördats och sjutton skadats när Ryssland sköt ballistiska robotar mot bostadshus i Ukrainas huvudstad Kyjiv.",
+      "location_name": "Kyjiv",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "ryssland",
+      "parter_intressenter": [
+        "usa",
+        "ryssland",
+        "ukraina",
+        "uk"
+      ],
+      "syfte": {
+        "kategori": "akta_syfte",
+        "beskrivning_sv": "Äkta syfte: Terrorisering och psykologisk utmattning av civilbefolkningen i urbana områden.",
+        "beskrivning_en": "Underlying purpose: Psychological attrition and terrorizing the civilian urban populace."
+      },
+      "egenskaper_anfallsmal": "helt_civila",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "Lars Wilderäng (Cornucopia.se)",
+      "kallurl": "https://cornucopia.se/2026/12/ukraina-stor-ukrainsk-motoffensiv-avrapporterad-minst-tva-mordade-och-17-skadade-i-terrrobomgning-mot-kyjiv/",
+      "kallkategori": "Militäranalytiker & författare",
+      "arkiverad": true,
+      "tags": [
+        "Kyjiv",
+        "Ukraina",
+        "Civila mål",
         "Robotanfall"
       ]
     },
@@ -322,11 +440,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ryssland",
-        "uk",
+        "ukraina",
         "eu",
         "usa",
-        "ukraina"
+        "ryssland",
+        "uk"
       ],
       "syfte": {
         "kategori": "operationellt_mal",
@@ -346,10 +464,10 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Svarta",
-        "Drönare",
+        "Robotanfall",
         "Ukraina",
-        "Robotanfall"
+        "Svarta",
+        "Drönare"
       ]
     },
     {
