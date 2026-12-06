@@ -1,7 +1,82 @@
 {
-  "total_archived_events": 8498,
-  "last_archived_rotation": "2026-12-06T14:35:22.865359+00:00",
+  "total_archived_events": 8500,
+  "last_archived_rotation": "2026-12-06T15:04:32.876004+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-05-435a45",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T17:00:00+02:00",
+      "title_sv": "Civil dödad, en annan skadad i rysk attack mot Rivne",
+      "title_en": "Civilian killed, another injured in Russian attack on Rivne",
+      "summary_sv": "En person dödades och en annan skadades i en rysk attack mot ett servicecenter i Rivne.",
+      "summary_en": "One person was killed and another injured in a Russian attack on a service center in Rivne.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "usa",
+        "ukraina",
+        "ryssland"
+      ],
+      "syfte": {
+        "kategori": "akta_syfte",
+        "beskrivning_sv": "Äkta syfte: Terrorisering och psykologisk utmattning av civilbefolkningen i urbana områden.",
+        "beskrivning_en": "Underlying purpose: Psychological attrition and terrorizing the civilian urban populace."
+      },
+      "egenskaper_anfallsmal": "helt_civila",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4192057-civilian-killed-another-injured-in-russian-attack-on-rivne.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina",
+        "Civila mål"
+      ]
+    },
+    {
+      "id": "evt-2026-12-05-d72a29",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T16:40:00+02:00",
+      "title_sv": "Brand vid kritisk infrastruktur i Kaniv släcktes efter rysk attack",
+      "title_en": "Fire at critical infrastructure facility in Kaniv extinguished after Russian attack",
+      "summary_sv": "Räddningspersonal har släckt en brand i en kritisk infrastrukturanläggning i Kaniv, Cherkasy-regionen, efter en rysk attack på morgonen den 5 december.",
+      "summary_en": "Rescuers have extinguished a fire at a critical infrastructure facility in Kaniv, Cherkasy region, following a Russian strike in the morning of December 5.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "usa",
+        "ukraina",
+        "ryssland"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4192053-fire-at-critical-infrastructure-facility-in-kaniv-extinguished-after-russian-attack.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-05-46f854",
       "date": "2026-12-05",
@@ -475,10 +550,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ryssland",
         "uk",
         "usa",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1281,10 +1356,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
-        "ryssland",
         "uk",
         "usa",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -1305,8 +1380,8 @@
       "arkiverad": true,
       "tags": [
         "Civila mål",
-        "Charkiv",
         "Ukraina",
+        "Charkiv",
         "Drönare"
       ]
     },
@@ -1743,16 +1818,16 @@
       "timestamp": "2026-12-05T06:59:52+00:00",
       "title_sv": "Ukraina: Stor ukrainsk motoffensiv avrapporterad – minst två mördade och 17 skadade i terrrobomgning mot Kyjiv",
       "title_en": "Ukraina: Stor ukrainsk motoffensiv avrapporterad – minst två mördade och 17 skadade i terrrobomgning mot Kyjiv",
-      "summary_sv": "En stor ukrinsk motoffensiv på Oleksandrivkafronten har avrapporterats av de luftburna styrkorna. Minst två har mördats och sjutton skadats när Ryssland sköt ballistiska robotar mot bostadshus i Ukrainas huvudstad Kyjiv.",
+      "summary_sv": "En stor ukrinsk motoffensiv på Oleksandrivkafronten har avrapporterats av de luftburna styrkorna. Minst två har mördats och sjutton skadats när Ryssland sköter ballistiska robotar mot bostadshus i Ukrainas huvudstad Kyjiv.",
       "summary_en": "En stor ukrinsk motoffensiv på Oleksandrivkafronten har avrapporterats av de luftburna styrkorna. Minst två har mördats och sjutton skadats när Ryssland sköt ballistiska robotar mot bostadshus i Ukrainas huvudstad Kyjiv.",
       "location_name": "Kyjiv",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ryssland",
         "uk",
         "usa",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -1773,9 +1848,9 @@
       "arkiverad": true,
       "tags": [
         "Civila mål",
+        "Robotanfall",
         "Kyjiv",
-        "Ukraina",
-        "Robotanfall"
+        "Ukraina"
       ]
     },
     {
@@ -1941,10 +2016,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ryssland",
-        "eu",
-        "usa",
         "uk",
+        "eu",
+        "ryssland",
+        "usa",
         "ukraina"
       ],
       "syfte": {
@@ -1965,9 +2040,9 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
+        "Robotanfall",
         "Svarta",
         "Ukraina",
-        "Robotanfall",
         "Drönare"
       ]
     },
