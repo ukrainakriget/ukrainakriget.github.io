@@ -1,7 +1,128 @@
 {
-  "total_archived_events": 8467,
-  "last_archived_rotation": "2026-12-06T08:31:50.599692+00:00",
+  "total_archived_events": 8470,
+  "last_archived_rotation": "2026-12-06T09:05:07.073836+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-05-01fa07",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T11:01:00+02:00",
+      "title_sv": "Ukraina slår ner 25 ryska kryssningsmissiler och 92 drönare i övernattning",
+      "title_en": "Ukraine downs 25 Russian cruise missiles and 92 drones in overnight barrage",
+      "summary_sv": "Ukrainas luftförsvarsstyrkor fällde 25 kryssningsmissiler och neutraliserade 92 drönare som användes av ryska styrkor för att attackera landet med början på kvällen den 4 december.",
+      "summary_en": "Ukraine’s air defense forces downed 25 cruise missiles and neutralized 92 drones used by Russian forces to attack the country starting in the evening of December 4.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "eu_ees",
+      "parter_intressenter": [
+        "ukraina",
+        "eu",
+        "usa",
+        "ryssland",
+        "uk"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4191944-ukraine-downs-25-russian-cruise-missiles-and-92-drones-in-overnight-barrage.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Robotanfall",
+        "Luftförsvar",
+        "Ukraina",
+        "Drönare"
+      ]
+    },
+    {
+      "id": "evt-2026-12-05-337d72",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T10:46:00+02:00",
+      "title_sv": "Ryssland inleder en massiv missilattack mot Kaniv, trafiken över vattenkraftsdammen har avbrutits",
+      "title_en": "Russia launches massive missile attack on Kaniv, traffic across hydroelectric dam suspended",
+      "summary_sv": "Ryska styrkor inledde en massmissilattack mot staden Kaniv i Cherkasy Oblast den 5 december. Trafiken över Kanivs vattenkraftverksdammen stoppades.",
+      "summary_en": "Russian forces launched a mass missile attack on the city of Kaniv in Cherkasy Oblast on Dec. 5. Traffic over the Kaniv Hydroelectric Power Plant dam was halted.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "usa",
+        "ryssland",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "strategiskt_mal",
+        "beskrivning_sv": "Strategiskt mål: Slå ut civil energiförsörjning och vinterberedskap.",
+        "beskrivning_en": "Strategic goal: Incapacitate civilian heating and electrical resilience ahead of winter."
+      },
+      "egenskaper_anfallsmal": "energiproduktion",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "The New Voice of Ukraine",
+      "kallurl": "https://english.nv.ua/russian-war/kaniv-in-cherkasy-oblast-hit-by-ballistic-and-cruise-missiles-50665423.html",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Robotanfall",
+        "Energi",
+        "Ukraina"
+      ]
+    },
+    {
+      "id": "evt-2026-12-05-34919e",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T10:45:00+02:00",
+      "title_sv": "EU fördömer Rysslands systematiska attacker mot Ukraina",
+      "title_en": "EU condemns Russia’s systematic attacks on Ukraine",
+      "summary_sv": "Europeiska unionen har starkt fördömt Rysslands fortsatta systematiska attacker mot civila och civil infrastruktur i Ukraina.",
+      "summary_en": "The European Union has strongly condemned Russia’s continued systematic attacks on civilians and civilian infrastructure in Ukraine.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "eu_ees",
+      "parter_intressenter": [
+        "ukraina",
+        "uk",
+        "usa",
+        "eu",
+        "ryssland"
+      ],
+      "syfte": {
+        "kategori": "akta_syfte",
+        "beskrivning_sv": "Äkta syfte: Terrorisering och psykologisk utmattning av civilbefolkningen i urbana områden.",
+        "beskrivning_en": "Underlying purpose: Psychological attrition and terrorizing the civilian urban populace."
+      },
+      "egenskaper_anfallsmal": "helt_civila",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-polytics/4191937-eu-condemns-russias-systematic-attacks-on-ukraine.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina",
+        "Civila mål"
+      ]
+    },
     {
       "id": "evt-2026-12-05-b89907",
       "date": "2026-12-05",
@@ -548,15 +669,15 @@
       "timestamp": "2026-12-05T06:59:52+00:00",
       "title_sv": "Ukraina: Stor ukrainsk motoffensiv avrapporterad – minst två mördade och 17 skadade i terrrobomgning mot Kyjiv",
       "title_en": "Ukraina: Stor ukrainsk motoffensiv avrapporterad – minst två mördade och 17 skadade i terrrobomgning mot Kyjiv",
-      "summary_sv": "En stor ukrinsk motoffensiv på Oleksandrivkafronten har avrapporterats av de luftburna styrkorna. Minst två har mördats och sjutton skadats när Ryssland sköter ballistiska robotar mot bostadshus i Ukrainas huvudstad Kyjiv.",
+      "summary_sv": "En stor ukrinsk motoffensiv på Oleksandrivkafronten har avrapporterats av de luftburna styrkorna. Minst två har mördats och sjutton skadats när Ryssland sköt ballistiska robotar mot bostadshus i Ukrainas huvudstad Kyjiv.",
       "summary_en": "En stor ukrinsk motoffensiv på Oleksandrivkafronten har avrapporterats av de luftburna styrkorna. Minst två har mördats och sjutton skadats när Ryssland sköt ballistiska robotar mot bostadshus i Ukrainas huvudstad Kyjiv.",
       "location_name": "Kyjiv",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "usa",
-        "uk",
         "ryssland",
+        "uk",
+        "usa",
         "ukraina"
       ],
       "syfte": {
@@ -577,8 +698,8 @@
       "kallkategori": "Militäranalytiker & författare",
       "arkiverad": true,
       "tags": [
-        "Civila mål",
         "Robotanfall",
+        "Civila mål",
         "Ukraina",
         "Kyjiv"
       ]
@@ -738,19 +859,19 @@
       "id": "evt-2026-12-05-160472",
       "date": "2026-12-05",
       "timestamp": "2026-12-05T03:30:20+00:00",
-      "title_sv": "Ukrainas krigsgenomgång: Storbritanniens försvarsminister stöder krav på att Nato ska hjälpa till att skydda Ukrainas grannar",
+      "title_sv": "Ukraine war briefing: UK defence secretary backs calls for Nato help to protect Ukraine neighbours",
       "title_en": "Ukraine war briefing: UK defence secretary backs calls for Nato help to protect Ukraine neighbours",
-      "summary_sv": "Wes Streeting säger att den senaste tidens intrång av ryska missiler i Polen är \"extremt allvarligt\".",
+      "summary_sv": "Wes Streeting says recent incursion of Russian missiles into Poland ‘extremely serious’.",
       "summary_en": "Wes Streeting says recent incursion of Russian missiles into Poland ‘extremely serious’.",
       "location_name": "Svarta havet",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
+        "ryssland",
+        "usa",
         "uk",
         "ukraina",
-        "ryssland",
-        "eu",
-        "usa"
+        "eu"
       ],
       "syfte": {
         "kategori": "operationellt_mal",
@@ -770,9 +891,9 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
+        "Robotanfall",
         "Drönare",
         "Ukraina",
-        "Robotanfall",
         "Svarta"
       ]
     },
