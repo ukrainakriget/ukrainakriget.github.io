@@ -1,7 +1,90 @@
 {
-  "total_archived_events": 8534,
-  "last_archived_rotation": "2026-12-06T22:31:51.386377+00:00",
+  "total_archived_events": 8536,
+  "last_archived_rotation": "2026-12-06T23:02:14.035476+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-06-c66192",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T00:34:00+02:00",
+      "title_sv": "More families with children evacuated from Sloviansk",
+      "title_en": "More families with children evacuated from Sloviansk",
+      "summary_sv": "In the Donetsk region, the White Angel police unit evacuated several families with children from Sloviansk, including a large family with many children.",
+      "summary_en": "In the Donetsk region, the White Angel police unit evacuated several families with children from Sloviansk, including a large family with many children.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "ockuperade_ukraina",
+      "parter_intressenter": [
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "bekraftad",
+        "motivering_sv": "Bekräftad av 2 samstämmiga rapporter från Ukrinform samt räddningstjänsten DSNS.",
+        "motivering_en": "Confirmed by 2 corroborating reports from Ukrinform and official emergency services."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-society/4191901-more-families-with-children-evacuated-from-sloviansk.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina"
+      ],
+      "relaterade_kallor": [
+        {
+          "kalla": "Ukrinform",
+          "titel": "More families with children evacuated from Sloviansk",
+          "url": "https://www.ukrinform.net/rubric-society/4191901-more-families-with-children-evacuated-from-sloviansk.html"
+        },
+        {
+          "kalla": "Ukrinform",
+          "titel": "More families with children evacuated from Sloviansk",
+          "url": "https://www.ukrinform.net/rubric-ato/4191901-more-families-with-children-evacuated-from-sloviansk.html"
+        }
+      ],
+      "cluster_count": 2
+    },
+    {
+      "id": "evt-2026-12-06-d4fad4",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T00:34:00+02:00",
+      "title_sv": "Fler barnfamiljer evakuerades från Sloviansk",
+      "title_en": "More families with children evacuated from Sloviansk",
+      "summary_sv": "I Donetsk-regionen evakuerade polisenheten White Angel flera barnfamiljer från Sloviansk, inklusive en stor familj med många barn.",
+      "summary_en": "In the Donetsk region, the White Angel police unit evacuated several families with children from Sloviansk, including a large family with many children.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "ockuperade_ukraina",
+      "parter_intressenter": [
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4191901-more-families-with-children-evacuated-from-sloviansk.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-06-5b8946",
       "date": "2026-12-06",
@@ -248,10 +331,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
-        "ryssland",
         "uk",
-        "usa",
-        "ukraina"
+        "ukraina",
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -301,10 +384,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
         "uk",
-        "usa",
-        "ukraina"
+        "ukraina",
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -378,11 +461,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "eu",
-        "ukraina",
+        "uk",
         "ryssland",
-        "usa",
-        "uk"
+        "ukraina",
+        "eu",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -402,8 +485,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Infrastruktur"
+        "Infrastruktur",
+        "Ukraina"
       ]
     },
     {
@@ -528,16 +611,16 @@
       "timestamp": "2026-12-05T20:54:54+00:00",
       "title_sv": "Tjeckien kommer inte att straffa medborgare för att ha bekämpat Ryssland i Ukraina. \"En seger för sunt förnuft\", säger en 47-årig volontär, som riskerade upp till tre års fängelse",
       "title_en": "Czechia won’t punish citizen for fighting Russia in Ukraine. “A victory of common sense,” says 47-year-old volunteer, who faced up to three years in prison",
-      "summary_sv": "Volontären hävdade att det skulle vara skamligt att straffa medborgare för att ha bekämpat Ryssland efter 37 år efter sammetsrevolutionen.",
+      "summary_sv": "Volontären hävdade att det skulle vara skamligt att straffa medborgare för att de kämpat mot Ryssland efter 37 år efter sammetsrevolutionen.",
       "summary_en": "The volunteer claimed it would be shameful to punish citizens for fighting Russia after 37 years after the Velvet Revolution.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
         "uk",
-        "usa",
-        "ukraina"
+        "ukraina",
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -702,9 +785,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
+        "ukraina",
         "ryssland",
-        "usa",
-        "ukraina"
+        "usa"
       ],
       "syfte": {
         "kategori": "operationellt_mal",
@@ -1237,10 +1320,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
         "uk",
-        "usa",
-        "ukraina"
+        "ukraina",
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -1260,11 +1343,11 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
+        "Drönare",
+        "Ukraina",
         "Robotanfall",
         "Zaporizjzja",
-        "Civila mål",
-        "Drönare",
-        "Ukraina"
+        "Civila mål"
       ]
     },
     {
@@ -1469,10 +1552,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
         "uk",
-        "usa",
-        "ukraina"
+        "ukraina",
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -1893,10 +1976,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ryssland",
         "uk",
-        "usa",
-        "ukraina"
+        "ukraina",
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
