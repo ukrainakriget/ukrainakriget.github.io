@@ -1,7 +1,85 @@
 {
-  "total_archived_events": 8513,
-  "last_archived_rotation": "2026-12-06T17:31:38.780134+00:00",
+  "total_archived_events": 8515,
+  "last_archived_rotation": "2026-12-06T18:02:11.554049+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-05-e0fda5",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T19:46:00+02:00",
+      "title_sv": "Ryssland förvärvar över 100 miljoner euro i Nvidia-chips trots västerländska sanktioner – Yle",
+      "title_en": "Russia acquires over €100 million in Nvidia chips despite Western sanctions — Yle",
+      "summary_sv": "Ryska företag har köpt Nvidia-produkter för mer än 100 miljoner euro sedan Ryssland lanserade sin fullskaliga invasion av Ukraina, med hjälp av ett omfattande nätverk av internationella mellanhänder för att kringgå västerländska sanktioner, rapporterade finska TV-bolaget Yles undersökande journalistikenhet, MOT, den 5 december.",
+      "summary_en": "Russian companies have purchased more than 100 million euros’ worth of Nvidia products since Russia launched its full-scale invasion of Ukraine, using an extensive network of international intermediaries to circumvent Western sanctions, Finnish broadcaster Yle’s investigative journalism unit, MOT, reported on Dec. 5.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "eu_ees",
+      "parter_intressenter": [
+        "ukraina",
+        "usa",
+        "uk",
+        "ryssland",
+        "eu"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "The New Voice of Ukraine",
+      "kallurl": "https://english.nv.ua/nation/russia-acquires-over-100-million-in-nvidia-chips-by-circumventing-western-sanctions-yle-50665498.html",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Infrastruktur",
+        "Ukraina"
+      ]
+    },
+    {
+      "id": "evt-2026-12-05-f0301b",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T19:45:00+02:00",
+      "title_sv": "Alpha special forces hit 1,164 Russian troops over past day",
+      "title_en": "Alpha special forces hit 1,164 Russian troops over past day",
+      "summary_sv": "Special forces from the Alpha Special Operations Center of the Security Service of Ukraine (SBU) have set a new daily record for Russian losses, verifying hits on 1,164 Russian troops in a single day.",
+      "summary_en": "Special forces from the Alpha Special Operations Center of the Security Service of Ukraine (SBU) have set a new daily record for Russian losses, verifying hits on 1,164 Russian troops in a single day.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "usa",
+        "ryssland",
+        "uk",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4192088-alpha-special-forces-hit-1164-russian-troops-in-one-day.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-05-832b13",
       "date": "2026-12-05",
@@ -398,8 +476,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "usa",
         "ukraina",
+        "usa",
         "ryssland",
         "uk"
       ],
@@ -421,10 +499,10 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Robotanfall",
         "Drönare",
-        "Civila mål",
         "Ukraina",
+        "Civila mål",
+        "Robotanfall",
         "Zaporizjzja"
       ]
     },
@@ -630,8 +708,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "usa",
         "ukraina",
+        "usa",
         "ryssland",
         "uk"
       ],
@@ -653,10 +731,10 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
         "Drönare",
-        "Civila mål",
-        "Zaporizjzja"
+        "Ukraina",
+        "Zaporizjzja",
+        "Civila mål"
       ]
     },
     {
@@ -1054,8 +1132,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "usa",
         "ukraina",
+        "usa",
         "ryssland",
         "uk"
       ],
@@ -1077,8 +1155,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Energi",
-        "Ukraina"
+        "Ukraina",
+        "Energi"
       ]
     },
     {
@@ -1860,8 +1938,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
-        "usa",
         "ukraina",
+        "usa",
         "ryssland",
         "uk"
       ],
@@ -1883,10 +1961,10 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Civila mål",
         "Drönare",
-        "Charkiv"
+        "Ukraina",
+        "Charkiv",
+        "Civila mål"
       ]
     },
     {
@@ -2328,8 +2406,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "usa",
         "ukraina",
+        "usa",
         "ryssland",
         "uk"
       ],
@@ -2353,8 +2431,8 @@
       "tags": [
         "Ukraina",
         "Robotanfall",
-        "Civila mål",
-        "Kyjiv"
+        "Kyjiv",
+        "Civila mål"
       ]
     },
     {
