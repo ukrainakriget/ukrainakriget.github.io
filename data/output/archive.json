@@ -1,7 +1,45 @@
 {
-  "total_archived_events": 8455,
-  "last_archived_rotation": "2026-12-06T06:05:11.377805+00:00",
+  "total_archived_events": 8456,
+  "last_archived_rotation": "2026-12-06T06:34:55.529252+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-05-2399b0",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T08:19:00+02:00",
+      "title_sv": "Antalet offer i Ryssland ökade med 2 667 under det senaste dygnet",
+      "title_en": "Russia’s was casualty toll in Ukraine up by 2,667 over past day",
+      "summary_sv": "De totala stridsförlusterna av ryska styrkor sedan starten av den fullskaliga invasionen av Ukraina, från 24 februari 2022 till 5 december 2026, uppgår till cirka 1 667 824 personal, inklusive 2 667 under det senaste dygnet.",
+      "summary_en": "The total combat losses of Russian forces since the start of the full-scale invasion of Ukraine, from February 24, 2022, to December 5, 2026, amount to approximately 1,667,824 personnel, including 2,667 over the past day.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "usa",
+        "ukraina",
+        "ryssland",
+        "uk"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4191906-russias-was-casualty-toll-in-ukraine-up-by-2667-over-past-day.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-05-455d4d",
       "date": "2026-12-05",
@@ -284,9 +322,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "eu",
         "ryssland",
         "uk",
+        "eu",
         "usa",
         "ukraina"
       ],
@@ -308,10 +346,10 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Robotanfall",
         "Svarta",
-        "Drönare"
+        "Drönare",
+        "Ukraina",
+        "Robotanfall"
       ]
     },
     {
@@ -1331,10 +1369,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "usa",
-        "ukraina",
         "ryssland",
-        "uk"
+        "usa",
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
