@@ -1,7 +1,56 @@
 {
-  "total_archived_events": 8526,
-  "last_archived_rotation": "2026-12-06T20:31:57.585880+00:00",
+  "total_archived_events": 8528,
+  "last_archived_rotation": "2026-12-06T21:02:03.898463+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-05-2508e0",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T22:59:00+02:00",
+      "title_sv": "Medical staff shortage in Donetsk region stands at nearly 50% – regional administration",
+      "title_en": "Medical staff shortage in Donetsk region stands at nearly 50% – regional administration",
+      "summary_sv": "The shortage of medical personnel in the Donetsk region currently stands at nearly 50%, while maternity hospitals are not operating.",
+      "summary_en": "The shortage of medical personnel in the Donetsk region currently stands at nearly 50%, while maternity hospitals are not operating.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "ockuperade_ukraina",
+      "parter_intressenter": [
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "akta_syfte",
+        "beskrivning_sv": "Äkta syfte: Terrorisering och psykologisk utmattning av civilbefolkningen i urbana områden.",
+        "beskrivning_en": "Underlying purpose: Psychological attrition and terrorizing the civilian urban populace."
+      },
+      "egenskaper_anfallsmal": "helt_civila",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "bekraftad",
+        "motivering_sv": "Bekräftad av 2 samstämmiga rapporter från Ukrinform samt räddningstjänsten DSNS.",
+        "motivering_en": "Confirmed by 2 corroborating reports from Ukrinform and official emergency services."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4192124-medical-staff-shortage-in-donetsk-region-stands-at-nearly-50-regional-administration.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Civila mål",
+        "Ukraina"
+      ],
+      "relaterade_kallor": [
+        {
+          "kalla": "Ukrinform",
+          "titel": "Medical staff shortage in Donetsk region stands at nearly 50% – regional administration",
+          "url": "https://www.ukrinform.net/rubric-ato/4192124-medical-staff-shortage-in-donetsk-region-stands-at-nearly-50-regional-administration.html"
+        },
+        {
+          "kalla": "Ukrinform",
+          "titel": "Medical staff shortage in Donetsk region stands at nearly 50% – regional administration",
+          "url": "https://www.ukrinform.net/rubric-society/4192124-medical-staff-shortage-in-donetsk-region-stands-at-nearly-50-regional-administration.html"
+        }
+      ],
+      "cluster_count": 2
+    },
     {
       "id": "evt-2026-12-05-23db91",
       "date": "2026-12-05",
@@ -230,6 +279,44 @@
       ]
     },
     {
+      "id": "evt-2026-12-05-c40b71",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T20:54:54+00:00",
+      "title_sv": "Tjeckien kommer inte att straffa medborgare för att ha bekämpat Ryssland i Ukraina. \"En seger för sunt förnuft\", säger en 47-årig volontär, som riskerade upp till tre års fängelse",
+      "title_en": "Czechia won’t punish citizen for fighting Russia in Ukraine. “A victory of common sense,” says 47-year-old volunteer, who faced up to three years in prison",
+      "summary_sv": "Volontären hävdade att det skulle vara skamligt att straffa medborgare för att ha bekämpat Ryssland efter 37 år efter sammetsrevolutionen.",
+      "summary_en": "The volunteer claimed it would be shameful to punish citizens for fighting Russia after 37 years after the Velvet Revolution.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "ukraina",
+        "ryssland",
+        "uk",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Euromaidan Press",
+      "kallurl": "https://euromaidanpress.com/2026/12/05/czechia-wont-punish-citizen-for-fighting-russia-in-ukraine-a-victory-of-common-sense-says-47-year-old-volunteer-who-faced-up-to-three-years-in-prison/",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina"
+      ]
+    },
+    {
       "id": "evt-2026-12-05-084cf1",
       "date": "2026-12-05",
       "timestamp": "2026-12-05T20:34:00+02:00",
@@ -371,8 +458,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -408,8 +495,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "uk",
-        "ukraina"
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -906,9 +993,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "uk",
-        "ryssland",
         "ukraina",
+        "ryssland",
+        "uk",
         "usa"
       ],
       "syfte": {
@@ -929,11 +1016,11 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Robotanfall",
         "Drönare",
-        "Zaporizjzja",
+        "Civila mål",
         "Ukraina",
-        "Civila mål"
+        "Robotanfall",
+        "Zaporizjzja"
       ]
     },
     {
@@ -1138,9 +1225,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "uk",
-        "ryssland",
         "ukraina",
+        "ryssland",
+        "uk",
         "usa"
       ],
       "syfte": {
@@ -1161,10 +1248,10 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Drönare",
         "Civila mål",
         "Zaporizjzja",
-        "Ukraina"
+        "Ukraina",
+        "Drönare"
       ]
     },
     {
@@ -1562,9 +1649,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "uk",
-        "ryssland",
         "ukraina",
+        "ryssland",
+        "uk",
         "usa"
       ],
       "syfte": {
@@ -2368,9 +2455,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
-        "uk",
-        "ryssland",
         "ukraina",
+        "ryssland",
+        "uk",
         "usa"
       ],
       "syfte": {
@@ -2391,9 +2478,9 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
+        "Civila mål",
         "Drönare",
         "Charkiv",
-        "Civila mål",
         "Ukraina"
       ]
     },
