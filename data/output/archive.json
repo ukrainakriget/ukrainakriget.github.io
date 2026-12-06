@@ -1,7 +1,47 @@
 {
-  "total_archived_events": 8452,
-  "last_archived_rotation": "2026-12-06T05:04:49.149921+00:00",
+  "total_archived_events": 8453,
+  "last_archived_rotation": "2026-12-06T05:34:53.131469+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-05-f28798",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T07:20:00+02:00",
+      "title_sv": "Kyjiv attackerade med missiler, fem skadades",
+      "title_en": "Kyiv attacked with missiles, five injured",
+      "summary_sv": "Ryska styrkor attackerade Kyjiv med ballistiska missiler över natten den 5 december och skadade en icke-bostadsbyggnad. Fem personer har skadats sedan dagens början.",
+      "summary_en": "Russian forces attacked Kyiv with ballistic missiles overnight on December 5, damaging a non-residential building. Five people have been injured since the start of the day.",
+      "location_name": "Kyjiv",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ryssland",
+        "ukraina",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "akta_syfte",
+        "beskrivning_sv": "Äkta syfte: Terrorisering och psykologisk utmattning av civilbefolkningen i urbana områden.",
+        "beskrivning_en": "Underlying purpose: Psychological attrition and terrorizing the civilian urban populace."
+      },
+      "egenskaper_anfallsmal": "helt_civila",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4191897-kyiv-attacked-with-missiles-five-injured.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Civila mål",
+        "Kyjiv",
+        "Ukraina",
+        "Robotanfall"
+      ]
+    },
     {
       "id": "evt-2026-12-05-96af0d",
       "date": "2026-12-05",
@@ -166,10 +206,10 @@
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
         "usa",
-        "ryssland",
-        "eu",
         "ukraina",
-        "uk"
+        "eu",
+        "uk",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "operationellt_mal",
@@ -190,9 +230,9 @@
       "arkiverad": true,
       "tags": [
         "Drönare",
+        "Robotanfall",
         "Ukraina",
-        "Svarta",
-        "Robotanfall"
+        "Svarta"
       ]
     },
     {
@@ -1212,9 +1252,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "usa",
-        "ryssland",
         "uk",
+        "ryssland",
+        "usa",
         "ukraina"
       ],
       "syfte": {
@@ -1289,8 +1329,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "usa",
         "ryssland",
+        "usa",
         "ukraina"
       ],
       "syfte": {
