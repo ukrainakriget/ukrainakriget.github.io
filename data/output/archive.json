@@ -1,7 +1,43 @@
 {
-  "total_archived_events": 8621,
-  "last_archived_rotation": "2026-12-07T19:05:33.797870+00:00",
+  "total_archived_events": 8622,
+  "last_archived_rotation": "2026-12-07T19:38:25.851120+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-06-37a0b4",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T21:18:00+02:00",
+      "title_sv": "Ukrainian Defense Forces’ casualties down 25% – CinC Drapatyi",
+      "title_en": "Ukrainian Defense Forces’ casualties down 25% – CinC Drapatyi",
+      "summary_sv": "The number of casualties among Ukraine’s Defense Forces has decreased by 25% compared with July, thanks to restrictions on the irrational staffing of assault regiments and sound personnel policies.",
+      "summary_en": "The number of casualties among Ukraine’s Defense Forces has decreased by 25% compared with July, thanks to restrictions on the irrational staffing of assault regiments and sound personnel policies.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "ukraina",
+        "uk"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4192362-ukrainian-defense-forces-casualties-down-25-cinc-drapatyi.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-06-dfbc3a",
       "date": "2026-12-06",
@@ -1693,10 +1729,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ukraina",
-        "ryssland",
         "uk",
-        "usa"
+        "usa",
+        "ryssland",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
