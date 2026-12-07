@@ -1,7 +1,84 @@
 {
-  "total_archived_events": 8549,
-  "last_archived_rotation": "2026-12-07T06:05:15.096693+00:00",
+  "total_archived_events": 8551,
+  "last_archived_rotation": "2026-12-07T06:35:01.764537+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-06-0db1ce",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T08:24:00+02:00",
+      "title_sv": "Den ryska armén förlorar 2 293 soldater i kriget mot Ukraina det senaste dygnet",
+      "title_en": "Russian army loses 2,293 troops in war against Ukraine over past day",
+      "summary_sv": "De totala stridsförlusterna av ryska trupper sedan starten av den fullskaliga invasionen av Ukraina, från 24 februari 2022 till 6 december 2026, har nått cirka 1 670 117 personal, inklusive 2 293 dödade eller skadade under det senaste dygnet.",
+      "summary_en": "The total combat losses of Russian troops since the start of the full-scale invasion of Ukraine, from February 24, 2022, to December 6, 2026, have reached approximately 1,670,117 personnel, including 2,293 killed or wounded over the past day.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "uk",
+        "ryssland",
+        "usa",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4192151-russian-army-loses-2293-troops-in-war-against-ukraine-over-past-day.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina"
+      ]
+    },
+    {
+      "id": "evt-2026-12-06-5b4688",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T08:06:00+02:00",
+      "title_sv": "Ukrainska styrkor neutraliserade mer än 900 jetdrivna Shahed-drönare under den senaste veckan",
+      "title_en": "Ukrainian forces neutralize more than 900 jet-powered Shahed drones over past week",
+      "summary_sv": "Ukrainas försvarsstyrkor neutraliserade mer än 1 400 attackdrönare och lockbeten under den senaste veckan, inklusive mer än 900 jetdrivna Shahed-drönare.",
+      "summary_en": "Ukraine's Defense Forces neutralized more than 1,400 attack drones and decoys over the past week, including more than 900 jet-powered Shahed drones.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "eu_ees",
+      "parter_intressenter": [
+        "uk",
+        "eu",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "strategiskt_mal",
+        "beskrivning_sv": "Strategiskt mål: Slå ut civil energiförsörjning och vinterberedskap.",
+        "beskrivning_en": "Strategic goal: Incapacitate civilian heating and electrical resilience ahead of winter."
+      },
+      "egenskaper_anfallsmal": "energiproduktion",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4192149-ukrainian-forces-neutralize-more-than-900-jetpowered-shahed-drones-over-past-week.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Energi",
+        "Ukraina",
+        "Drönare"
+      ]
+    },
     {
       "id": "evt-2026-12-06-244b6c",
       "date": "2026-12-06",
@@ -128,10 +205,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "usa",
         "ukraina",
-        "ryssland",
-        "uk"
+        "uk",
+        "usa",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -205,10 +282,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "usa",
         "ukraina",
-        "ryssland",
-        "uk"
+        "uk",
+        "usa",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -356,10 +433,10 @@
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
         "usa",
-        "ukraina",
-        "ryssland",
+        "uk",
         "eu",
-        "uk"
+        "ryssland",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -379,11 +456,11 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
+        "Kyjiv",
         "Civila mål",
-        "Robotanfall",
-        "Ukraina",
         "Drönare",
-        "Kyjiv"
+        "Ukraina",
+        "Robotanfall"
       ]
     },
     {
@@ -831,10 +908,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
-        "usa",
         "ukraina",
-        "ryssland",
-        "uk"
+        "uk",
+        "usa",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -884,10 +961,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "usa",
         "ukraina",
-        "ryssland",
-        "uk"
+        "uk",
+        "usa",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -907,8 +984,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
         "Drönare",
+        "Ukraina",
         "Robotanfall"
       ]
     },
@@ -962,10 +1039,10 @@
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
         "usa",
-        "ukraina",
-        "ryssland",
+        "uk",
         "eu",
-        "uk"
+        "ryssland",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1117,10 +1194,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "usa",
         "ukraina",
-        "ryssland",
-        "uk"
+        "uk",
+        "usa",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1285,8 +1362,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
-        "usa",
         "ukraina",
+        "usa",
         "ryssland"
       ],
       "syfte": {
