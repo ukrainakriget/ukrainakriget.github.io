@@ -1,7 +1,45 @@
 {
-  "total_archived_events": 8544,
-  "last_archived_rotation": "2026-12-07T04:05:03.917182+00:00",
+  "total_archived_events": 8545,
+  "last_archived_rotation": "2026-12-07T04:35:18.761878+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-06-ac5ef7",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T06:26:00+02:00",
+      "title_sv": "Ytterligare fyra barn återvände till ukrainskt kontrollerat territorium från den ockuperade Cherson-regionen",
+      "title_en": "Four more children returned to Ukrainian-controlled territory from occupied Kherson region",
+      "summary_sv": "Ytterligare fyra barn har förts tillbaka till ukrainskt kontrollerat territorium från den tillfälligt ockuperade vänstra stranden av Kherson-regionen.",
+      "summary_en": "Four more children have been brought back to Ukrainian-controlled territory from the temporarily occupied left bank of the Kherson region.",
+      "location_name": "Cherson",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "uk",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-society/4192109-four-more-children-returned-to-ukrainiancontrolled-territory-from-occupied-kherson-region.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Cherson",
+        "Infrastruktur",
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-06-588ab9",
       "date": "2026-12-06",
@@ -162,11 +200,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "eu",
-        "ukraina",
-        "uk",
         "usa",
-        "ryssland"
+        "uk",
+        "ryssland",
+        "ukraina",
+        "eu"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -186,10 +224,10 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Civila mål",
         "Ukraina",
-        "Kyjiv",
+        "Civila mål",
         "Robotanfall",
+        "Kyjiv",
         "Drönare"
       ]
     },
@@ -638,10 +676,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
         "uk",
-        "usa"
+        "usa",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -691,10 +729,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
         "uk",
-        "usa"
+        "usa",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -715,8 +753,8 @@
       "arkiverad": true,
       "tags": [
         "Robotanfall",
-        "Ukraina",
-        "Drönare"
+        "Drönare",
+        "Ukraina"
       ]
     },
     {
@@ -768,11 +806,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "eu",
-        "ukraina",
-        "uk",
         "usa",
-        "ryssland"
+        "uk",
+        "ryssland",
+        "ukraina",
+        "eu"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -924,10 +962,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
         "uk",
-        "usa"
+        "usa",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1092,9 +1130,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
-        "usa"
+        "usa",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "operationellt_mal",
@@ -1627,10 +1665,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
         "uk",
-        "usa"
+        "usa",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -1650,9 +1688,9 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Civila mål",
-        "Ukraina",
         "Zaporizjzja",
+        "Ukraina",
+        "Civila mål",
         "Robotanfall",
         "Drönare"
       ]
