@@ -1,7 +1,45 @@
 {
-  "total_archived_events": 8541,
-  "last_archived_rotation": "2026-12-07T02:05:29.748651+00:00",
+  "total_archived_events": 8543,
+  "last_archived_rotation": "2026-12-07T02:35:28.285286+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-06-8af110",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T04:29:00+02:00",
+      "title_sv": "Russian forces destroyed or damaged nearly 130,000 infrastructure facilities in Donetsk region since February 2022",
+      "title_en": "Russian forces destroyed or damaged nearly 130,000 infrastructure facilities in Donetsk region since February 2022",
+      "summary_sv": "Russian forces have destroyed or damaged 129,400 infrastructure facilities in the Donetsk region since the start of Russia’s full-scale invasion of Ukraine in February 2022.",
+      "summary_en": "Russian forces have destroyed or damaged 129,400 infrastructure facilities in the Donetsk region since the start of Russia’s full-scale invasion of Ukraine in February 2022.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "ockuperade_ukraina",
+      "parter_intressenter": [
+        "ryssland",
+        "ukraina",
+        "uk",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4192046-russian-forces-destroyed-or-damaged-nearly-130000-infrastructure-facilities-in-donetsk-region-since-february-2022.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-06-762314",
       "date": "2026-12-06",
@@ -73,6 +111,49 @@
       "arkiverad": true,
       "tags": [
         "Ukraina"
+      ]
+    },
+    {
+      "id": "evt-2026-12-06-60aae7",
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T02:27:18+00:00",
+      "title_sv": "Ukraine war briefing: More than 600,000 Russian troops killed in war, says British spy chief",
+      "title_en": "Ukraine war briefing: More than 600,000 Russian troops killed in war, says British spy chief",
+      "summary_sv": "MI6 head Blaise Metreweli puts total Russian dead and injured at 1.6 million, with 50,000 more casualties added every month.",
+      "summary_en": "MI6 head Blaise Metreweli puts total Russian dead and injured at 1.6 million, with 50,000 more casualties added every month.",
+      "location_name": "Kyjiv",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "ryssland",
+      "parter_intressenter": [
+        "eu",
+        "ryssland",
+        "uk",
+        "usa",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "akta_syfte",
+        "beskrivning_sv": "Äkta syfte: Terrorisering och psykologisk utmattning av civilbefolkningen i urbana områden.",
+        "beskrivning_en": "Underlying purpose: Psychological attrition and terrorizing the civilian urban populace."
+      },
+      "egenskaper_anfallsmal": "helt_civila",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "The Guardian (Ukraine)",
+      "kallurl": "https://www.theguardian.com/world/2026/dec/06/ukraine-war-briefing-more-than-600000-russian-troops-killed-in-war-says-british-spy-chief",
+      "kallkategori": "Internationellt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Drönare",
+        "Civila mål",
+        "Robotanfall",
+        "Ukraina",
+        "Kyjiv"
       ]
     },
     {
@@ -161,12 +242,12 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "uk",
         "eu",
         "ryssland",
+        "uk",
         "kina",
-        "ukraina",
-        "usa"
+        "usa",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -520,10 +601,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
-        "usa",
         "ryssland",
         "uk",
-        "ukraina"
+        "ukraina",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -573,10 +654,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "usa",
         "ryssland",
         "uk",
-        "ukraina"
+        "ukraina",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -597,8 +678,8 @@
       "arkiverad": true,
       "tags": [
         "Robotanfall",
-        "Ukraina",
-        "Drönare"
+        "Drönare",
+        "Ukraina"
       ]
     },
     {
@@ -650,11 +731,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "uk",
         "eu",
         "ryssland",
-        "ukraina",
-        "usa"
+        "uk",
+        "usa",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -674,8 +755,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Infrastruktur",
-        "Ukraina"
+        "Ukraina",
+        "Infrastruktur"
       ]
     },
     {
@@ -806,10 +887,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "usa",
         "ryssland",
         "uk",
-        "ukraina"
+        "ukraina",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -974,9 +1055,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
-        "usa",
         "ryssland",
-        "ukraina"
+        "ukraina",
+        "usa"
       ],
       "syfte": {
         "kategori": "operationellt_mal",
@@ -1509,10 +1590,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "usa",
         "ryssland",
         "uk",
-        "ukraina"
+        "ukraina",
+        "usa"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -1532,11 +1613,11 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Robotanfall",
-        "Zaporizjzja",
-        "Ukraina",
+        "Drönare",
         "Civila mål",
-        "Drönare"
+        "Robotanfall",
+        "Ukraina",
+        "Zaporizjzja"
       ]
     },
     {
@@ -1741,10 +1822,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "usa",
         "ryssland",
         "uk",
-        "ukraina"
+        "ukraina",
+        "usa"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -1764,10 +1845,10 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Zaporizjzja",
+        "Drönare",
         "Ukraina",
         "Civila mål",
-        "Drönare"
+        "Zaporizjzja"
       ]
     },
     {
