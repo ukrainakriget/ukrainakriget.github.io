@@ -1,7 +1,84 @@
 {
-  "last_updated": "2026-12-07T15:35:29.512187+00:00",
-  "total_active_events": 136,
+  "last_updated": "2026-12-07T16:04:41.652500+00:00",
+  "total_active_events": 134,
   "events": [
+    {
+      "id": "evt-2026-12-07-41f844",
+      "date": "2026-12-07",
+      "timestamp": "2026-12-07T17:43:00+02:00",
+      "title_sv": "Russian drone strike on Dnipro injures four, damages business",
+      "title_en": "Russian drone strike on Dnipro injures four, damages business",
+      "summary_sv": "The number of people injured in a Russian drone attack on Dnipro has risen to four, while a business facility has been damaged.",
+      "summary_en": "The number of people injured in a Russian drone attack on Dnipro has risen to four, while a business facility has been damaged.",
+      "location_name": "Dnipro",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ryssland",
+        "usa",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4192693-russian-drone-strike-on-dnipro-injures-four-damages-business.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": false,
+      "tags": [
+        "Dnipro",
+        "Drönare",
+        "Ukraina"
+      ]
+    },
+    {
+      "id": "evt-2026-12-07-8af5b7",
+      "date": "2026-12-07",
+      "timestamp": "2026-12-07T17:39:00+02:00",
+      "title_sv": "Prince William welcomes Zelenskyy to Kensington Palace, pledges unwavering support",
+      "title_en": "Prince William welcomes Zelenskyy to Kensington Palace, pledges unwavering support",
+      "summary_sv": "Ukrainian President Volodymyr Zelenskyy met with Prince William during his visit to the United Kingdom, where the fifth parliamentary summit of the Crimea Platform is being held on Dec. 7.",
+      "summary_en": "Ukrainian President Volodymyr Zelenskyy met with Prince William during his visit to the United Kingdom, where the fifth parliamentary summit of the Crimea Platform is being held on Dec. 7.",
+      "location_name": "Krym",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "ockuperade_ukraina",
+      "parter_intressenter": [
+        "uk",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "The New Voice of Ukraine",
+      "kallurl": "https://english.nv.ua/nation/zelenskyy-meets-prince-william-at-kensington-palace-during-uk-visit-50665940.html",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": false,
+      "tags": [
+        "Krym",
+        "Ukraina",
+        "Infrastruktur"
+      ]
+    },
     {
       "id": "evt-2026-12-07-aa60ac",
       "date": "2026-12-07",
@@ -78,13 +155,13 @@
       "relaterade_kallor": [
         {
           "kalla": "The New Voice of Ukraine",
-          "titel": "Russia sees pre-April 2027 period as ‘window of opportunity’ in war — Drapatyi",
-          "url": "https://english.nv.ua/russian-war/drapatyi-reveals-russia-s-window-of-opportunity-before-april-2027-and-its-strategic-goals-50665937.html"
+          "titel": "Russia views period through April 2027 as 'window of opportunity' for its war goals",
+          "url": "https://english.nv.ua/russian-war/drapatyi-says-russia-sees-window-of-opportunity-through-april-2027-50665719.html"
         },
         {
           "kalla": "The New Voice of Ukraine",
-          "titel": "Russia views period through April 2027 as 'window of opportunity' for its war goals",
-          "url": "https://english.nv.ua/russian-war/drapatyi-says-russia-sees-window-of-opportunity-through-april-2027-50665719.html"
+          "titel": "Russia sees pre-April 2027 period as ‘window of opportunity’ in war — Drapatyi",
+          "url": "https://english.nv.ua/russian-war/drapatyi-reveals-russia-s-window-of-opportunity-before-april-2027-and-its-strategic-goals-50665937.html"
         }
       ],
       "cluster_count": 2
@@ -101,9 +178,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
+        "ryssland",
         "uk",
         "usa",
-        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -141,8 +218,8 @@
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
         "eu",
-        "usa",
         "ryssland",
+        "usa",
         "ukraina"
       ],
       "syfte": {
@@ -179,8 +256,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "usa",
         "ryssland",
+        "usa",
         "ukraina"
       ],
       "syfte": {
@@ -201,8 +278,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Drönare"
+        "Drönare",
+        "Ukraina"
       ]
     },
     {
@@ -217,8 +294,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "usa",
         "ryssland",
+        "usa",
         "ukraina"
       ],
       "syfte": {
@@ -255,8 +332,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "uk",
         "eu",
+        "uk",
         "ukraina"
       ],
       "syfte": {
@@ -278,8 +355,8 @@
       "arkiverad": false,
       "tags": [
         "Ukraina",
-        "Polen",
-        "Infrastruktur"
+        "Infrastruktur",
+        "Polen"
       ]
     },
     {
@@ -294,9 +371,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
+        "ryssland",
         "uk",
         "usa",
-        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -332,8 +409,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "usa",
         "ryssland",
+        "usa",
         "ukraina"
       ],
       "syfte": {
@@ -370,8 +447,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "usa",
         "ryssland",
+        "usa",
         "ukraina"
       ],
       "syfte": {
@@ -392,10 +469,10 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Civila mål",
-        "Sumy",
+        "Drönare",
         "Ukraina",
-        "Drönare"
+        "Civila mål",
+        "Sumy"
       ]
     },
     {
@@ -446,9 +523,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
+        "eu",
         "uk",
         "usa",
-        "eu",
         "ukraina"
       ],
       "syfte": {
@@ -474,6 +551,47 @@
       ]
     },
     {
+      "id": "evt-2026-12-07-4b7bc6",
+      "date": "2026-12-07",
+      "timestamp": "2026-12-07T15:58:00+00:00",
+      "title_sv": "UK to provide more Storm Shadow missiles to Ukraine, as Zelenskyy meets with Burnham and Prince of Wales – UK politics live",
+      "title_en": "UK to provide more Storm Shadow missiles to Ukraine, as Zelenskyy meets with Burnham and Prince of Wales – UK politics live",
+      "summary_sv": "Ukrainian president warned Russia wants to ‘destroy’ Britain’s financial markets ahead of his meeting at No 10Zelenskyy said Ukraine has not let its moral standards slip in the way Russia had during the war.",
+      "summary_en": "Ukrainian president warned Russia wants to ‘destroy’ Britain’s financial markets ahead of his meeting at No 10Zelenskyy said Ukraine has not let its moral standards slip in the way Russia had during the war.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "ryssland",
+        "uk",
+        "usa",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "The Guardian (Ukraine)",
+      "kallurl": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
+      "kallkategori": "Internationellt nyhetsmedium",
+      "arkiverad": false,
+      "tags": [
+        "Drönare",
+        "Ukraina",
+        "Infrastruktur",
+        "Robotanfall"
+      ]
+    },
+    {
       "id": "evt-2026-12-07-c583f9",
       "date": "2026-12-07",
       "timestamp": "2026-12-07T15:39:00+02:00",
@@ -485,9 +603,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
+        "ryssland",
         "uk",
         "usa",
-        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -508,9 +626,9 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Luftförsvar",
-        "Ukraina",
         "Drönare",
+        "Ukraina",
+        "Luftförsvar",
         "Robotanfall"
       ]
     },
@@ -520,7 +638,7 @@
       "timestamp": "2026-12-07T15:32:00+02:00",
       "title_sv": "‘Glory to Ukraine!’ slogan appears in new Arnold Schwarzenegger Christmas comedy The Man with the Bag",
       "title_en": "‘Glory to Ukraine!’ slogan appears in new Arnold Schwarzenegger Christmas comedy The Man with the Bag",
-      "summary_sv": "A new Arnold Schwarzenegger film made a special reference to Ukraine. In one scene, the actor walks past Veselka, the legendary Ukrainian restaurant in New York, where slogans in Ukrainian are written on the windows.",
+      "summary_sv": "En ny Arnold Schwarzenegger-film gjorde en speciell hänvisning till Ukraina. I en scen går skådespelaren förbi Veselka, den legendariska ukrainska restaurangen i New York, där slagord på ukrainska står på fönstren.",
       "summary_en": "A new Arnold Schwarzenegger film made a special reference to Ukraine. In one scene, the actor walks past Veselka, the legendary Ukrainian restaurant in New York, where slogans in Ukrainian are written on the windows.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
@@ -554,17 +672,17 @@
       "id": "evt-2026-12-07-d196ff",
       "date": "2026-12-07",
       "timestamp": "2026-12-07T15:29:35+00:00",
-      "title_sv": "Ukraine’s army moves underground as its troops are ordered to master underground warfare. Ukrainian engineers have already built special machines that dig tunnels",
+      "title_sv": "Ukrainas armé rör sig under jorden när dess trupper beordras att bemästra underjordisk krigföring. Ukrainska ingenjörer har redan byggt speciella maskiner som gräver tunnlar",
       "title_en": "Ukraine’s army moves underground as its troops are ordered to master underground warfare. Ukrainian engineers have already built special machines that dig tunnels",
-      "summary_sv": "Russia slips into Ukrainian towns through pipes and tunnels, so Ukraine goes underground too.",
+      "summary_sv": "Ryssland glider in i ukrainska städer genom rör och tunnlar, så Ukraina går också under jorden.",
       "summary_en": "Russia slips into Ukrainian towns through pipes and tunnels, so Ukraine goes underground too.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
+        "ryssland",
         "uk",
         "usa",
-        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -629,7 +747,7 @@
       "id": "evt-2026-12-07-7f000a",
       "date": "2026-12-07",
       "timestamp": "2026-12-07T15:06:00+02:00",
-      "title_sv": "Russian guided bombs kill two women in Izyum, leave five children injured",
+      "title_sv": "Ryska guidade bomber dödar två kvinnor i Izyum, lämnar fem barn skadade",
       "title_en": "Russian guided bombs kill two women in Izyum, leave five children injured",
       "summary_sv": "Russian forces struck a residential neighborhood in Izyum, Charkiv Oblast, with guided aerial bombs on the morning of Dec. 7, killing two people and leaving 17 in need of medical care, regional governor Oleh Synehubov reported.",
       "summary_en": "Russian forces struck a residential neighborhood in Izyum, Kharkiv Oblast, with guided aerial bombs on the morning of Dec. 7, killing two people and leaving 17 in need of medical care, regional governor Oleh Synehubov reported.",
@@ -637,8 +755,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "usa",
         "ryssland",
+        "usa",
         "ukraina"
       ],
       "syfte": {
@@ -659,8 +777,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Civila mål",
         "Ukraina",
+        "Civila mål",
         "Charkiv"
       ]
     },
@@ -676,8 +794,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "usa",
         "ryssland",
+        "usa",
         "ukraina"
       ],
       "syfte": {
@@ -706,17 +824,17 @@
       "id": "evt-2026-12-07-7d1070",
       "date": "2026-12-07",
       "timestamp": "2026-12-07T14:58:00+02:00",
-      "title_sv": "Ukraine and Russia could exchange more than 1,000 prisoners by week’s end — Budanov",
+      "title_sv": "Ukraina och Ryssland kan byta ut mer än 1 000 fångar i slutet av veckan – Budanov",
       "title_en": "Ukraine and Russia could exchange more than 1,000 prisoners by week’s end — Budanov",
-      "summary_sv": "Presidential Office head Kyrylo Budanov said a prisoner swap between Ukraine and Russia could take place by the end of this week. Priority groups include service members who have been held captive for a long time, the wounded, the seriously ill, and women.",
+      "summary_sv": "Presidentens kontorschef Kyrylo Budanov sa att ett fångbyte mellan Ukraina och Ryssland kan äga rum i slutet av denna vecka. Prioriterade grupper inkluderar tjänstemän som har hållits fångna under lång tid, skadade, svårt sjuka och kvinnor.",
       "summary_en": "Presidential Office head Kyrylo Budanov said a prisoner swap between Ukraine and Russia could take place by the end of this week. Priority groups include service members who have been held captive for a long time, the wounded, the seriously ill, and women.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
+        "ryssland",
         "uk",
         "usa",
-        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -737,24 +855,24 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Civila mål",
-        "Ukraina"
+        "Ukraina",
+        "Civila mål"
       ]
     },
     {
       "id": "evt-2026-12-07-a9c4d1",
       "date": "2026-12-07",
       "timestamp": "2026-12-07T14:55:00+02:00",
-      "title_sv": "Russia attacks Naftogaz gas production site, killing one worker and wounding three",
+      "title_sv": "Ryssland attackerar Naftogaz gasproduktionsanläggning, dödar en arbetare och skadar tre",
       "title_en": "Russia attacks Naftogaz gas production site, killing one worker and wounding three",
-      "summary_sv": "A Russian attack on a gas production site in Charkiv Oblast on Dec. 7 killed a Naftogaz Group employee and wounded three others, Naftogaz acting CEO Sergii Fedorenko reported.",
+      "summary_sv": "En rysk attack mot en gasproduktionsanläggning i Charkiv oblast den 7 december dödade en anställd i Naftogaz Group och skadade tre andra, rapporterade Naftogaz tillförordnade VD Sergii Fedorenko.",
       "summary_en": "A Russian attack on a gas production site in Kharkiv Oblast on Dec. 7 killed a Naftogaz Group employee and wounded three others, Naftogaz acting CEO Sergii Fedorenko reported.",
       "location_name": "Charkiv",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "usa",
         "ryssland",
+        "usa",
         "ukraina"
       ],
       "syfte": {
@@ -781,60 +899,19 @@
       ]
     },
     {
-      "id": "evt-2026-12-07-4b7bc6",
-      "date": "2026-12-07",
-      "timestamp": "2026-12-07T14:52:40+00:00",
-      "title_sv": "UK to provide more Storm Shadow missiles to Ukraine, as Zelenskyy meets with Burnham and Prince of Wales – UK politics live",
-      "title_en": "UK to provide more Storm Shadow missiles to Ukraine, as Zelenskyy meets with Burnham and Prince of Wales – UK politics live",
-      "summary_sv": "Ukrainian president warned Russia wants to ‘destroy’ Britain’s financial markets ahead of his meeting at No 10Zelenskyy said Ukraine has not let its moral standards slip in the way Russia had during the war.",
-      "summary_en": "Ukrainian president warned Russia wants to ‘destroy’ Britain’s financial markets ahead of his meeting at No 10Zelenskyy said Ukraine has not let its moral standards slip in the way Russia had during the war.",
-      "location_name": "Ukraina (nationellt)",
-      "tidshorisont": "dagligen",
-      "geografiskt_omrade": "resten_av_varlden",
-      "parter_intressenter": [
-        "uk",
-        "usa",
-        "ryssland",
-        "ukraina"
-      ],
-      "syfte": {
-        "kategori": "taktiskt_mal",
-        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
-        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
-      },
-      "egenskaper_anfallsmal": "civil_infrastruktur",
-      "niva_vetskap_sannolikhet": {
-        "procent": 95,
-        "niva": "hog",
-        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
-        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
-      },
-      "effekt_maluppfyllnad": "delvis",
-      "kalla": "The Guardian (Ukraine)",
-      "kallurl": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
-      "kallkategori": "Internationellt nyhetsmedium",
-      "arkiverad": false,
-      "tags": [
-        "Ukraina",
-        "Drönare",
-        "Robotanfall",
-        "Infrastruktur"
-      ]
-    },
-    {
       "id": "evt-2026-12-07-e1d8d4",
       "date": "2026-12-07",
       "timestamp": "2026-12-07T14:51:00+02:00",
       "title_sv": "U.S. radiation detection aircraft arrives in Europe after blast at Russian nuclear center",
       "title_en": "U.S. radiation detection aircraft arrives in Europe after blast at Russian nuclear center",
-      "summary_sv": "A U.S. Boeing WC-135 Constant Phoenix aircraft designed to collect atmospheric data and detect radiation arrived in Britain from the United States, following reports of an explosion at Russia’s nuclear research center in Sarov on Dec. 6.",
+      "summary_sv": "Ett amerikanskt Boeing WC-135 Constant Phoenix-flygplan designat för att samla in atmosfärisk data och detektera strålning anlände till Storbritannien från USA, efter rapporter om en explosion vid Rysslands kärnforskningscenter i Sarov den 6 december.",
       "summary_en": "A U.S. Boeing WC-135 Constant Phoenix aircraft designed to collect atmospheric data and detect radiation arrived in Britain from the United States, following reports of an explosion at Russia’s nuclear research center in Sarov on Dec. 6.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "uk",
         "ryssland",
+        "uk",
         "usa",
         "eu",
         "ukraina"
@@ -867,7 +944,7 @@
       "timestamp": "2026-12-07T14:43:00+02:00",
       "title_sv": "80% of Ukrainians doubt current peace talks will end the war for good — poll",
       "title_en": "80% of Ukrainians doubt current peace talks will end the war for good — poll",
-      "summary_sv": "An overwhelming majority of Ukrainians — 80% — do not believe the current negotiations will lead to lasting peace in Ukraine, according to a poll conducted by the Kyiv International Institute of Sociology (KIIS) from Nov. 21 to Dec. 2, 2026.",
+      "summary_sv": "En överväldigande majoritet av ukrainarna – 80 % – tror inte att de pågående förhandlingarna kommer att leda till varaktig fred i Ukraina, enligt en undersökning gjord av Kyjiv International Institute of Sociology (KIIS) från 21 november till 2 december 2026.",
       "summary_en": "An overwhelming majority of Ukrainians — 80% — do not believe the current negotiations will lead to lasting peace in Ukraine, according to a poll conducted by the Kyiv International Institute of Sociology (KIIS) from Nov. 21 to Dec. 2, 2026.",
       "location_name": "Kyjiv",
       "tidshorisont": "dagligen",
@@ -894,8 +971,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Kyjiv",
-        "Ukraina"
+        "Ukraina",
+        "Kyjiv"
       ]
     },
     {
@@ -1023,8 +1100,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "usa",
         "ryssland",
+        "usa",
         "ukraina"
       ],
       "syfte": {
@@ -1045,10 +1122,10 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Civila mål",
-        "Sumy",
+        "Drönare",
         "Ukraina",
-        "Drönare"
+        "Civila mål",
+        "Sumy"
       ]
     },
     {
@@ -1400,7 +1477,7 @@
       "id": "evt-2026-12-07-f2b382",
       "date": "2026-12-07",
       "timestamp": "2026-12-07T13:32:17+00:00",
-      "title_sv": "Russia took about 1,700 km² of Ukraine in 2026, not the 6,500 it claims, army chief says",
+      "title_sv": "Ryssland tog cirka 1 700 km² av Ukraina 2026, inte de 6 500 som det hävdar, säger arméchefen",
       "title_en": "Russia took about 1,700 km² of Ukraine in 2026, not the 6,500 it claims, army chief says",
       "summary_sv": "A US think tank's monthly figures also put Russia ahead in 2026, but Ukraine ahead in September and October.",
       "summary_en": "A US think tank's monthly figures also put Russia ahead in 2026, but Ukraine ahead in September and October.",
@@ -1408,9 +1485,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
+        "ryssland",
         "uk",
         "usa",
-        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -1466,25 +1543,25 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Krym"
+        "Krym",
+        "Ukraina"
       ]
     },
     {
       "id": "evt-2026-12-07-268b98",
       "date": "2026-12-07",
       "timestamp": "2026-12-07T13:27:39+00:00",
-      "title_sv": "80% of Ukrainians doubt Trump’s peace talks, and most won’t hand Russia the rest of the Donbas",
+      "title_sv": "80 % av ukrainarna tvivlar på Trumps fredssamtal, och de flesta kommer inte att ge Ryssland resten av Donbas",
       "title_en": "80% of Ukrainians doubt Trump’s peace talks, and most won’t hand Russia the rest of the Donbas",
-      "summary_sv": "After months of US-brokered diplomacy and Russian pressure, Ukrainians are more skeptical of the process and no more willing to pay Moscow's territorial price.",
+      "summary_sv": "Efter månader av USA-förmedlad diplomati och rysk press är ukrainare mer skeptiska till processen och inte längre villiga att betala Moskvas territoriella pris.",
       "summary_en": "After months of US-brokered diplomacy and Russian pressure, Ukrainians are more skeptical of the process and no more willing to pay Moscow's territorial price.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
+        "ryssland",
         "uk",
         "usa",
-        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -1513,17 +1590,17 @@
       "id": "evt-2026-12-07-160666",
       "date": "2026-12-07",
       "timestamp": "2026-12-07T13:18:38+00:00",
-      "title_sv": "Putin “essentially promised” Ukraine would fall this winter, CIA chief says. If it doesn’t, he may have to weigh diplomacy",
+      "title_sv": "Putin \"lovade i huvudsak\" att Ukraina skulle falla i vinter, säger CIA-chefen. Om det inte gör det kan han behöva väga diplomati",
       "title_en": "Putin “essentially promised” Ukraine would fall this winter, CIA chief says. If it doesn’t, he may have to weigh diplomacy",
-      "summary_sv": "CIA chief Ratcliffe calls the war \"virtually a strategic stalemate\" and says US intelligence expects Ukraine to hold its positions through the coming months.",
+      "summary_sv": "CIA-chefen Ratcliffe kallar kriget \"nästan ett strategiskt dödläge\" och säger att USA:s underrättelsetjänst förväntar sig att Ukraina kommer att hålla sina positioner under de kommande månaderna.",
       "summary_en": "CIA chief Ratcliffe calls the war \"virtually a strategic stalemate\" and says US intelligence expects Ukraine to hold its positions through the coming months.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
+        "ryssland",
         "uk",
         "usa",
-        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -1713,8 +1790,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "usa",
         "ryssland",
+        "usa",
         "ukraina"
       ],
       "syfte": {
@@ -1735,24 +1812,24 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Civila mål",
-        "Ukraina"
+        "Ukraina",
+        "Civila mål"
       ]
     },
     {
       "id": "evt-2026-12-07-d9b4c8",
       "date": "2026-12-07",
       "timestamp": "2026-12-07T12:43:16+00:00",
-      "title_sv": "A Libyan tribal council wants every Ukrainian gone, at least the eighth pushback in 13 days—yet Kyiv vows to keep hitting Russian warships in neutral waters",
+      "title_sv": "Ett libyskt stamråd vill att varje ukrainare ska försvinna, åtminstone den åttonde återhämtningen på 13 dagar – ändå lovar Kyjiv att fortsätta slå ryska krigsfartyg i neutralt vatten",
       "title_en": "A Libyan tribal council wants every Ukrainian gone, at least the eighth pushback in 13 days—yet Kyiv vows to keep hitting Russian warships in neutral waters",
-      "summary_sv": "The council cites Ukraine's strike on Benghazi's naval base and Ukrainian \"movements\" in Libya, four days after Moscow claimed, without evidence, that Ukrainian troops were there.",
+      "summary_sv": "Rådet citerar Ukrainas attack mot Benghazis flottbas och ukrainska \"rörelser\" i Libyen, fyra dagar efter att Moskva hävdade, utan bevis, att ukrainska trupper var där.",
       "summary_en": "The council cites Ukraine's strike on Benghazi's naval base and Ukrainian \"movements\" in Libya, four days after Moscow claimed, without evidence, that Ukrainian troops were there.",
       "location_name": "Kyjiv",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "uk",
         "ryssland",
+        "uk",
         "usa",
         "eu",
         "ukraina"
@@ -1775,8 +1852,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Kyjiv",
-        "Ukraina"
+        "Ukraina",
+        "Kyjiv"
       ]
     },
     {
@@ -1791,9 +1868,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
+        "ryssland",
         "uk",
         "usa",
-        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -1814,8 +1891,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
         "Krym",
+        "Ukraina",
         "Infrastruktur"
       ]
     },
@@ -1896,9 +1973,9 @@
       "id": "evt-2026-12-07-d66fd3",
       "date": "2026-12-07",
       "timestamp": "2026-12-07T12:00:29+00:00",
-      "title_sv": "Ukraine overhauls its military command culture. After reviewing about 240 senior officers, army is replacing those who lost their troops’ trust, says Commander-in-Chief Drapatyi",
+      "title_sv": "Ukraina ser över sin militära kommandokultur. Efter att ha granskat omkring 240 högre officerare ersätter armén de som förlorat sina truppers förtroende, säger överbefälhavare Drapatyi",
       "title_en": "Ukraine overhauls its military command culture. After reviewing about 240 senior officers, army is replacing those who lost their troops’ trust, says Commander-in-Chief Drapatyi",
-      "summary_sv": "Soldiers cannot be treated as an expendable resource, he stresses.",
+      "summary_sv": "Soldater kan inte behandlas som en förbrukningsresurs, betonar han.",
       "summary_en": "Soldiers cannot be treated as an expendable resource, he stresses.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
@@ -2088,19 +2165,19 @@
       "id": "evt-2026-12-07-a3f28f",
       "date": "2026-12-07",
       "timestamp": "2026-12-07T11:39:41+00:00",
-      "title_sv": "Ukraine’s intelligence again names Chinese SpeedyBee parts in Russia’s Molniya drones, yet US Treasury, EU, UK, and Ukrainian sanctions lists still don’t name the brand",
+      "title_sv": "Ukrainas underrättelsetjänst namnger återigen kinesiska SpeedyBee-delar i Rysslands Molniya-drönare, men USA:s finansminister, EU, Storbritannien och ukrainska sanktionslistor nämner fortfarande inte varumärket",
       "title_en": "Ukraine’s intelligence again names Chinese SpeedyBee parts in Russia’s Molniya drones, yet US Treasury, EU, UK, and Ukrainian sanctions lists still don’t name the brand",
-      "summary_sv": "HUR has cataloged the same Speedy Bee flight controller in two versions of the Molniya, a year apart.",
+      "summary_sv": "HUR har katalogiserat samma Speedy Bee flygkontroller i två versioner av Molniya, med ett års mellanrum.",
       "summary_en": "HUR has cataloged the same Speedy Bee flight controller in two versions of the Molniya, a year apart.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "kina",
-        "uk",
         "ryssland",
+        "uk",
         "usa",
         "eu",
+        "kina",
         "ukraina"
       ],
       "syfte": {
@@ -2121,8 +2198,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Drönare"
+        "Drönare",
+        "Ukraina"
       ]
     },
     {
@@ -2137,9 +2214,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
+        "ryssland",
         "uk",
         "usa",
-        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -2203,16 +2280,16 @@
       "id": "evt-2026-12-07-8b98e2",
       "date": "2026-12-07",
       "timestamp": "2026-12-07T11:24:38+00:00",
-      "title_sv": "Russia killed the taxi driver taking four nurses to work in Kramatorsk—then struck Izium and Charkiv the next morning",
+      "title_sv": "Ryssland dödade taxichauffören som tog fyra sjuksköterskor till jobbet i Kramatorsk - och slog sedan Izium och Charkiv nästa morgon",
       "title_en": "Russia killed the taxi driver taking four nurses to work in Kramatorsk—then struck Izium and Kharkiv the next morning",
-      "summary_sv": "The nurses survived with wounds, one in serious condition, in a front-line city where drones hunt cars on the roads.",
+      "summary_sv": "Sjuksköterskorna överlevde med sår, en i allvarligt tillstånd, i en stad i frontlinjen där drönare jagar bilar på vägarna.",
       "summary_en": "The nurses survived with wounds, one in serious condition, in a front-line city where drones hunt cars on the roads.",
       "location_name": "Charkiv",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "usa",
         "ryssland",
+        "usa",
         "ukraina"
       ],
       "syfte": {
@@ -2233,8 +2310,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
         "Drönare",
+        "Ukraina",
         "Charkiv"
       ]
     },
@@ -2317,17 +2394,17 @@
       "id": "evt-2026-12-07-2a8b0b",
       "date": "2026-12-07",
       "timestamp": "2026-12-07T11:08:32+00:00",
-      "title_sv": "Ukraine’s plan to cut Russia’s revenue and arms output targets 123 critical sites, commander-in-chief says",
+      "title_sv": "Ukrainas plan att minska Rysslands intäkter och vapenproduktion riktar sig mot 123 kritiska platser, säger överbefälhavaren",
       "title_en": "Ukraine’s plan to cut Russia’s revenue and arms output targets 123 critical sites, commander-in-chief says",
-      "summary_sv": "Russia largely kept earning from crude despite refinery strikes, so oil extraction should be next, Ukraine's commander-in-chief says",
+      "summary_sv": "Ryssland fortsatte i stort sett att tjäna på råolja trots raffinaderisattacker, så oljeutvinning borde vara nästa, säger Ukrainas överbefälhavare",
       "summary_en": "Russia largely kept earning from crude despite refinery strikes, so oil extraction should be next, Ukraine's commander-in-chief says",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
+        "ryssland",
         "uk",
         "usa",
-        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -2363,8 +2440,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "uk",
         "ryssland",
+        "uk",
         "ukraina"
       ],
       "syfte": {
@@ -2385,8 +2462,8 @@
       "kallkategori": "Militäranalytiker & författare",
       "arkiverad": false,
       "tags": [
-        "Kyjiv",
-        "Ukraina"
+        "Ukraina",
+        "Kyjiv"
       ]
     },
     {
@@ -2858,17 +2935,17 @@
       "id": "evt-2026-12-07-e21757",
       "date": "2026-12-07",
       "timestamp": "2026-12-07T09:55:05+00:00",
-      "title_sv": "Europe plans Russia sanctions relief with a snapback—and the EU’s top diplomat says Washington’s envoy has bought Moscow’s story",
+      "title_sv": "Europa planerar ryska sanktionslättnader med ett ögonblick - och EU:s toppdiplomat säger att Washingtons sändebud har köpt Moskvas historia",
       "title_en": "Europe plans Russia sanctions relief with a snapback—and the EU’s top diplomat says Washington’s envoy has bought Moscow’s story",
-      "summary_sv": "Moscow has agreed to no date for the talks, and even the large prisoner exchange Kushner announced in November has not happened.",
+      "summary_sv": "Moskva har gått med på något datum för samtalen, och inte ens det stora fångutbytet som Kushner tillkännagav i november har inte inträffat.",
       "summary_en": "Moscow has agreed to no date for the talks, and even the large prisoner exchange Kushner announced in November has not happened.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
         "eu",
-        "usa",
         "ryssland",
+        "usa",
         "ukraina"
       ],
       "syfte": {
@@ -4962,9 +5039,9 @@
       "id": "evt-2026-12-06-7e736d",
       "date": "2026-12-06",
       "timestamp": "2026-12-06T18:17:54+00:00",
-      "title_sv": "Ukraine’s 5th Brigade still believes tanks should be tanks. Its old Leopards started a small return to armored assaults",
+      "title_sv": "Ukrainas 5:e brigad anser fortfarande att stridsvagnar bör vara stridsvagnar. Dess gamla leoparder startade en liten återgång till pansaranfall",
       "title_en": "Ukraine’s 5th Brigade still believes tanks should be tanks. Its old Leopards started a small return to armored assaults",
-      "summary_sv": "The 5th Heavy Mechanized Brigade's old German Leopards went first, and other units have followed, some with drones flying escort.",
+      "summary_sv": "5th Heavy Mechanized Brigades gamla tyska leoparder gick först, och andra enheter har följt efter, några med drönare som flyger eskort.",
       "summary_en": "The 5th Heavy Mechanized Brigade's old German Leopards went first, and other units have followed, some with drones flying escort.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
@@ -4991,8 +5068,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Drönare"
+        "Drönare",
+        "Ukraina"
       ]
     },
     {
@@ -5034,140 +5111,20 @@
       ]
     },
     {
-      "id": "evt-2026-12-06-bf84d4",
-      "date": "2026-12-06",
-      "timestamp": "2026-12-06T18:03:00+02:00",
-      "title_sv": "Robert De Niro, Michael Douglas and Pierre Richard honor Ukraine’s Armed Forces",
-      "title_en": "Robert De Niro, Michael Douglas and Pierre Richard honor Ukraine’s Armed Forces",
-      "summary_sv": "International celebrities Robert De Niro, Michael Douglas, Mark Hamill, Sir Stephen Fry, Pierre Richard, Ebon Moss-Bachrach and Within Temptation lead singer Sharon den Adel expressed their support for Ukraine’s servicemen and servicewomen in a joint video message marking Armed Forces Day.",
-      "summary_en": "International celebrities Robert De Niro, Michael Douglas, Mark Hamill, Sir Stephen Fry, Pierre Richard, Ebon Moss-Bachrach and Within Temptation lead singer Sharon den Adel expressed their support for Ukraine’s servicemen and servicewomen in a joint video message marking Armed Forces Day.",
-      "location_name": "Ukraina (nationellt)",
-      "tidshorisont": "dagligen",
-      "geografiskt_omrade": "fria_ukraina",
-      "parter_intressenter": [
-        "ukraina",
-        "uk"
-      ],
-      "syfte": {
-        "kategori": "taktiskt_mal",
-        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
-        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
-      },
-      "egenskaper_anfallsmal": "civil_infrastruktur",
-      "niva_vetskap_sannolikhet": {
-        "procent": 95,
-        "niva": "hog",
-        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
-        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
-      },
-      "effekt_maluppfyllnad": "delvis",
-      "kalla": "The New Voice of Ukraine",
-      "kallurl": "https://english.nv.ua/life/robert-de-niro-michael-douglas-and-global-stars-honor-ukrainian-troops-on-armed-forces-day-50665620.html",
-      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
-      "arkiverad": false,
-      "tags": [
-        "Ukraina",
-        "Infrastruktur"
-      ]
-    },
-    {
-      "id": "evt-2026-12-06-ec0185",
-      "date": "2026-12-06",
-      "timestamp": "2026-12-06T17:54:00+02:00",
-      "title_sv": "Zelensky anländer till Storbritannien",
-      "title_en": "Zelensky arrives in UK",
-      "summary_sv": "Ukrainas president Volodymyr Zelensky har anlänt till Storbritannien.",
-      "summary_en": "Ukrainian President Volodymyr Zelensky has arrived in the United Kingdom.",
-      "location_name": "Ukraina (nationellt)",
-      "tidshorisont": "dagligen",
-      "geografiskt_omrade": "resten_av_varlden",
-      "parter_intressenter": [
-        "uk",
-        "ukraina"
-      ],
-      "syfte": {
-        "kategori": "taktiskt_mal",
-        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
-        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
-      },
-      "egenskaper_anfallsmal": "militara_resurser",
-      "niva_vetskap_sannolikhet": {
-        "procent": 95,
-        "niva": "hog",
-        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
-        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
-      },
-      "effekt_maluppfyllnad": "delvis",
-      "kalla": "Ukrinform",
-      "kallurl": "https://www.ukrinform.net/rubric-polytics/4192324-zelensky-arrives-in-uk.html",
-      "kallkategori": "Statlig nyhetsbyrå",
-      "arkiverad": false,
-      "tags": [
-        "Ukraina"
-      ]
-    },
-    {
-      "id": "evt-2026-12-06-383f95",
-      "date": "2026-12-06",
-      "timestamp": "2026-12-06T17:40:00+02:00",
-      "title_sv": "Ryssland skickade ukrainska barn till nordkoreanska läger för \"omskolning\" - WSJ",
-      "title_en": "Russia sent Ukrainian children to North Korean camp for 're-education' — WSJ",
-      "summary_sv": "Ryssland skickade barn från det ockuperade Ukraina till Nordkoreas Songdowon ungdomsläger för \"omskolning\", och tvingade dem att böja sig för porträtt av nordkoreanska ledare och skriva \"brev av tacksamhet\" till Kim Jong Un, rapporterade The Wall Street Journal den 4 december, med hänvisning till den ukrainska människorättsförespråkaren Kateryna...",
-      "summary_en": "Russia sent children from occupied Ukraine to North Korea’s Songdowon youth camp for “reeducation,” forcing them to bow before portraits of North Korean leaders and write “letters of gratitude” to Kim Jong Un, The Wall Street Journal reported on Dec. 4, citing Ukrainian human rights advocate Kateryna Rashevska.",
-      "location_name": "Ukraina (nationellt)",
-      "tidshorisont": "dagligen",
-      "geografiskt_omrade": "resten_av_varlden",
-      "parter_intressenter": [
-        "ryssland",
-        "usa",
-        "ukraina",
-        "uk"
-      ],
-      "syfte": {
-        "kategori": "taktiskt_mal",
-        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
-        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
-      },
-      "egenskaper_anfallsmal": "civil_infrastruktur",
-      "niva_vetskap_sannolikhet": {
-        "procent": 95,
-        "niva": "bekraftad",
-        "motivering_sv": "Bekräftad av 2 samstämmiga rapporter från The New Voice of Ukraine samt räddningstjänsten DSNS.",
-        "motivering_en": "Confirmed by 2 corroborating reports from The New Voice of Ukraine and official emergency services."
-      },
-      "effekt_maluppfyllnad": "delvis",
-      "kalla": "The New Voice of Ukraine",
-      "kallurl": "https://english.nv.ua/nation/russia-sent-ukrainian-children-to-north-korean-camp-for-forced-reeducation-wsj-50665633.html",
-      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
-      "arkiverad": false,
-      "tags": [
-        "Infrastruktur",
-        "Ukraina"
-      ],
-      "relaterade_kallor": [
-        {
-          "kalla": "The New Voice of Ukraine",
-          "titel": "Ryssland skickade ukrainska barn till nordkoreanska läger för \"omskolning\" - WSJ",
-          "url": "https://english.nv.ua/nation/russia-sent-ukrainian-children-to-north-korean-camp-for-forced-reeducation-wsj-50665633.html"
-        }
-      ],
-      "cluster_count": 2
-    },
-    {
       "id": "evt-2026-12-06-5029bd",
       "date": "2026-12-06",
       "timestamp": "2026-12-06T16:56:45+00:00",
-      "title_sv": "Hangars were meant to protect Russia’s Kinzhal carriers. At Savasleyka they burned, reportedly with the aircraft still inside",
+      "title_sv": "Hangarer var avsedda att skydda Rysslands Kinzhal-fartyg. Vid Savasleyka brann de, enligt uppgift med flygplanet fortfarande inne",
       "title_en": "Hangars were meant to protect Russia’s Kinzhal carriers. At Savasleyka they burned, reportedly with the aircraft still inside",
-      "summary_sv": "Satellite images confirm the storage hangars caught fire, a Ukrainian monitoring channel says, and its post-strike data list three Mi G-31s and a Su-34 destroyed inside.",
+      "summary_sv": "Satellitbilder bekräftar att lagringshangarerna fattade eld, säger en ukrainsk övervakningskanal, och dess data efter attacken visar tre Mi G-31 och en Su-34 som förstördes inuti.",
       "summary_en": "Satellite images confirm the storage hangars caught fire, a Ukrainian monitoring channel says, and its post-strike data list three Mi G-31s and a Su-34 destroyed inside.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
+        "ryssland",
         "uk",
         "usa",
-        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -5190,45 +5147,6 @@
       "tags": [
         "Ukraina",
         "Infrastruktur"
-      ]
-    },
-    {
-      "id": "evt-2026-12-06-45c2ae",
-      "date": "2026-12-06",
-      "timestamp": "2026-12-06T15:59:17+00:00",
-      "title_sv": "Ukraine flies American F-16s and French Mirages. The first Swedish Gripen fighters join the air defense when the year turns",
-      "title_en": "Ukraine flies American F-16s and French Mirages. The first Swedish Gripen fighters join the air defense when the year turns",
-      "summary_sv": "The fleet was built up piece by piece, and its newest aircraft are aimed at the jets that drop Russia's glide bombs.",
-      "summary_en": "The fleet was built up piece by piece, and its newest aircraft are aimed at the jets that drop Russia's glide bombs.",
-      "location_name": "Ukraina (nationellt)",
-      "tidshorisont": "dagligen",
-      "geografiskt_omrade": "fria_ukraina",
-      "parter_intressenter": [
-        "uk",
-        "usa",
-        "ryssland",
-        "ukraina"
-      ],
-      "syfte": {
-        "kategori": "taktiskt_mal",
-        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
-        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
-      },
-      "egenskaper_anfallsmal": "militara_resurser",
-      "niva_vetskap_sannolikhet": {
-        "procent": 95,
-        "niva": "hog",
-        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
-        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
-      },
-      "effekt_maluppfyllnad": "delvis",
-      "kalla": "Euromaidan Press",
-      "kallurl": "https://euromaidanpress.com/2026/12/06/ukraine-flies-american-f-16s-and-french-mirages-swedish-gripen-fighters-join-the-air-defense-when-the-year-turns/",
-      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
-      "arkiverad": false,
-      "tags": [
-        "Ukraina",
-        "Luftförsvar"
       ]
     }
   ],
