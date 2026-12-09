@@ -1,7 +1,84 @@
 {
-  "total_archived_events": 8786,
-  "last_archived_rotation": "2026-12-09T05:05:36.379161+00:00",
+  "total_archived_events": 8788,
+  "last_archived_rotation": "2026-12-09T05:35:32.110712+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-08-bcde49",
+      "date": "2026-12-08",
+      "timestamp": "2026-12-08T07:31:00+02:00",
+      "title_sv": "Zelensky tackar Storbritannien, Nederländerna och Norge för de senaste stödåtgärderna för Ukraina",
+      "title_en": "Zelensky thanks UK, Netherlands and Norway for latest support measures for Ukraine",
+      "summary_sv": "Volodymyr Zelensky beskrev måndagen den 7 december som en dag av starka beslut till stöd för Ukraina av internationella partners.",
+      "summary_en": "Volodymyr Zelensky described Monday, 7 December, as a day of strong decisions in support of Ukraine by international partners.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ukraina",
+        "uk"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-polytics/4192804-zelensky-thanks-uk-netherlands-and-norway-for-latest-support-measures-for-ukraine.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina",
+        "Infrastruktur"
+      ]
+    },
+    {
+      "id": "evt-2026-12-08-448ab7",
+      "date": "2026-12-08",
+      "timestamp": "2026-12-08T07:29:00+02:00",
+      "title_sv": "Ukrainian intelligence exposes manufacturers and suppliers behind Russia’s Molniya drones",
+      "title_en": "Ukrainian intelligence exposes manufacturers and suppliers behind Russia’s Molniya drones",
+      "summary_sv": "Ukraine’s Defense Intelligence (HUR) has released information on the manufacturers, employees and components involved in the production of Russia’s Molniya drones, the agency’s press service reported on Dec. 7.",
+      "summary_en": "Ukraine’s Defense Intelligence (HUR) has released information on the manufacturers, employees and components involved in the production of Russia’s Molniya drones, the agency’s press service reported on Dec. 7.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "uk",
+        "ryssland",
+        "ukraina",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "The New Voice of Ukraine",
+      "kallurl": "https://english.nv.ua/nation/ukraine-reveals-details-of-russia-s-molniya-drone-production-50666006.html",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Infrastruktur",
+        "Ukraina",
+        "Drönare"
+      ]
+    },
     {
       "id": "evt-2026-12-08-9bcca8",
       "date": "2026-12-08",
@@ -357,11 +434,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "eu",
-        "ryssland",
-        "usa",
         "uk",
-        "ukraina"
+        "ryssland",
+        "ukraina",
+        "eu",
+        "usa"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -381,11 +458,11 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Kyjiv",
-        "Drönare",
         "Robotanfall",
+        "Kyjiv",
+        "Civila mål",
         "Ukraina",
-        "Civila mål"
+        "Drönare"
       ]
     },
     {
@@ -589,9 +666,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "uk",
         "ryssland",
         "ukraina",
+        "uk",
         "usa"
       ],
       "syfte": {
@@ -666,9 +743,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "uk",
         "ryssland",
         "ukraina",
+        "uk",
         "usa"
       ],
       "syfte": {
@@ -987,9 +1064,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "uk",
         "ryssland",
         "ukraina",
+        "uk",
         "usa"
       ],
       "syfte": {
@@ -1218,9 +1295,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "uk",
         "ryssland",
         "ukraina",
+        "uk",
         "usa"
       ],
       "syfte": {
@@ -1295,9 +1372,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "uk",
         "ryssland",
         "ukraina",
+        "uk",
         "usa"
       ],
       "syfte": {
@@ -1319,8 +1396,8 @@
       "arkiverad": true,
       "tags": [
         "Ukraina",
-        "Kyjiv",
-        "Robotanfall"
+        "Robotanfall",
+        "Kyjiv"
       ]
     },
     {
@@ -1335,9 +1412,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "uk",
         "ryssland",
         "ukraina",
+        "uk",
         "usa"
       ],
       "syfte": {
@@ -1563,9 +1640,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "uk",
         "ryssland",
         "ukraina",
+        "uk",
         "usa"
       ],
       "syfte": {
@@ -1587,8 +1664,8 @@
       "arkiverad": true,
       "tags": [
         "Ukraina",
-        "Drönare",
         "Robotanfall",
+        "Drönare",
         "Infrastruktur"
       ]
     },
