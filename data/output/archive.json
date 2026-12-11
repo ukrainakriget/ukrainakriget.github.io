@@ -1,7 +1,44 @@
 {
-  "total_archived_events": 9057,
-  "last_archived_rotation": "2026-12-11T07:35:51.211657+00:00",
+  "total_archived_events": 9058,
+  "last_archived_rotation": "2026-12-11T08:02:32.459375+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-10-2594cb",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T09:55:00+02:00",
+      "title_sv": "USA bekräftar FBI-chefens besök i Ryssland",
+      "title_en": "U.S. confirms FBI Director’s visit to Russia",
+      "summary_sv": "USA:s justitieminister Todd Blanche bekräftade på onsdagen att FBI-chefen Kash Patel gjorde ett oanmäld besök i Ryssland de senaste dagarna, där han förde samtal med sina brottsbekämpande motsvarigheter i landet.",
+      "summary_en": "U.S. Attorney General Todd Blanche on Wednesday confirmed that FBI Director Kash Patel made an unannounced visit to Russia in recent days, where he held talks with his law enforcement counterparts in that country.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "ukraina",
+        "ryssland",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-polytics/4193649-us-confirms-fbi-directors-visit-to-russia.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-10-bce6a9",
       "date": "2026-12-10",
@@ -950,19 +987,19 @@
       "id": "evt-2026-12-10-3efda6",
       "date": "2026-12-10",
       "timestamp": "2026-12-10T01:17:53+00:00",
-      "title_sv": "Ukraine war briefing: Rubio says Zelenskyy being ‘ungrateful’ to Trump and US",
+      "title_sv": "Krigsbriefing i Ukraina: Rubio säger att Zelenskyy är \"otacksam\" mot Trump och USA",
       "title_en": "Ukraine war briefing: Rubio says Zelenskyy being ‘ungrateful’ to Trump and US",
-      "summary_sv": "Kyiv must show ‘appreciation and gratitude’, says Rubio; Austria votes to extend military service amid hybrid threats.",
+      "summary_sv": "Kyjiv måste visa ’uppskattning och tacksamhet’, säger Rubio; Österrike röstar för att förlänga militärtjänsten under hybridhot.",
       "summary_en": "Kyiv must show ‘appreciation and gratitude’, says Rubio; Austria votes to extend military service amid hybrid threats.",
       "location_name": "Kyjiv",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "eu",
-        "ryssland",
         "uk",
-        "usa",
-        "ukraina"
+        "ryssland",
+        "ukraina",
+        "eu",
+        "usa"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -982,10 +1019,10 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Robotanfall",
         "Ukraina",
-        "Civila mål",
+        "Robotanfall",
         "Kyjiv",
+        "Civila mål",
         "Drönare"
       ]
     },
