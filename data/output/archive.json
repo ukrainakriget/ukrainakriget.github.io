@@ -1,7 +1,82 @@
 {
-  "total_archived_events": 9046,
-  "last_archived_rotation": "2026-12-11T05:35:27.836329+00:00",
+  "total_archived_events": 9048,
+  "last_archived_rotation": "2026-12-11T06:05:42.411678+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-10-c8b884",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T08:00:00+02:00",
+      "title_sv": "Nattliga attacker mot Zaporizjzja skadar tre, inklusive barn",
+      "title_en": "Nighttime attack on Zaporizhzhia injures three, including child",
+      "summary_sv": "Tre personer, inklusive ett barn, skadades i en nattlig attack mot Zaporizjzja. Ett privat hus och närliggande hus skadades.",
+      "summary_en": "Three people, including a child, were injured in a nighttime attack on Zaporizhzhia. A private house and neighboring homes were damaged.",
+      "location_name": "Zaporizjzja",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ukraina",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4193611-nighttime-attack-on-zaporizhzhia-injures-three-including-child.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina",
+        "Zaporizjzja"
+      ]
+    },
+    {
+      "id": "evt-2026-12-10-5af703",
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T07:39:00+02:00",
+      "title_sv": "Russian attack targets critical infrastructure in Ternopil, leaving parts of city without power and water",
+      "title_en": "Russian attack targets critical infrastructure in Ternopil, leaving parts of city without power and water",
+      "summary_sv": "Russian forces have attacked critical infrastructure in Ternopil, which is being switched to backup power. Parts of the city are without electricity and water.",
+      "summary_en": "Russian forces have attacked critical infrastructure in Ternopil, which is being switched to backup power. Parts of the city are without electricity and water.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "usa",
+        "ryssland",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "strategiskt_mal",
+        "beskrivning_sv": "Strategiskt mål: Slå ut civil energiförsörjning och vinterberedskap.",
+        "beskrivning_en": "Strategic goal: Incapacitate civilian heating and electrical resilience ahead of winter."
+      },
+      "egenskaper_anfallsmal": "energiproduktion",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4193608-russian-attack-targets-critical-infrastructure-in-ternopil-leaving-parts-of-city-without-power-and-water.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Energi",
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-10-9a19e3",
       "date": "2026-12-10",
@@ -534,11 +609,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "uk",
-        "ukraina",
         "eu",
-        "ryssland",
-        "usa"
+        "uk",
+        "usa",
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -558,10 +633,10 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Civila mål",
         "Robotanfall",
+        "Ukraina",
         "Drönare",
+        "Civila mål",
         "Kyjiv"
       ]
     },
