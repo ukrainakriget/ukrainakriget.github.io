@@ -1,7 +1,86 @@
 {
-  "total_archived_events": 9208,
-  "last_archived_rotation": "2026-12-12T07:05:43.118362+00:00",
+  "total_archived_events": 9210,
+  "last_archived_rotation": "2026-12-12T07:35:07.210106+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-11-80fc0a",
+      "date": "2026-12-11",
+      "timestamp": "2026-12-11T09:25:00+02:00",
+      "title_sv": "Tre dödade, nio skadade i ryska attacker mot Dnipro och regionen",
+      "title_en": "Three killed, nine injured in Russian attacks on Dnipro and region",
+      "summary_sv": "Ryska styrkor inledde en massiv missilattack mot Dnipro från torsdagskvällen den 10 december och riktade sig även mot Dnipropetrovsk-regionen med drönare och FPV-drönare. Tre personer dödades och nio andra skadades, inklusive två barn.",
+      "summary_en": "Russian forces launched a massive missile attack on Dnipro from Thursday evening, December 10, and also targeted the Dnipropetrovsk region with drones and FPV drones. Three people were killed and nine others injured, including two children.",
+      "location_name": "Dnipro",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "usa",
+        "ukraina",
+        "ryssland"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4194061-three-killed-nine-injured-in-russian-attacks-on-dnipro-and-region.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Robotanfall",
+        "Ukraina",
+        "Drönare",
+        "Dnipro"
+      ]
+    },
+    {
+      "id": "evt-2026-12-11-1dc5f4",
+      "date": "2026-12-11",
+      "timestamp": "2026-12-11T09:15:00+02:00",
+      "title_sv": "Rysk drönare träffar ett av Kryvyi Rihs största köpcentra över natten och utlöste eld",
+      "title_en": "Russian drone hits one of Kryvyi Rih's largest shopping malls overnight, sparking fire",
+      "summary_sv": "En rysk drönare träffade ett av Kryvyi Rihs största köpcentra över natten, vilket utlöste en brand som besättningarna släckte utan att några skadade rapporterades, rapporterade chefen för stadens försvarsråd Oleksandr Vilkul den 11 december.",
+      "summary_en": "A Russian drone struck one of Kryvyi Rih's largest shopping malls overnight, sparking a fire that crews extinguished with no casualties reported, City Defense Council head Oleksandr Vilkul reported on Dec. 11.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "ryssland",
+        "usa",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "The New Voice of Ukraine",
+      "kallurl": "https://english.nv.ua/nation/russian-drone-attack-on-kryvyi-rih-mall-sparks-fire-officials-say-50667115.html",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina",
+        "Infrastruktur",
+        "Drönare"
+      ]
+    },
     {
       "id": "evt-2026-12-11-cf60f1",
       "date": "2026-12-11",
@@ -416,8 +495,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Civila mål"
+        "Civila mål",
+        "Ukraina"
       ]
     },
     {
@@ -775,10 +854,10 @@
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
         "eu",
-        "uk",
-        "ryssland",
         "ukraina",
-        "usa"
+        "usa",
+        "uk",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -798,10 +877,10 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Robotanfall",
-        "Civila mål",
-        "Drönare",
         "Ukraina",
+        "Drönare",
+        "Civila mål",
+        "Robotanfall",
         "Kyjiv"
       ]
     },
@@ -1274,8 +1353,8 @@
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
         "ryssland",
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
