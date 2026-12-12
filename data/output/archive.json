@@ -1,7 +1,85 @@
 {
-  "total_archived_events": 9202,
-  "last_archived_rotation": "2026-12-12T06:05:28.934180+00:00",
+  "total_archived_events": 9204,
+  "last_archived_rotation": "2026-12-12T06:35:20.069785+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-11-d08cc8",
+      "date": "2026-12-11",
+      "timestamp": "2026-12-11T08:32:00+02:00",
+      "title_sv": "Zelenskyy criticizes U.S. over stalled Patriot missiles and limits on intel sharing",
+      "title_en": "Zelenskyy criticizes U.S. over stalled Patriot missiles and limits on intel sharing",
+      "summary_sv": "Ukrainian President Volodymyr Zelenskyy voiced disappointment with U.S. support over limits on intelligence sharing and Patriot air defense missile deliveries in an interview with Politico on December 10.",
+      "summary_en": "Ukrainian President Volodymyr Zelenskyy voiced disappointment with U.S. support over limits on intelligence sharing and Patriot air defense missile deliveries in an interview with Politico on December 10.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "uk",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "The New Voice of Ukraine",
+      "kallurl": "https://english.nv.ua/nation/zelenskyy-disappointed-with-u-s-support-over-intel-sharing-and-patriot-missile-limits-50667088.html",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Luftförsvar",
+        "Infrastruktur",
+        "Ukraina",
+        "Robotanfall"
+      ]
+    },
+    {
+      "id": "evt-2026-12-11-219fa3",
+      "date": "2026-12-11",
+      "timestamp": "2026-12-11T08:22:00+02:00",
+      "title_sv": "Sybiha, Kallas diskuterar Rysslands ansvar för aggression mot Ukraina",
+      "title_en": "Sybiha, Kallas discuss Russia's accountability for aggression against Ukraine",
+      "summary_sv": "Ukrainas utrikesminister Andrii Sybiha höll ett bilateralt möte med EU:s höge representant för utrikesfrågor och säkerhetspolitik Kaja Kallas i Skopje efter ministermötet mellan Ukraina och Sydöstra Europa. De två diskuterade att hålla Ryssland ansvarigt och sätt att främja Ukrainas europeiska integration.",
+      "summary_en": "Ukrainian Foreign Minister Andrii Sybiha held a bilateral meeting with EU High Representative for Foreign Affairs and Security Policy Kaja Kallas in Skopje following the Ukraine-Southeastern Europe ministerial meeting. The two discussed holding Russia accountable and ways to advance Ukraine's European integration.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "eu_ees",
+      "parter_intressenter": [
+        "usa",
+        "ryssland",
+        "uk",
+        "eu",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-polytics/4194046-sybiha-kallas-discuss-russias-accountability-for-aggression-against-ukraine.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-11-f9064d",
       "date": "2026-12-11",
@@ -163,8 +241,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ukraina",
-        "eu"
+        "eu",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -184,8 +262,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Civila mål"
+        "Civila mål",
+        "Ukraina"
       ]
     },
     {
@@ -542,11 +620,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "ryssland",
-        "uk",
         "eu",
-        "usa",
-        "ukraina"
+        "uk",
+        "ukraina",
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -566,11 +644,11 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Drönare",
-        "Kyjiv",
         "Civila mål",
+        "Kyjiv",
         "Ukraina",
-        "Robotanfall"
+        "Robotanfall",
+        "Drönare"
       ]
     },
     {
@@ -1042,8 +1120,8 @@
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
         "ryssland",
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1506,9 +1584,9 @@
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
         "ryssland",
-        "ukraina",
+        "usa",
         "uk",
-        "usa"
+        "ukraina"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
