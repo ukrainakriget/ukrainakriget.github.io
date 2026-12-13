@@ -1,7 +1,84 @@
 {
-  "total_archived_events": 9393,
-  "last_archived_rotation": "2026-12-13T19:35:20.258868+00:00",
+  "total_archived_events": 9395,
+  "last_archived_rotation": "2026-12-13T20:05:14.672328+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-12-515253",
+      "date": "2026-12-12",
+      "timestamp": "2026-12-12T21:55:00+02:00",
+      "title_sv": "Kherson kraftvärmeverk ödelagt av ryska attacker: Prokudin förklarar uppvärmnings- och elproblem",
+      "title_en": "Kherson CHP plant devastated by Russian strikes: Prokudin explains heating and electricity problems",
+      "summary_sv": "Chefen för Kherson Regional Military Administration Oleksandr Prokudin har förklarat orsakerna till problem med värme och elförsörjning i regionen.",
+      "summary_en": "Head of the Kherson Regional Military Administration Oleksandr Prokudin has explained the causes of heating and electricity supply problems in the region.",
+      "location_name": "Cherson",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "usa",
+        "ukraina",
+        "ryssland"
+      ],
+      "syfte": {
+        "kategori": "strategiskt_mal",
+        "beskrivning_sv": "Strategiskt mål: Slå ut civil energiförsörjning och vinterberedskap.",
+        "beskrivning_en": "Strategic goal: Incapacitate civilian heating and electrical resilience ahead of winter."
+      },
+      "egenskaper_anfallsmal": "energiproduktion",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4194643-kherson-chp-plant-devastated-by-russian-strikes-prokudin-explains-heating-and-electricity-problems.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Cherson",
+        "Ukraina",
+        "Energi"
+      ]
+    },
+    {
+      "id": "evt-2026-12-12-6077d9",
+      "date": "2026-12-12",
+      "timestamp": "2026-12-12T21:44:00+02:00",
+      "title_sv": "Ukraine confirms strike on Novgorod plant that makes electronics for Iskanders and Kinzhals",
+      "title_en": "Ukraine confirms strike on Novgorod plant that makes electronics for Iskanders and Kinzhals",
+      "summary_sv": "Ukrainian defense forces attacked the OKB-Planeta plant in Veliky Novgorod on Dec. 11, which makes electronics for Iskander and Kinzhal ballistic missiles. A fire broke out on the company's grounds after the strike.",
+      "summary_en": "Ukrainian defense forces attacked the OKB-Planeta plant in Veliky Novgorod on Dec. 11, which makes electronics for Iskander and Kinzhal ballistic missiles. A fire broke out on the company's grounds after the strike.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "ukraina",
+        "uk"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "The New Voice of Ukraine",
+      "kallurl": "https://english.nv.ua/nation/ukraine-confirms-strike-on-novgorod-plant-making-electronics-for-iskanders-50667531.html",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Robotanfall",
+        "Infrastruktur",
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-12-5dc334",
       "date": "2026-12-12",
@@ -1843,10 +1920,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
         "uk",
         "usa",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "akta_syfte",
