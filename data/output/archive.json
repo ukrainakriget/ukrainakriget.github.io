@@ -1,7 +1,45 @@
 {
-  "total_archived_events": 9387,
-  "last_archived_rotation": "2026-12-13T17:31:56.137097+00:00",
+  "total_archived_events": 9388,
+  "last_archived_rotation": "2026-12-13T18:03:09.033200+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-12-1fbf9f",
+      "date": "2026-12-12",
+      "timestamp": "2026-12-12T19:45:00+02:00",
+      "title_sv": "Ukraina har förstahandserfarenhet av strid med AI som inget annat västländskt land har – expert",
+      "title_en": "Ukraine has first-hand combat experience with AI that no other Western country has – expert",
+      "summary_sv": "Den ukrainska militären använder effektivt AI för insamling av underrättelser, trupp- och drönarkontroll, och bygger på förstahandserfarenhet av att använda tekniken under faktiska stridsförhållanden – erfarenhet som inget annat västländskt land har för närvarande.",
+      "summary_en": "The Ukrainian military is effectively using AI for intelligence gathering, troop and drone control, drawing on first-hand experience of deploying the technology in actual combat conditions – experience no other Western country currently has.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "ukraina",
+        "usa",
+        "uk"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-defense/4194628-ukraine-has-firsthand-combat-experience-with-ai-that-no-other-western-country-has-expert.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina",
+        "Drönare"
+      ]
+    },
     {
       "id": "evt-2026-12-12-054bf3",
       "date": "2026-12-12",
@@ -391,8 +429,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "operationellt_mal",
@@ -500,9 +538,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
         "uk",
-        "usa"
+        "usa",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1616,10 +1654,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
-        "ryssland",
         "uk",
-        "usa"
+        "ryssland",
+        "usa",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "akta_syfte",
