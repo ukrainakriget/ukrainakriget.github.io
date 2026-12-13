@@ -1,7 +1,88 @@
 {
-  "last_updated": "2026-12-13T06:02:14.478312+00:00",
-  "total_active_events": 75,
+  "last_updated": "2026-12-13T06:31:48.533132+00:00",
+  "total_active_events": 78,
   "events": [
+    {
+      "id": "evt-2026-12-13-165ee7",
+      "date": "2026-12-13",
+      "timestamp": "2026-12-13T08:23:00+02:00",
+      "title_sv": "Luftförsvaret slår ner 80 drönare när Ryssland attackerar Ukraina över natten",
+      "title_en": "Air defenses down 80 drones as Russia attacks Ukraine overnight",
+      "summary_sv": "Ukrainas luftförsvarsstyrkor neutraliserade 80 drönare som använts av ryska inkräktare för att attackera landet sedan kvällen den 12 december.",
+      "summary_en": "Ukraine’s air defense forces neutralized 80 drones used by Russian invaders to attack the country since the evening of December 12.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "eu_ees",
+      "parter_intressenter": [
+        "eu",
+        "uk",
+        "ukraina",
+        "usa",
+        "ryssland"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4194676-air-defenses-down-80-drones-as-russia-attacks-ukraine-overnight.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": false,
+      "tags": [
+        "Drönare",
+        "Ukraina",
+        "Luftförsvar"
+      ]
+    },
+    {
+      "id": "evt-2026-12-13-9de279",
+      "date": "2026-12-13",
+      "timestamp": "2026-12-13T08:05:00+02:00",
+      "title_sv": "Ryska styrkor attackerar Dnipropetrovsk-regionen över en natt och skadar transport- och energiinfrastruktur",
+      "title_en": "Russian forces attack Dnipropetrovsk region overnight, damaging transport and energy infrastructure",
+      "summary_sv": "Ryska styrkor attackerade Dnipropetrovsk-regionen över natten med drönare, FPV-drönare och artilleri, skadade transportinfrastruktur, en energianläggning och en kontorsbyggnad.",
+      "summary_en": "Russian forces attacked the Dnipropetrovsk region overnight with drones, FPV drones and artillery, damaging transport infrastructure, an energy facility and an office building.",
+      "location_name": "Dnipro",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "usa",
+        "ryssland",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "strategiskt_mal",
+        "beskrivning_sv": "Strategiskt mål: Slå ut civil energiförsörjning och vinterberedskap.",
+        "beskrivning_en": "Strategic goal: Incapacitate civilian heating and electrical resilience ahead of winter."
+      },
+      "egenskaper_anfallsmal": "energiproduktion",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4194672-russian-forces-attack-dnipropetrovsk-region-overnight-damaging-transport-and-energy-infrastructure.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": false,
+      "tags": [
+        "Energi",
+        "Ukraina",
+        "Drönare",
+        "Dnipro"
+      ]
+    },
     {
       "id": "evt-2026-12-13-7bcf3f",
       "date": "2026-12-13",
@@ -14,10 +95,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ukraina",
-        "eu",
+        "uk",
         "usa",
-        "uk"
+        "eu",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -52,11 +133,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ukraina",
         "eu",
         "uk",
-        "ryssland",
-        "usa"
+        "ukraina",
+        "usa",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -91,9 +172,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
         "usa",
-        "ryssland"
+        "ryssland",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -113,9 +194,9 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
+        "Ukraina",
         "Poltava",
-        "Civila mål",
-        "Ukraina"
+        "Civila mål"
       ]
     },
     {
@@ -130,10 +211,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
-        "usa",
         "uk",
-        "ryssland"
+        "usa",
+        "ryssland",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -153,8 +234,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
-        "Ukraina"
+        "Ukraina",
+        "Infrastruktur"
       ]
     },
     {
@@ -169,8 +250,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -200,16 +281,16 @@
       "timestamp": "2026-12-13T04:55:00+02:00",
       "title_sv": "Ryssland bygger militärbaser nära Finlands gräns snabbare än väntat - arméchef",
       "title_en": "Russia builds military bases near Finland’s border faster than expected — army chief",
-      "summary_sv": "Finska arméchefen generallöjtnant Pasi Välimäki sa att Ryssland bygger nya militärbaser nära den finska gränsen med oväntad hastighet. Nästan alla soldater som är tänkta att tjäna där kämpar nu i Ukraina.",
+      "summary_sv": "Finska arméchefen generallöjtnant Pasi Välimäki sa att Ryssland bygger nya militärbaser nära den finska gränsen med oväntad hastighet. Nästan alla soldater som är tänkta att tjäna där strider nu i Ukraina.",
       "summary_en": "Finnish Army Commander Lt. Gen. Pasi Välimäki said Russia is building new military bases near the Finnish border with unexpected speed. Almost all the soldiers meant to serve there are now fighting in Ukraine.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
-        "ukraina",
-        "usa",
         "uk",
-        "ryssland"
+        "usa",
+        "ryssland",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -229,8 +310,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
-        "Ukraina"
+        "Ukraina",
+        "Infrastruktur"
       ]
     },
     {
@@ -245,10 +326,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
-        "usa",
         "uk",
-        "ryssland"
+        "usa",
+        "ryssland",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -283,9 +364,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ukraina",
+        "uk",
         "eu",
-        "uk"
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -305,10 +386,10 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
+        "Robotanfall",
         "Drönare",
-        "Infrastruktur",
         "Ukraina",
-        "Robotanfall"
+        "Infrastruktur"
       ]
     },
     {
@@ -372,11 +453,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ukraina",
         "eu",
         "uk",
-        "ryssland",
-        "usa"
+        "ukraina",
+        "usa",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -396,10 +477,49 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Kyjiv",
-        "Civila mål",
+        "Robotanfall",
         "Ukraina",
-        "Robotanfall"
+        "Kyjiv",
+        "Civila mål"
+      ]
+    },
+    {
+      "id": "evt-2026-12-13-10643b",
+      "date": "2026-12-13",
+      "timestamp": "2026-12-13T03:06:32+00:00",
+      "title_sv": "Momentum på slagfältet men terror i städerna",
+      "title_en": "Momentum on the Battlefield but Terror in the Cities",
+      "summary_sv": "Denna vecka: Varför Ukrainas utsikter att gå in i 2027 sällan har varit bättre, trots Rysslands terrorbombning. Dessutom Japans ökade försvarsutgifter, SHIELD drönarvägg och AUKUS-utvecklingen.",
+      "summary_en": "This week: Why Ukraine's prospects going into 2027 have rarely been better, despite Russia's terror bombing. Also, Japan&#8217;s increased defence spending, SHIELD drone wall and AUKUS developments.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "uk",
+        "usa",
+        "ryssland",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Generalmajor Mick Ryan (Futura Doctrina)",
+      "kallurl": "https://mickryan.substack.com/p/momentum-on-the-battlefield-but-terror",
+      "kallkategori": "Militärstrateg & f.d. general",
+      "arkiverad": false,
+      "tags": [
+        "Drönare",
+        "Ukraina"
       ]
     },
     {
@@ -414,8 +534,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
-        "usa"
+        "usa",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -451,10 +571,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
-        "usa",
         "uk",
-        "ryssland"
+        "usa",
+        "ryssland",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -474,8 +594,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
-        "Ukraina"
+        "Ukraina",
+        "Infrastruktur"
       ]
     },
     {
@@ -490,9 +610,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "ukraina",
         "usa",
-        "ryssland"
+        "ryssland",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -527,10 +647,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
-        "usa",
         "uk",
-        "ryssland"
+        "usa",
+        "ryssland",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -565,11 +685,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ukraina",
         "eu",
         "uk",
-        "ryssland",
-        "usa"
+        "ukraina",
+        "usa",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -596,7 +716,7 @@
       "id": "evt-2026-12-12-24cff5",
       "date": "2026-12-12",
       "timestamp": "2026-12-12T23:27:00+02:00",
-      "title_sv": "Ukrainsk militär har blivit först i världen med att genomföra en rad AI-assisterade markoperationer",
+      "title_sv": "Ukrainsk militär blev först i världen med att genomföra en rad AI-assisterade markoperationer",
       "title_en": "Ukrainian military become first in the world to conduct series of AI-assisted ground operations",
       "summary_sv": "Enheter från de ukrainska försvarsstyrkorna var de första i världen som genomförde framgångsrika strids- och logistiska operationer med hjälp av artificiell intelligens i markbaserade robotsystem (GRS).",
       "summary_en": "Units of the Ukrainian Defence Forces were the first in the world to carry out successful combat and logistical operations using artificial intelligence in ground-based robotic systems (GRS).",
@@ -604,9 +724,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
+        "uk",
         "usa",
-        "uk"
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -642,8 +762,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -663,8 +783,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Kyjiv",
-        "Ukraina"
+        "Ukraina",
+        "Kyjiv"
       ]
     },
     {
@@ -679,9 +799,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
-        "ukraina",
+        "uk",
         "eu",
-        "uk"
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -701,15 +821,15 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Polen",
-        "Ukraina"
+        "Ukraina",
+        "Polen"
       ]
     },
     {
       "id": "evt-2026-12-12-833b31",
       "date": "2026-12-12",
       "timestamp": "2026-12-12T22:50:00+02:00",
-      "title_sv": "Generatorer håller hemmen varma i Zhytomyr under strömavbrott",
+      "title_sv": "Generatorer håller hem varma i Zhytomyr mitt i strömavbrott",
       "title_en": "Generators keep homes warm in Zhytomyr amid power outages",
       "summary_sv": "Uppvärmning i bostadshus i Zhytomyr underhålls med hjälp av generatorer på grund av strömavbrott.",
       "summary_en": "Heating in residential buildings in Zhytomyr is being maintained with the help of generators due to power outages.",
@@ -737,8 +857,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Civila mål",
-        "Ukraina"
+        "Ukraina",
+        "Civila mål"
       ]
     },
     {
@@ -753,9 +873,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
+        "uk",
         "usa",
-        "uk"
+        "ukraina"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -790,10 +910,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ukraina",
-        "usa",
         "uk",
-        "ryssland"
+        "usa",
+        "ryssland",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -828,10 +948,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ukraina",
-        "eu",
         "usa",
-        "ryssland"
+        "ryssland",
+        "eu",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -851,8 +971,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
-        "Ukraina"
+        "Ukraina",
+        "Infrastruktur"
       ]
     },
     {
@@ -867,9 +987,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
         "usa",
-        "ryssland"
+        "ryssland",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -889,9 +1009,9 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Cherson",
         "Energi",
-        "Ukraina"
+        "Ukraina",
+        "Cherson"
       ]
     },
     {
@@ -900,14 +1020,14 @@
       "timestamp": "2026-12-12T21:44:00+02:00",
       "title_sv": "Ukraina bekräftar attacken mot Novgorod-fabriken som tillverkar elektronik för Iskanders och Kinzhals",
       "title_en": "Ukraine confirms strike on Novgorod plant that makes electronics for Iskanders and Kinzhals",
-      "summary_sv": "Ukrainska försvarsstyrkor attackerade OKB-Planeta-fabriken i Veliky Novgorod den 11 december, som tillverkar elektronik för Iskander och Kinzhal ballistiska missiler. En brand utbröt på företagets område efter attacken.",
+      "summary_sv": "Ukrainska försvarsstyrkor attackerade OKB-Planeta-fabriken i Veliky Novgorod den 11 december, som tillverkar elektronik för Iskander och Kinzhal ballistiska missiler. En brand bröt ut på företagets område efter attacken.",
       "summary_en": "Ukrainian defense forces attacked the OKB-Planeta plant in Veliky Novgorod on Dec. 11, which makes electronics for Iskander and Kinzhal ballistic missiles. A fire broke out on the company's grounds after the strike.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -927,18 +1047,18 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
+        "Robotanfall",
         "Ukraina",
-        "Robotanfall"
+        "Infrastruktur"
       ]
     },
     {
       "id": "evt-2026-12-12-5dc334",
       "date": "2026-12-12",
       "timestamp": "2026-12-12T21:28:00+02:00",
-      "title_sv": "Serbien förklarar tre dagar lång sorg efter att fabriksexplosionen lämnat 11 döda, 1 772 söker medicinsk hjälp",
+      "title_sv": "Serbien utlyser tre dagar lång sorg efter att fabriksexplosion lämnat 11 döda, 1 772 söker medicinsk hjälp",
       "title_en": "Serbia declares three-day mourning after factory blast leaves 11 dead, 1,772 seeking medical aid",
-      "summary_sv": "Serbiska myndigheter har utlyst tre dagars sorg från den 13 till 15 december för de dödade i en explosion vid sprängämnesfabriken Prva Iskra.",
+      "summary_sv": "Serbiska myndigheter har utlyst tre dagars sorg från den 13 till 15 december för de dödade i en explosion i sprängämnesfabriken Prva Iskra.",
       "summary_en": "Serbian authorities have declared three days of mourning from December 13 to 15 for those killed in an explosion at the Prva Iskra explosives factory.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
@@ -979,10 +1099,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
-        "usa",
         "uk",
-        "ryssland"
+        "usa",
+        "ryssland",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "operationellt_mal",
@@ -1086,7 +1206,7 @@
       "id": "evt-2026-12-12-628c24",
       "date": "2026-12-12",
       "timestamp": "2026-12-12T20:15:54+00:00",
-      "title_sv": "Trump höjer rösten mot Zelenskyy och uppmanar till att resa till Moskva i ett spänt telefonsamtal, rapporterar FT",
+      "title_sv": "Trump höjer rösten mot Zelenskyy och uppmanar till en resa till Moskva i ett spänt telefonsamtal, rapporterar FT",
       "title_en": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
       "summary_sv": "USA:s president ifrågasätter enligt uppgift den ukrainska presidentens engagemang för att få ett slut på kriget.",
       "summary_en": "US president reportedly questions Ukrainian president’s commitment to ending war Russia is waging in his country Donald Trump’s turbulent relationship with Volodymyr ⁠Zelenskyy has again hit trouble, with the US president reportedly raising his voice at his Ukrainian counterpart and questioning whether he was committed to ending the war being...",
@@ -1094,10 +1214,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ukraina",
-        "usa",
         "uk",
-        "ryssland"
+        "usa",
+        "ryssland",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1117,8 +1237,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
-        "Ukraina"
+        "Ukraina",
+        "Infrastruktur"
       ]
     },
     {
@@ -1249,9 +1369,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ukraina",
+        "uk",
         "eu",
-        "uk"
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1271,8 +1391,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
-        "Ukraina"
+        "Ukraina",
+        "Infrastruktur"
       ]
     },
     {
@@ -1326,10 +1446,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
-        "usa",
         "uk",
-        "ryssland"
+        "usa",
+        "ryssland",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1438,10 +1558,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ukraina",
-        "eu",
+        "uk",
         "usa",
-        "uk"
+        "eu",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1461,8 +1581,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
-        "Ukraina"
+        "Ukraina",
+        "Infrastruktur"
       ]
     },
     {
@@ -1587,8 +1707,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "operationellt_mal",
@@ -1688,7 +1808,7 @@
       "id": "evt-2026-12-12-b6f205",
       "date": "2026-12-12",
       "timestamp": "2026-12-12T15:52:51+00:00",
-      "title_sv": "Serbisk sprängämnesanläggning kopplad till granater som når Ukraina sprängs i luften nära Belgrad. 11 personer dör, över 1 600 söker medicinsk hjälp, eftersom sabotage inte är uteslutet",
+      "title_sv": "Serbisk sprängämnesanläggning kopplad till granater som når Ukraina sprängs nära Belgrad. 11 personer dör, över 1 600 söker medicinsk hjälp, eftersom sabotage inte är uteslutet",
       "title_en": "Serbian explosives plant linked to shells reaching Ukraine blows up near Belgrade. 11 people die, over 1,600 seek medical help, as sabotage isn’t ruled out",
       "summary_sv": "Nästan varje hus i en serbisk stad skadas när en sprängämnesfabrik exploderade.",
       "summary_en": "Almost every house in a Serbian town is damaged as an explosives plant exploded.",
@@ -1696,9 +1816,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
+        "uk",
         "usa",
-        "uk"
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
