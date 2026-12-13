@@ -1,7 +1,82 @@
 {
-  "total_archived_events": 9341,
-  "last_archived_rotation": "2026-12-13T05:32:02.395917+00:00",
+  "total_archived_events": 9343,
+  "last_archived_rotation": "2026-12-13T06:02:14.478312+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-12-4a4fca",
+      "date": "2026-12-12",
+      "timestamp": "2026-12-12T08:01:00+02:00",
+      "title_sv": "Kyiv terrorist attack: President briefed on preliminary investigation findings and suspect’s identity",
+      "title_en": "Kyiv terrorist attack: President briefed on preliminary investigation findings and suspect’s identity",
+      "summary_sv": "Volodymyr Zelensky heard a report from SSU Director Oleksandr Poklad on the initial findings of the investigation into today’s terrorist attack in Kyiv, which resulted in the deaths of four people",
+      "summary_en": "Volodymyr Zelensky heard a report from SSU Director Oleksandr Poklad on the initial findings of the investigation into today’s terrorist attack in Kyiv, which resulted in the deaths of four people",
+      "location_name": "Kyjiv",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "usa",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-society/4194453-kyiv-terrorist-attack-president-briefed-on-preliminary-investigation-findings-and-suspects-identity.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Kyjiv",
+        "Ukraina",
+        "Infrastruktur"
+      ]
+    },
+    {
+      "id": "evt-2026-12-12-5ea6a2",
+      "date": "2026-12-12",
+      "timestamp": "2026-12-12T07:35:00+02:00",
+      "title_sv": "Zelensky invites Trump to Ukraine",
+      "title_en": "Zelensky invites Trump to Ukraine",
+      "summary_sv": "In a telephone conversation, the President of Ukraine invited his American counterpart to visit our country.",
+      "summary_en": "In a telephone conversation, the President of Ukraine invited his American counterpart to visit our country.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "usa",
+        "uk",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-polytics/4194452-zelensky-invites-trump-to-ukraine.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-12-5af32a",
       "date": "2026-12-12",
@@ -126,10 +201,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
-        "uk",
         "ukraina",
-        "usa"
+        "usa",
+        "uk",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -149,8 +224,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Drönare"
+        "Drönare",
+        "Ukraina"
       ]
     },
     {
@@ -281,11 +356,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
+        "ukraina",
         "eu",
         "uk",
         "ryssland",
-        "usa",
-        "ukraina"
+        "usa"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -305,9 +380,9 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
+        "Robotanfall",
         "Kyjiv",
         "Ukraina",
-        "Robotanfall",
         "Drönare",
         "Energi"
       ]
@@ -396,16 +471,16 @@
       "timestamp": "2026-12-12T02:15:43+00:00",
       "title_sv": "Ukraina bildar ett permanent kommando i USA-stil för sina attacker djupt inne i Ryssland",
       "title_en": "Ukraine is forming a US-style permanent command for its strikes deep in Russia",
-      "summary_sv": "Det är en sak att lobba drönare och kryssningsmissiler mot mål inne i Ryssland. Det är en annan sak att koordinera dessa attacker för maximal effekt.",
+      "summary_sv": "Det är en sak att lobba drönare och kryssningsmissiler mot mål inne i Ryssland. Det är en annan att koordinera dessa attacker för maximal effekt.",
       "summary_en": "It's one thing to lob drones and cruise missiles at targets inside Russia. It's another to coordinate these strikes for maximum effect.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
-        "uk",
         "ukraina",
-        "usa"
+        "usa",
+        "uk",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -425,8 +500,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
         "Drönare",
+        "Ukraina",
         "Robotanfall"
       ]
     },
@@ -478,9 +553,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
+        "ukraina",
         "usa",
-        "ukraina"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -500,8 +575,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Infrastruktur"
+        "Infrastruktur",
+        "Ukraina"
       ]
     },
     {
@@ -813,7 +888,7 @@
       "id": "evt-2026-12-11-acf2a1",
       "date": "2026-12-11",
       "timestamp": "2026-12-11T22:21:56+00:00",
-      "title_sv": "Zelenskij fördömer den \"sinsinniga\" ryska attacken mot bussen då attacker dödar 29 i Ukraina",
+      "title_sv": "Zelenskij fördömer den \"sinsinniga\" ryska attacken på bussen då attacker dödar 29 i Ukraina",
       "title_en": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
       "summary_sv": "Minst 25 har dödats i attacker mot bussar i en stad, efter att tre högre ukrainska militärer dött i en bilexplosion i Kyjiv",
       "summary_en": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
@@ -821,10 +896,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
-        "uk",
         "ukraina",
-        "usa"
+        "usa",
+        "uk",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -844,8 +919,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Kyjiv"
+        "Kyjiv",
+        "Ukraina"
       ]
     },
     {
