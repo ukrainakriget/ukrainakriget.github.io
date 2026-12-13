@@ -1,23 +1,62 @@
 {
-  "last_updated": "2026-12-13T10:04:53.276254+00:00",
+  "last_updated": "2026-12-13T10:32:10.677303+00:00",
   "total_active_events": 75,
   "events": [
+    {
+      "id": "evt-2026-12-13-444aa1",
+      "date": "2026-12-13",
+      "timestamp": "2026-12-13T11:58:00+02:00",
+      "title_sv": "Rysk drönare attackerar energianläggning i Ternopil-regionen",
+      "title_en": "Russian drone strikes energy facility in Ternopil region",
+      "summary_sv": "I Ternopil-regionen har en fientlig drönare rapporterats ha träffat en energianläggning.",
+      "summary_en": "In the Ternopil region, an enemy drone has been reported to have struck an energy facility.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "usa",
+        "ukraina",
+        "ryssland"
+      ],
+      "syfte": {
+        "kategori": "strategiskt_mal",
+        "beskrivning_sv": "Strategiskt mål: Slå ut civil energiförsörjning och vinterberedskap.",
+        "beskrivning_en": "Strategic goal: Incapacitate civilian heating and electrical resilience ahead of winter."
+      },
+      "egenskaper_anfallsmal": "energiproduktion",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4194736-russian-drone-strikes-energy-facility-in-ternopil-region.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": false,
+      "tags": [
+        "Energi",
+        "Ukraina",
+        "Drönare"
+      ]
+    },
     {
       "id": "evt-2026-12-13-59a30c",
       "date": "2026-12-13",
       "timestamp": "2026-12-13T11:30:00+02:00",
-      "title_sv": "Russian attacks cause power outages in nine Ukrainian regions",
+      "title_sv": "Ryska attacker orsakar strömavbrott i nio ukrainska regioner",
       "title_en": "Russian attacks cause power outages in nine Ukrainian regions",
-      "summary_sv": "As of the morning of 13 December, power cuts are affecting the Vinnytsia, Donetsk, Zhytomyr, Zaporizjzja, Mykolaiv, Rivne, Sumy, Charkiv and Chernihiv regions as a result of Russian attacks.",
+      "summary_sv": "Från och med morgonen den 13 december drabbar strömavbrott regionerna Vinnytsia, Donetsk, Zhytomyr, Zaporizjzja, Mykolaiv, Rivne, Sumy, Charkiv och Chernihiv som ett resultat av ryska attacker.",
       "summary_en": "As of the morning of 13 December, power cuts are affecting the Vinnytsia, Donetsk, Zhytomyr, Zaporizhzhia, Mykolaiv, Rivne, Sumy, Kharkiv and Chernihiv regions as a result of Russian attacks.",
       "location_name": "Charkiv",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
+        "usa",
         "uk",
         "ukraina",
-        "ryssland",
-        "usa"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -37,28 +76,28 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Charkiv",
         "Energi",
-        "Ukraina"
+        "Ukraina",
+        "Charkiv"
       ]
     },
     {
       "id": "evt-2026-12-13-92f3a6",
       "date": "2026-12-13",
       "timestamp": "2026-12-13T11:26:00+02:00",
-      "title_sv": "European leaders to urge Trump at G20 summit not to end Ukraine support",
+      "title_sv": "Europeiska ledare uppmanar Trump vid G20-toppmötet att inte avsluta Ukrainas stöd",
       "title_en": "European leaders to urge Trump at G20 summit not to end Ukraine support",
-      "summary_sv": "European leaders plan to use the G20 summit in Florida to persuade U.S. President Donald Trump to continue supporting Kyiv and maintain pressure on Moscow, despite the absence of Russian dictator Vladimir Putin, Politico reported on Dec. 12, citing sources.",
+      "summary_sv": "Europeiska ledare planerar att använda G20-toppmötet i Florida för att övertala USA:s president Donald Trump att fortsätta stödja Kyjiv och upprätthålla trycket på Moskva, trots frånvaron av den ryske diktatorn Vladimir Putin, rapporterade Politico den 12 december, med hänvisning till källor.",
       "summary_en": "European leaders plan to use the G20 summit in Florida to persuade U.S. President Donald Trump to continue supporting Kyiv and maintain pressure on Moscow, despite the absence of Russian dictator Vladimir Putin, Politico reported on Dec. 12, citing sources.",
       "location_name": "Kyjiv",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
+        "ukraina",
         "eu",
         "usa",
-        "ryssland",
         "uk",
-        "ukraina"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -78,26 +117,26 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Kyjiv",
         "Ukraina",
-        "Infrastruktur"
+        "Infrastruktur",
+        "Kyjiv"
       ]
     },
     {
       "id": "evt-2026-12-13-b5bc6f",
       "date": "2026-12-13",
       "timestamp": "2026-12-13T11:00:00+02:00",
-      "title_sv": "Russian forces seeking to expand ‘gray zone’ in Charkiv region – military",
+      "title_sv": "Ryska styrkor som försöker utöka \"gråzonen\" i Charkiv-regionen - militär",
       "title_en": "Russian forces seeking to expand ‘gray zone’ in Kharkiv region – military",
-      "summary_sv": "Russian forces are attempting to expand the “gray zone” toward Kozacha Lopan in the Southern Slobozhanshchyna sector and near Kupiansk.",
+      "summary_sv": "Ryska styrkor försöker expandera den \"grå zonen\" mot Kozacha Lopan i södra Slobozhanshchyna-sektorn och nära Kupiansk.",
       "summary_en": "Russian forces are attempting to expand the “gray zone” toward Kozacha Lopan in the Southern Slobozhanshchyna sector and near Kupiansk.",
       "location_name": "Charkiv",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
+        "usa",
         "ukraina",
-        "ryssland",
-        "usa"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -117,26 +156,26 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Charkiv",
-        "Ukraina"
+        "Ukraina",
+        "Charkiv"
       ]
     },
     {
       "id": "evt-2026-12-13-cd3e1c",
       "date": "2026-12-13",
       "timestamp": "2026-12-13T10:40:00+02:00",
-      "title_sv": "Transit of Ukrainian agricultural products through Poland serves both countries’ interests – expert",
+      "title_sv": "Transitering av ukrainska jordbruksprodukter genom Polen tjänar båda ländernas intressen – expert",
       "title_en": "Transit of Ukrainian agricultural products through Poland serves both countries’ interests – expert",
-      "summary_sv": "The transit of Ukrainian agricultural products through Poland is in the economic interests of both countries, as it generates revenue for Ukraine’s state budget and supports Polish businesses.",
+      "summary_sv": "Transiteringen av ukrainska jordbruksprodukter genom Polen ligger i båda ländernas ekonomiska intressen, eftersom den genererar intäkter till Ukrainas statsbudget och stöder polska företag.",
       "summary_en": "The transit of Ukrainian agricultural products through Poland is in the economic interests of both countries, as it generates revenue for Ukraine’s state budget and supports Polish businesses.",
       "location_name": "Polen & västra gränsen",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "eu",
-        "ukraina",
+        "usa",
         "uk",
-        "usa"
+        "ukraina",
+        "eu"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -156,28 +195,28 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
+        "Polen",
         "Ukraina",
-        "Infrastruktur",
-        "Polen"
+        "Infrastruktur"
       ]
     },
     {
       "id": "evt-2026-12-13-25d430",
       "date": "2026-12-13",
       "timestamp": "2026-12-13T10:40:00+02:00",
-      "title_sv": "Trump agrees to neutral ground for Putin talks after pressing Zelenskyy to visit Moscow",
+      "title_sv": "Trump går med på neutral mark för Putinsamtal efter att ha pressat Zelenskyy att besöka Moskva",
       "title_en": "Trump agrees to neutral ground for Putin talks after pressing Zelenskyy to visit Moscow",
-      "summary_sv": "Ukrainian President Volodymyr Zelenskyy persuaded U.S. President Donald Trump during a phone call that a meeting between Zelenskyy and Russian dictator Vladimir Putin must take place on neutral ground, Ukrainian news outlet TSN reported, citing a source familiar with the discussions.",
+      "summary_sv": "Ukrainas president Volodymyr Zelenskyy övertalade USA:s president Donald Trump under ett telefonsamtal att ett möte mellan Zelenskyy och den ryske diktatorn Vladimir Putin måste äga rum på neutral mark, rapporterade det ukrainska nyhetsmediet TSN, med hänvisning till en källa som är bekant med diskussionerna.",
       "summary_en": "Ukrainian President Volodymyr Zelenskyy persuaded U.S. President Donald Trump during a phone call that a meeting between Zelenskyy and Russian dictator Vladimir Putin must take place on neutral ground, Ukrainian news outlet TSN reported, citing a source familiar with the discussions.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
+        "ukraina",
         "eu",
         "usa",
-        "ryssland",
         "uk",
-        "ukraina"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -205,17 +244,17 @@
       "id": "evt-2026-12-13-a5ca41",
       "date": "2026-12-13",
       "timestamp": "2026-12-13T10:20:00+02:00",
-      "title_sv": "Russian attack sets warehouse ablaze in Ivano-Frankivsk, injures one",
+      "title_sv": "Rysk attack sätter lågor i Ivano-Frankivsk, skadar en",
       "title_en": "Russian attack sets warehouse ablaze in Ivano-Frankivsk, injures one",
-      "summary_sv": "A Russian attack set a warehouse ablaze in an industrial zone in Ivano-Frankivsk, damaging vehicles and non-residential buildings and injuring one person.",
+      "summary_sv": "En rysk attack satte ett lager i brand i ett industriområde i Ivano-Frankivsk, skadade fordon och andra byggnader och skadade en person.",
       "summary_en": "A Russian attack set a warehouse ablaze in an industrial zone in Ivano-Frankivsk, damaging vehicles and non-residential buildings and injuring one person.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
+        "usa",
         "ukraina",
-        "ryssland",
-        "usa"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -235,26 +274,26 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Civila mål",
-        "Ukraina"
+        "Ukraina",
+        "Civila mål"
       ]
     },
     {
       "id": "evt-2026-12-13-d98def",
       "date": "2026-12-13",
       "timestamp": "2026-12-13T10:00:00+02:00",
-      "title_sv": "Ukraine’s EU accession: Poland, several other EU states block opening of agricultural negotiation cluster",
+      "title_sv": "Ukrainas EU-anslutning: Polen, flera andra EU-stater blockerar öppnandet av jordbruksförhandlingsklustret",
       "title_en": "Ukraine’s EU accession: Poland, several other EU states block opening of agricultural negotiation cluster",
-      "summary_sv": "Poland, along with a group of several countries, is blocking the opening of Ukraine's accession negotiations in the area of agriculture. Warsaw is demanding additional guarantees for Polish farmers against the potential impact of integrating Ukraine’s agricultural sector into the European market.",
+      "summary_sv": "Polen, tillsammans med en grupp av flera länder, blockerar öppnandet av Ukrainas anslutningsförhandlingar på jordbruksområdet. Warszawa kräver ytterligare garantier för polska bönder mot den potentiella effekten av att integrera Ukrainas jordbrukssektor på den europeiska marknaden.",
       "summary_en": "Poland, along with a group of several countries, is blocking the opening of Ukraine's accession negotiations in the area of agriculture. Warsaw is demanding additional guarantees for Polish farmers against the potential impact of integrating Ukraine’s agricultural sector into the European market.",
       "location_name": "Polen & västra gränsen",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "eu",
-        "ukraina",
+        "usa",
         "uk",
-        "usa"
+        "ukraina",
+        "eu"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -274,25 +313,25 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Polen"
+        "Polen",
+        "Ukraina"
       ]
     },
     {
       "id": "evt-2026-12-13-64a0ac",
       "date": "2026-12-13",
       "timestamp": "2026-12-13T09:40:00+02:00",
-      "title_sv": "Trump says Putin will join G20 summit via Zoom",
+      "title_sv": "Trump säger att Putin kommer att gå med i G20-toppmötet via Zoom",
       "title_en": "Trump says Putin will join G20 summit via Zoom",
-      "summary_sv": "U.S. President Donald Trump said that Russian President Vladimir Putin would participate in the G20 summit virtually.",
+      "summary_sv": "USA:s president Donald Trump sa att Rysslands president Vladimir Putin praktiskt taget skulle delta i G20-toppmötet.",
       "summary_en": "U.S. President Donald Trump said that Russian President Vladimir Putin would participate in the G20 summit virtually.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
+        "usa",
         "ukraina",
-        "ryssland",
-        "usa"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -319,18 +358,18 @@
       "id": "evt-2026-12-13-96e1f2",
       "date": "2026-12-13",
       "timestamp": "2026-12-13T09:20:00+02:00",
-      "title_sv": "War update: 132 clashes on front line over past day, Kostiantynivka sector sees fiercest fighting",
+      "title_sv": "Krigsuppdatering: 132 sammandrabbningar på frontlinjen under det senaste dygnet, Kostiantynivka-sektorn ser hårdaste striderna",
       "title_en": "War update: 132 clashes on front line over past day, Kostiantynivka sector sees fiercest fighting",
-      "summary_sv": "On December 12, a total of 132 combat engagements between Ukraine’s Defense Forces and Russian invaders were recorded along the front line.",
+      "summary_sv": "Den 12 december registrerades totalt 132 stridsinsatser mellan Ukrainas försvarsstyrkor och ryska inkräktare längs frontlinjen.",
       "summary_en": "On December 12, a total of 132 combat engagements between Ukraine’s Defense Forces and Russian invaders were recorded along the front line.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
+        "usa",
         "uk",
         "ukraina",
-        "ryssland",
-        "usa"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -359,17 +398,17 @@
       "timestamp": "2026-12-13T09:15:29+00:00",
       "title_sv": "Ukraina: Trump uppger att Ukraina aldrig kommer få Patriotrobotar, inte ens betalda sådana – bjuder in 14 icke-G20 till toppmötet, men inte Ukraina – säger att ”Zelenskyj dödar massor med folk”",
       "title_en": "Ukraina: Trump uppger att Ukraina aldrig kommer få Patriotrobotar, inte ens betalda sådana – bjuder in 14 icke-G20 till toppmötet, men inte Ukraina – säger att ”Zelenskyj dödar massor med folk”",
-      "summary_sv": "USA:s despot Trump säger att Ukraina aldrig kommer få Patriotrobotar, alltså inte ens de som vi i Europa betalat för via Purl-systemet. Despoten i USA bjuder in 14 icke G20-länder till toppmötet i Florida och säger att Ukraina inte bjuds in för de är inte medlemmar i G20.",
+      "summary_sv": "USA:s despot Trump säger att Ukraina aldrig kommer få Patriotrobotar, alltså inte ens de som vi i Europa betalar för via Purl-systemet. Despoten i USA bjuder in 14 icke G20-länder till toppmötet i Florida och säger att Ukraina inte bjuds in för de är inte medlemmar i G20.",
       "summary_en": "USA:s despot Trump säger att Ukraina aldrig kommer få Patriotrobotar, alltså inte ens de som vi i Europa betalat för via Purl-systemet. Despoten i USA bjuder in 14 icke G20-länder till toppmötet i Florida och säger att Ukraina inte bjuds in för de är inte medlemmar i G20.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
+        "ukraina",
         "eu",
         "usa",
-        "ryssland",
         "uk",
-        "ukraina"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -433,9 +472,9 @@
       "id": "evt-2026-12-13-9ecf57",
       "date": "2026-12-13",
       "timestamp": "2026-12-13T09:01:00+02:00",
-      "title_sv": "Drone attacks damage heating facility in Mykolaiv region, two civilians injured",
+      "title_sv": "Drönarattacker skadar värmeanläggningen i Mykolaiv-regionen, två civila skadades",
       "title_en": "Drone attacks damage heating facility in Mykolaiv region, two civilians injured",
-      "summary_sv": "Two civilians were injured in drone attacks in Mykolaiv region over the past day, while a heating facility and a farm were damaged.",
+      "summary_sv": "Två civila skadades i drönareattacker i Mykolaiv-regionen under det senaste dygnet, medan en värmeanläggning och en gård skadades.",
       "summary_en": "Two civilians were injured in drone attacks in Mykolaiv region over the past day, while a heating facility and a farm were damaged.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
@@ -462,26 +501,26 @@
       "arkiverad": false,
       "tags": [
         "Drönare",
-        "Civila mål",
-        "Ukraina"
+        "Ukraina",
+        "Civila mål"
       ]
     },
     {
       "id": "evt-2026-12-13-0f91e2",
       "date": "2026-12-13",
       "timestamp": "2026-12-13T08:42:00+02:00",
-      "title_sv": "Russia’s war casualty toll in Ukraine up by 1,552 over past day",
+      "title_sv": "Rysslands krigsoffertal i Ukraina har ökat med 1 552 under det senaste dygnet",
       "title_en": "Russia’s war casualty toll in Ukraine up by 1,552 over past day",
-      "summary_sv": "Russia’s total combat losses in its full-scale invasion of Ukraine from February 24, 2022, to December 13, 2026, have reached approximately 1,684,111 personnel, including 1,552 over the past 24 hours.",
+      "summary_sv": "Rysslands totala stridsförluster i sin fullskaliga invasion av Ukraina från 24 februari 2022 till 13 december 2026 har nått cirka 1 684 111 personal, inklusive 1 552 under det senaste dygnet.",
       "summary_en": "Russia’s total combat losses in its full-scale invasion of Ukraine from February 24, 2022, to December 13, 2026, have reached approximately 1,684,111 personnel, including 1,552 over the past 24 hours.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
+        "usa",
         "uk",
         "ukraina",
-        "ryssland",
-        "usa"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -508,19 +547,19 @@
       "id": "evt-2026-12-13-165ee7",
       "date": "2026-12-13",
       "timestamp": "2026-12-13T08:23:00+02:00",
-      "title_sv": "Air defenses down 80 drones as Russia attacks Ukraine overnight",
+      "title_sv": "Luftförsvaret slår ner 80 drönare när Ryssland attackerar Ukraina över natten",
       "title_en": "Air defenses down 80 drones as Russia attacks Ukraine overnight",
-      "summary_sv": "Ukraine’s air defense forces neutralized 80 drones used by Russian invaders to attack the country since the evening of December 12.",
+      "summary_sv": "Ukrainas luftförsvarsstyrkor neutraliserade 80 drönare som använts av ryska inkräktare för att attackera landet sedan kvällen den 12 december.",
       "summary_en": "Ukraine’s air defense forces neutralized 80 drones used by Russian invaders to attack the country since the evening of December 12.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
+        "ukraina",
         "eu",
         "usa",
-        "ryssland",
         "uk",
-        "ukraina"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -541,25 +580,25 @@
       "arkiverad": false,
       "tags": [
         "Drönare",
-        "Ukraina",
-        "Luftförsvar"
+        "Luftförsvar",
+        "Ukraina"
       ]
     },
     {
       "id": "evt-2026-12-13-9de279",
       "date": "2026-12-13",
       "timestamp": "2026-12-13T08:05:00+02:00",
-      "title_sv": "Russian forces attack Dnipropetrovsk region overnight, damaging transport and energy infrastructure",
+      "title_sv": "Ryska styrkor attackerar Dnipropetrovsk-regionen över en natt och skadar transport- och energiinfrastruktur",
       "title_en": "Russian forces attack Dnipropetrovsk region overnight, damaging transport and energy infrastructure",
-      "summary_sv": "Russian forces attacked the Dnipropetrovsk region overnight with drones, FPV drones and artillery, damaging transport infrastructure, an energy facility and an office building.",
+      "summary_sv": "Ryska styrkor attackerade Dnipropetrovsk-regionen över natten med drönare, FPV-drönare och artilleri, skadade transportinfrastruktur, en energianläggning och en kontorsbyggnad.",
       "summary_en": "Russian forces attacked the Dnipropetrovsk region overnight with drones, FPV drones and artillery, damaging transport infrastructure, an energy facility and an office building.",
       "location_name": "Dnipro",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
+        "usa",
         "ukraina",
-        "ryssland",
-        "usa"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -580,8 +619,8 @@
       "arkiverad": false,
       "tags": [
         "Energi",
-        "Dnipro",
         "Ukraina",
+        "Dnipro",
         "Drönare"
       ]
     },
@@ -589,18 +628,18 @@
       "id": "evt-2026-12-13-7bcf3f",
       "date": "2026-12-13",
       "timestamp": "2026-12-13T07:56:00+02:00",
-      "title_sv": "NBU governor’s resignation: Will Andrii Pyshnyi’s exit hit the hryvnia and donor aid?",
+      "title_sv": "NBU-guvernörens avgång: Kommer Andrii Pyshnyis utträde att drabba hryvnian och givarstödet?",
       "title_en": "NBU governor’s resignation: Will Andrii Pyshnyi’s exit hit the hryvnia and donor aid?",
-      "summary_sv": "National Bank of Ukraine (NBU) Governor Andriy Pyshnyi has written a letter of resignation, with Ukrainian eurobonds falling 1–2% in response. NV Business examines what lies ahead for the hryvnia, macroeconomic stability and international financial assistance.",
+      "summary_sv": "Ukrainas centralbanks (NBU) guvernör Andriy Pyshnyi har skrivit ett avskedsbrev, där ukrainska euroobligationer faller 1–2 % som svar. NV Business undersöker vad som väntar för hryvnian, makroekonomisk stabilitet och internationellt finansiellt bistånd.",
       "summary_en": "National Bank of Ukraine (NBU) Governor Andriy Pyshnyi has written a letter of resignation, with Ukrainian eurobonds falling 1–2% in response. NV Business examines what lies ahead for the hryvnia, macroeconomic stability and international financial assistance.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "eu",
-        "ukraina",
+        "usa",
         "uk",
-        "usa"
+        "ukraina",
+        "eu"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -627,19 +666,19 @@
       "id": "evt-2026-12-13-5fef77",
       "date": "2026-12-13",
       "timestamp": "2026-12-13T07:42:00+02:00",
-      "title_sv": "Baltics and Balkans could be Russia’s next targets if it is not stopped in Ukraine – expert",
+      "title_sv": "Baltikum och Balkan kan bli Rysslands nästa mål om det inte stoppas i Ukraina – expert",
       "title_en": "Baltics and Balkans could be Russia’s next targets if it is not stopped in Ukraine – expert",
-      "summary_sv": "If Russia faces no adequate consequences for its aggression against Ukraine, Moscow may resort to further aggressive actions in Europe, particularly in the Baltic and Balkan regions.",
+      "summary_sv": "Om Ryssland inte får några adekvata konsekvenser för sin aggression mot Ukraina, kan Moskva ta till ytterligare aggressiva åtgärder i Europa, särskilt i Baltikum och Balkan.",
       "summary_en": "If Russia faces no adequate consequences for its aggression against Ukraine, Moscow may resort to further aggressive actions in Europe, particularly in the Baltic and Balkan regions.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
+        "ukraina",
         "eu",
         "usa",
-        "ryssland",
         "uk",
-        "ukraina"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -666,17 +705,17 @@
       "id": "evt-2026-12-13-2d0678",
       "date": "2026-12-13",
       "timestamp": "2026-12-13T07:18:00+02:00",
-      "title_sv": "Russian attack damages residential buildings in Poltava, one person injured",
+      "title_sv": "Rysk attack skadar bostadshus i Poltava, en person skadad",
       "title_en": "Russian attack damages residential buildings in Poltava, one person injured",
-      "summary_sv": "Russian forces attacked Poltava, with several explosions reported in the city. Damage to residential buildings was recorded at three locations, and one person was injured.",
+      "summary_sv": "Ryska styrkor attackerade Poltava, med flera explosioner rapporterade i staden. Skador på bostadshus registrerades på tre platser och en person skadades.",
       "summary_en": "Russian forces attacked Poltava, with several explosions reported in the city. Damage to residential buildings was recorded at three locations, and one person was injured.",
       "location_name": "Poltava",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
+        "usa",
         "ukraina",
-        "ryssland",
-        "usa"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -696,27 +735,27 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Civila mål",
         "Poltava",
-        "Ukraina"
+        "Ukraina",
+        "Civila mål"
       ]
     },
     {
       "id": "evt-2026-12-13-bc7e46",
       "date": "2026-12-13",
       "timestamp": "2026-12-13T06:30:00+02:00",
-      "title_sv": "Holiday ceasefire could pave way for broader peace deal within months, US envoy to NATO says",
+      "title_sv": "Vapenvila på semestern kan bana väg för ett bredare fredsavtal inom några månader, säger USA:s Natos sändebud",
       "title_en": "Holiday ceasefire could pave way for broader peace deal within months, US envoy to NATO says",
-      "summary_sv": "A holiday ceasefire between Ukraine and Russia could pave the way for a broader peace agreement within months, although there is no guarantee the truce will hold, U.S. Ambassador to NATO Matthew Whitaker said in an interview with Fox News on Dec. 11.",
+      "summary_sv": "En helgdagsvapenvila mellan Ukraina och Ryssland kan bana väg för ett bredare fredsavtal inom några månader, även om det inte finns någon garanti för att vapenvilan kommer att hålla, sa USA:s NATO-ambassadör Matthew Whitaker i en intervju med Fox News den 11 december.",
       "summary_en": "A holiday ceasefire between Ukraine and Russia could pave the way for a broader peace agreement within months, although there is no guarantee the truce will hold, U.S. Ambassador to NATO Matthew Whitaker said in an interview with Fox News on Dec. 11.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
+        "usa",
         "uk",
         "ukraina",
-        "ryssland",
-        "usa"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -744,16 +783,16 @@
       "id": "evt-2026-12-13-8ee702",
       "date": "2026-12-13",
       "timestamp": "2026-12-13T06:10:00+02:00",
-      "title_sv": "Power outage schedules to be in effect in most Ukrainian regions on Sunday",
+      "title_sv": "Schema för strömavbrott kommer att gälla i de flesta ukrainska regioner på söndag",
       "title_en": "Power outage schedules to be in effect in most Ukrainian regions on Sunday",
-      "summary_sv": "Scheduled power outages will be in effect around the clock in most regions of Ukraine on Sunday, December 13.",
+      "summary_sv": "Schemalagda strömavbrott kommer att gälla dygnet runt i de flesta regioner i Ukraina söndagen den 13 december.",
       "summary_en": "Scheduled power outages will be in effect around the clock in most regions of Ukraine on Sunday, December 13.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -781,18 +820,18 @@
       "id": "evt-2026-12-13-fe342d",
       "date": "2026-12-13",
       "timestamp": "2026-12-13T04:55:00+02:00",
-      "title_sv": "Russia builds military bases near Finland’s border faster than expected — army chief",
+      "title_sv": "Ryssland bygger militärbaser nära Finlands gräns snabbare än väntat - arméchef",
       "title_en": "Russia builds military bases near Finland’s border faster than expected — army chief",
-      "summary_sv": "Finnish Army Commander Lt. Gen. Pasi Välimäki said Russia is building new military bases near the Finnish border with unexpected speed. Almost all the soldiers meant to serve there are now fighting in Ukraine.",
+      "summary_sv": "Finska arméchefen generallöjtnant Pasi Välimäki sa att Ryssland bygger nya militärbaser nära den finska gränsen med oväntad hastighet. Nästan alla soldater som är tänkta att tjäna där strider nu i Ukraina.",
       "summary_en": "Finnish Army Commander Lt. Gen. Pasi Välimäki said Russia is building new military bases near the Finnish border with unexpected speed. Almost all the soldiers meant to serve there are now fighting in Ukraine.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
+        "usa",
         "uk",
         "ukraina",
-        "ryssland",
-        "usa"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -858,17 +897,17 @@
       "id": "evt-2026-12-13-db7ad1",
       "date": "2026-12-13",
       "timestamp": "2026-12-13T03:40:00+02:00",
-      "title_sv": "Ukraine’s Bars missile drone maker reports cyberattack and surveillance in Germany",
+      "title_sv": "Ukrainas tillverkare av missildrönare Bars rapporterar cyberattack och övervakning i Tyskland",
       "title_en": "Ukraine’s Bars missile drone maker reports cyberattack and surveillance in Germany",
-      "summary_sv": "The Ukrainian manufacturer of Bars missile drones has faced a cyberattack and surveillance of its production facility in Germany, with police detaining an unidentified individual who had been photographing the plant, a company representative told Euronews in an interview published on Dec. 12.",
+      "summary_sv": "Den ukrainska tillverkaren av Bars-missildrönare har utsatts för en cyberattack och övervakning av sin produktionsanläggning i Tyskland, där polisen grep en oidentifierad person som hade fotograferat anläggningen, sa en företagsrepresentant till Euronews i en intervju som publicerades den 12 december.",
       "summary_en": "The Ukrainian manufacturer of Bars missile drones has faced a cyberattack and surveillance of its production facility in Germany, with police detaining an unidentified individual who had been photographing the plant, a company representative told Euronews in an interview published on Dec. 12.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "eu",
+        "uk",
         "ukraina",
-        "uk"
+        "eu"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -947,19 +986,19 @@
       "id": "evt-2026-12-13-a3a6f7",
       "date": "2026-12-13",
       "timestamp": "2026-12-13T03:20:49+00:00",
-      "title_sv": "Ukraine war briefing: Putin to join G20 via video call, Trump says, as Zelenskyy slams Kyiv’s absence",
+      "title_sv": "Krigsbriefing i Ukraina: Putin går med i G20 via videosamtal, säger Trump, medan Zelenskyy kritiserar Kyjivs frånvaro",
       "title_en": "Ukraine war briefing: Putin to join G20 via video call, Trump says, as Zelenskyy slams Kyiv’s absence",
-      "summary_sv": "Trump, ahead of the summit in Miami, expresses confidence Putin will stop escalating the war.",
+      "summary_sv": "Trump, inför toppmötet i Miami, uttrycker förtroende för Putin kommer att sluta eskalera kriget.",
       "summary_en": "Trump, ahead of the summit in Miami, expresses confidence Putin will stop escalating the war.",
       "location_name": "Kyjiv",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
+        "ukraina",
         "eu",
         "usa",
-        "ryssland",
         "uk",
-        "ukraina"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -979,19 +1018,19 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Kyjiv",
         "Civila mål",
         "Ukraina",
-        "Robotanfall"
+        "Robotanfall",
+        "Kyjiv"
       ]
     },
     {
       "id": "evt-2026-12-13-10643b",
       "date": "2026-12-13",
       "timestamp": "2026-12-13T03:06:32+00:00",
-      "title_sv": "Momentum on the Battlefield but Terror in the Cities",
+      "title_sv": "Momentum på slagfältet men terror i städerna",
       "title_en": "Momentum on the Battlefield but Terror in the Cities",
-      "summary_sv": "This week: Why Ukraine's prospects going into 2027 have rarely been better, despite Russia's terror bombing. Also, Japan&#8217;s increased defence spending, SHIELD drone wall and AUKUS developments.",
+      "summary_sv": "Denna vecka: Varför Ukrainas utsikter att gå in i 2027 sällan har varit bättre, trots Rysslands terrorbombning. Dessutom Japans ökade försvarsutgifter, SHIELD drönarvägg och AUKUS-utvecklingen.",
       "summary_en": "This week: Why Ukraine's prospects going into 2027 have rarely been better, despite Russia's terror bombing. Also, Japan&#8217;s increased defence spending, SHIELD drone wall and AUKUS developments.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
@@ -1141,18 +1180,18 @@
       "id": "evt-2026-12-13-71d13f",
       "date": "2026-12-13",
       "timestamp": "2026-12-13T00:24:00+02:00",
-      "title_sv": "Putin must accept that Russia is not winning in Ukraine, British PM says",
+      "title_sv": "Putin måste acceptera att Ryssland inte vinner i Ukraina, säger brittisk premiärminister",
       "title_en": "Putin must accept that Russia is not winning in Ukraine, British PM says",
-      "summary_sv": "British Prime Minister Andy Burnham urged Russian President Vladimir Putin to acknowledge that neither side is winning Russia’s war against Ukraine and bring the fighting to an end, in an interview with The Telegraph on Dec. 11.",
+      "summary_sv": "Storbritanniens premiärminister Andy Burnham uppmanade Rysslands president Vladimir Putin att erkänna att ingen av parterna vinner Rysslands krig mot Ukraina och få striderna till ett slut, i en intervju med The Telegraph den 11 december.",
       "summary_en": "British Prime Minister Andy Burnham urged Russian President Vladimir Putin to acknowledge that neither side is winning Russia’s war against Ukraine and bring the fighting to an end, in an interview with The Telegraph on Dec. 11.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
+        "usa",
         "uk",
         "ukraina",
-        "ryssland",
-        "usa"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1179,19 +1218,19 @@
       "id": "evt-2026-12-12-ffa32d",
       "date": "2026-12-12",
       "timestamp": "2026-12-12T23:30:00+02:00",
-      "title_sv": "Trump conditions Ukraine visit on peace, insists Putin will stop sabotage in Europe",
+      "title_sv": "Trump villkorar Ukrainas besök för fred, insisterar på att Putin kommer att stoppa sabotage i Europa",
       "title_en": "Trump conditions Ukraine visit on peace, insists Putin will stop sabotage in Europe",
-      "summary_sv": "U.S. President Donald Trump said he would visit Ukraine at President Volodymyr Zelenskyy’s invitation once peace was achieved and asserted that Russian dictator Vladimir Putin would stop acts of sabotage against Europe during an appearance on Sky News.",
+      "summary_sv": "USA:s president Donald Trump sa att han skulle besöka Ukraina på president Volodymyr Zelenskyys inbjudan när freden uppnåtts och hävdade att den ryske diktatorn Vladimir Putin skulle stoppa sabotagehandlingar mot Europa under ett framträdande på Sky News.",
       "summary_en": "U.S. President Donald Trump said he would visit Ukraine at President Volodymyr Zelenskyy’s invitation once peace was achieved and asserted that Russian dictator Vladimir Putin would stop acts of sabotage against Europe during an appearance on Sky News.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
+        "ukraina",
         "eu",
         "usa",
-        "ryssland",
         "uk",
-        "ukraina"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1218,9 +1257,9 @@
       "id": "evt-2026-12-12-24cff5",
       "date": "2026-12-12",
       "timestamp": "2026-12-12T23:27:00+02:00",
-      "title_sv": "Ukrainian military become first in the world to conduct series of AI-assisted ground operations",
+      "title_sv": "Ukrainsk militär har blivit först i världen med att genomföra en rad AI-assisterade markoperationer",
       "title_en": "Ukrainian military become first in the world to conduct series of AI-assisted ground operations",
-      "summary_sv": "Units of the Ukrainian Defence Forces were the first in the world to carry out successful combat and logistical operations using artificial intelligence in ground-based robotic systems (GRS).",
+      "summary_sv": "Enheter från de ukrainska försvarsstyrkorna var de första i världen som genomförde framgångsrika strids- och logistiska operationer med hjälp av artificiell intelligens i markbaserade robotsystem (GRS).",
       "summary_en": "Units of the Ukrainian Defence Forces were the first in the world to carry out successful combat and logistical operations using artificial intelligence in ground-based robotic systems (GRS).",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
@@ -1256,16 +1295,16 @@
       "id": "evt-2026-12-12-f8df31",
       "date": "2026-12-12",
       "timestamp": "2026-12-12T23:19:36+00:00",
-      "title_sv": "Foreign firm that sold substandard troop gear to Ukraine in 2022 returns about $3.7 million after losing arbitration to its Defense Ministry",
+      "title_sv": "Utländskt företag som sålde undermåliga trupputrustning till Ukraina 2022 ger tillbaka cirka 3,7 miljoner dollar efter att ha förlorat skiljedomsförfarandet till sitt försvarsministerium",
       "title_en": "Foreign firm that sold substandard troop gear to Ukraine in 2022 returns about $3.7 million after losing arbitration to its Defense Ministry",
-      "summary_sv": "The supplier fought the ruling in Ukrainian courts and paid only after Kyiv moved to enforce it in the firm's home country.",
+      "summary_sv": "Leverantören kämpade mot domen i ukrainska domstolar och betalade först efter att Kyjiv flyttade för att verkställa den i företagets hemland.",
       "summary_en": "The supplier fought the ruling in Ukrainian courts and paid only after Kyiv moved to enforce it in the firm's home country.",
       "location_name": "Kyjiv",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1285,25 +1324,25 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Kyjiv",
-        "Ukraina"
+        "Ukraina",
+        "Kyjiv"
       ]
     },
     {
       "id": "evt-2026-12-12-153e17",
       "date": "2026-12-12",
       "timestamp": "2026-12-12T23:09:39+00:00",
-      "title_sv": "Ukrainian grain flooded Poland in 2023, and farmers blocked border. Now, Warsaw blocks farm chapter of Ukraine’s EU membership talks",
+      "title_sv": "Ukrainsk spannmål översvämmade Polen 2023 och bönder blockerade gränsen. Nu blockerar Warszawa gårdsavdelningen i Ukrainas EU-medlemskapsförhandlingar",
       "title_en": "Ukrainian grain flooded Poland in 2023, and farmers blocked border. Now, Warsaw blocks farm chapter of Ukraine’s EU membership talks",
-      "summary_sv": "Poland wants Ukrainian farms to meet every EU food rule by the day Ukraine joins.",
+      "summary_sv": "Polen vill att ukrainska gårdar ska uppfylla alla EU:s livsmedelsregler den dag Ukraina ansluter sig.",
       "summary_en": "Poland wants Ukrainian farms to meet every EU food rule by the day Ukraine joins.",
       "location_name": "Polen & västra gränsen",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
-        "eu",
+        "uk",
         "ukraina",
-        "uk"
+        "eu"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1323,8 +1362,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Polen"
+        "Polen",
+        "Ukraina"
       ]
     },
     {
@@ -1367,17 +1406,17 @@
       "id": "evt-2026-12-12-58ca21",
       "date": "2026-12-12",
       "timestamp": "2026-12-12T22:40:48+00:00",
-      "title_sv": "Called ungrateful by US Secretary of State, Zelenskyy names price Ukraine pays. It gives its people’s lives to keep NATO out of war, he says",
+      "title_sv": "Zelenskyy, kallad otacksam av USA:s utrikesminister, nämner priset som Ukraina betalar. Det ger sitt folks liv att hålla Nato utanför krig, säger han",
       "title_en": "Called ungrateful by US Secretary of State, Zelenskyy names price Ukraine pays. It gives its people’s lives to keep NATO out of war, he says",
-      "summary_sv": "Ukraine is grateful to its partners, Zelenskyy says, but the war is paid for with Ukrainian lives, not with words.",
+      "summary_sv": "Ukraina är tacksamt mot sina partners, säger Zelenskyy, men kriget betalas med ukrainska liv, inte med ord.",
       "summary_en": "Ukraine is grateful to its partners, Zelenskyy says, but the war is paid for with Ukrainian lives, not with words.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
+        "usa",
         "uk",
-        "usa"
+        "ukraina"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1404,18 +1443,18 @@
       "id": "evt-2026-12-12-9f9f86",
       "date": "2026-12-12",
       "timestamp": "2026-12-12T22:40:00+02:00",
-      "title_sv": "Trump pushes Zelenskyy toward Moscow talks with Putin, signals no new Patriots — FT",
+      "title_sv": "Trump driver Zelenskyy mot Moskva-samtal med Putin, signalerar inga nya patrioter - FT",
       "title_en": "Trump pushes Zelenskyy toward Moscow talks with Putin, signals no new Patriots — FT",
-      "summary_sv": "U.S. President Donald Trump accused Ukrainian President Volodymyr Zelenskyy of obstructing efforts to end the war and urged him to travel to Moscow for direct talks with Russian dictator Vladimir Putin during a tense phone call on Dec. 11.",
+      "summary_sv": "USA:s president Donald Trump anklagade Ukrainas president Volodymyr Zelenskyy för att hindra ansträngningarna att avsluta kriget och uppmanade honom att resa till Moskva för direkta samtal med den ryske diktatorn Vladimir Putin under ett spänt telefonsamtal den 11 december.",
       "summary_en": "U.S. President Donald Trump accused Ukrainian President Volodymyr Zelenskyy of obstructing efforts to end the war and urged him to travel to Moscow for direct talks with Russian dictator Vladimir Putin during a tense phone call on Dec. 11.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
+        "usa",
         "uk",
         "ukraina",
-        "ryssland",
-        "usa"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1520,16 +1559,16 @@
       "id": "evt-2026-12-12-6077d9",
       "date": "2026-12-12",
       "timestamp": "2026-12-12T21:44:00+02:00",
-      "title_sv": "Ukraine confirms strike on Novgorod plant that makes electronics for Iskanders and Kinzhals",
+      "title_sv": "Ukraina bekräftar attacken mot Novgorod-fabriken som tillverkar elektronik för Iskanders och Kinzhals",
       "title_en": "Ukraine confirms strike on Novgorod plant that makes electronics for Iskanders and Kinzhals",
-      "summary_sv": "Ukrainian defense forces attacked the OKB-Planeta plant in Veliky Novgorod on Dec. 11, which makes electronics for Iskander and Kinzhal ballistic missiles. A fire broke out on the company's grounds after the strike.",
+      "summary_sv": "Ukrainska försvarsstyrkor attackerade OKB-Planeta-fabriken i Veliky Novgorod den 11 december, som tillverkar elektronik för Iskander och Kinzhal ballistiska missiler. En brand utbröt på företagets område efter attacken.",
       "summary_en": "Ukrainian defense forces attacked the OKB-Planeta plant in Veliky Novgorod on Dec. 11, which makes electronics for Iskander and Kinzhal ballistic missiles. A fire broke out on the company's grounds after the strike.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1593,18 +1632,18 @@
       "id": "evt-2026-12-12-c32a20",
       "date": "2026-12-12",
       "timestamp": "2026-12-12T21:00:00+02:00",
-      "title_sv": "Belgrade-area blast site linked to firms Russia accused of supplying Ukraine",
+      "title_sv": "Sprängplats i Belgradområdet länkad till företag som Ryssland anklagas för att försörja Ukraina",
       "title_en": "Belgrade-area blast site linked to firms Russia accused of supplying Ukraine",
-      "summary_sv": "Serbia’s Prva Iskra Namenska defense plant in Barič, near Belgrade, where explosions occurred on Dec. 12, has links to ammunition manufacturers Krušik and Sloboda, both previously accused by Russia’s Foreign Intelligence Service (SVR) of supplying ammunition to Ukraine, The Insider reported on Dec. 12.",
+      "summary_sv": "Serbiens Prva Iskra Namenska försvarsanläggning i Barič, nära Belgrad, där explosioner inträffade den 12 december, har kopplingar till ammunitionstillverkarna Krušik och Sloboda, båda tidigare anklagade av Rysslands Foreign Intelligence Service (SVR) för att leverera ammunition till Ukraina, rapporterade The Insider den 12 december.",
       "summary_en": "Serbia’s Prva Iskra Namenska defense plant in Barič, near Belgrade, where explosions occurred on Dec. 12, has links to ammunition manufacturers Krušik and Sloboda, both previously accused by Russia’s Foreign Intelligence Service (SVR) of supplying ammunition to Ukraine, The Insider reported on Dec. 12.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
+        "usa",
         "uk",
         "ukraina",
-        "ryssland",
-        "usa"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "operationellt_mal",
@@ -1708,18 +1747,18 @@
       "id": "evt-2026-12-12-628c24",
       "date": "2026-12-12",
       "timestamp": "2026-12-12T20:15:54+00:00",
-      "title_sv": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
+      "title_sv": "Trump höjer rösten mot Zelenskyy och uppmanar till att resa till Moskva i ett spänt telefonsamtal, rapporterar FT",
       "title_en": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
-      "summary_sv": "US president reportedly questions Ukrainian president’s commitment to ending war Russia is waging in his country Donald Trump’s turbulent relationship with Volodymyr ⁠Zelenskyy has again hit trouble, with the US president reportedly raising his voice at his Ukrainian counterpart and questioning whether he was committed to ending the war being...",
+      "summary_sv": "USA:s president ifrågasätter enligt uppgift den ukrainska presidentens engagemang för att få ett slut på kriget.",
       "summary_en": "US president reportedly questions Ukrainian president’s commitment to ending war Russia is waging in his country Donald Trump’s turbulent relationship with Volodymyr ⁠Zelenskyy has again hit trouble, with the US president reportedly raising his voice at his Ukrainian counterpart and questioning whether he was committed to ending the war being...",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
+        "usa",
         "uk",
         "ukraina",
-        "ryssland",
-        "usa"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2201,16 +2240,16 @@
       "id": "evt-2026-12-12-0d94ba",
       "date": "2026-12-12",
       "timestamp": "2026-12-12T16:07:37+00:00",
-      "title_sv": "Ukraine marks Ground Forces Day with arsenal transformed. Army approved more than 2,000 new weapon types in 2025, up from 110 in 2022, commander says",
+      "title_sv": "Ukraina firar markstyrkans dag med omvandlad arsenal. Armén godkände mer än 2 000 nya vapentyper 2025, upp från 110 2022, säger befälhavaren",
       "title_en": "Ukraine marks Ground Forces Day with arsenal transformed. Army approved more than 2,000 new weapon types in 2025, up from 110 in 2022, commander says",
-      "summary_sv": "The Ground Forces commander warns that the count matters less than how the weapons perform at the front.",
+      "summary_sv": "Markförsvarets befälhavare varnar för att räkningen spelar mindre roll än hur vapnen presterar vid fronten.",
       "summary_en": "The Ground Forces commander warns that the count matters less than how the weapons perform at the front.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "operationellt_mal",
@@ -2310,17 +2349,17 @@
       "id": "evt-2026-12-12-b6f205",
       "date": "2026-12-12",
       "timestamp": "2026-12-12T15:52:51+00:00",
-      "title_sv": "Serbian explosives plant linked to shells reaching Ukraine blows up near Belgrade. 11 people die, over 1,600 seek medical help, as sabotage isn’t ruled out",
+      "title_sv": "Serbisk sprängämnesanläggning kopplad till granater som når Ukraina sprängs i luften nära Belgrad. 11 personer dör, över 1 600 söker medicinsk hjälp, eftersom sabotage inte är uteslutet",
       "title_en": "Serbian explosives plant linked to shells reaching Ukraine blows up near Belgrade. 11 people die, over 1,600 seek medical help, as sabotage isn’t ruled out",
-      "summary_sv": "Almost every house in a Serbian town is damaged as an explosives plant exploded.",
+      "summary_sv": "Nästan varje hus i en serbisk stad skadas när en sprängämnesfabrik exploderade.",
       "summary_en": "Almost every house in a Serbian town is damaged as an explosives plant exploded.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
+        "usa",
         "uk",
-        "usa"
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2842,45 +2881,6 @@
       "tags": [
         "Ukraina",
         "Drönare"
-      ]
-    },
-    {
-      "id": "evt-2026-12-12-93bed9",
-      "date": "2026-12-12",
-      "timestamp": "2026-12-12T12:20:00+02:00",
-      "title_sv": "Putin missbedömde Ukrainas motståndskraft och gränserna för Rysslands makt – turkisk expert",
-      "title_en": "Putin misjudged Ukraine’s resilience and limits of Russia’s power – Turkish expert",
-      "summary_sv": "En av anledningarna till den nuvarande situationen i Rysslands krig mot Ukraina kan ha varit Putins missräkningar angående ukrainares motståndskraft och förmåga att göra motstånd, såväl som Rysslands egna militära och ekonomiska kapacitet.",
-      "summary_en": "One of the reasons for the current situation in Russia’s war against Ukraine may have been Putin’s miscalculations regarding Ukrainians’ resilience and ability to resist, as well as Russia’s own military and economic capabilities.",
-      "location_name": "Ukraina (nationellt)",
-      "tidshorisont": "dagligen",
-      "geografiskt_omrade": "fria_ukraina",
-      "parter_intressenter": [
-        "usa",
-        "ukraina",
-        "ryssland",
-        "uk"
-      ],
-      "syfte": {
-        "kategori": "strategiskt_mal",
-        "beskrivning_sv": "Strategiskt mål: Slå ut civil energiförsörjning och vinterberedskap.",
-        "beskrivning_en": "Strategic goal: Incapacitate civilian heating and electrical resilience ahead of winter."
-      },
-      "egenskaper_anfallsmal": "energiproduktion",
-      "niva_vetskap_sannolikhet": {
-        "procent": 95,
-        "niva": "hog",
-        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
-        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
-      },
-      "effekt_maluppfyllnad": "delvis",
-      "kalla": "Ukrinform",
-      "kallurl": "https://www.ukrinform.net/rubric-ato/4194520-putin-misjudged-ukraines-resilience-and-limits-of-russias-power-turkish-expert.html",
-      "kallkategori": "Statlig nyhetsbyrå",
-      "arkiverad": false,
-      "tags": [
-        "Energi",
-        "Ukraina"
       ]
     }
   ],
