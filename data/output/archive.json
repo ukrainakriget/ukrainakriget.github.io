@@ -1,7 +1,46 @@
 {
-  "total_archived_events": 9384,
-  "last_archived_rotation": "2026-12-13T16:32:21.333993+00:00",
+  "total_archived_events": 9385,
+  "last_archived_rotation": "2026-12-13T17:02:16.814777+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-12-99562c",
+      "date": "2026-12-12",
+      "timestamp": "2026-12-12T18:59:00+02:00",
+      "title_sv": "Zelensky says he does not know why Trump trusts Putin",
+      "title_en": "Zelensky says he does not know why Trump trusts Putin",
+      "summary_sv": "Ukraine wants to end the war and therefore supports US President Donald Trump’s proposal for a ceasefire, but Russia does not want this.",
+      "summary_en": "Ukraine wants to end the war and therefore supports US President Donald Trump’s proposal for a ceasefire, but Russia does not want this.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "ryssland",
+        "ukraina",
+        "uk",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-polytics/4194609-zelensky-says-he-does-not-know-why-trump-trusts-putin.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Infrastruktur",
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-12-dee95f",
       "date": "2026-12-12",
@@ -1500,9 +1539,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
         "usa",
+        "ryssland",
         "uk"
       ],
       "syfte": {
