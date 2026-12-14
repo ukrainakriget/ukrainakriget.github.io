@@ -1,7 +1,45 @@
 {
-  "total_archived_events": 9421,
-  "last_archived_rotation": "2026-12-14T07:02:19.588986+00:00",
+  "total_archived_events": 9422,
+  "last_archived_rotation": "2026-12-14T07:32:01.829603+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-13-96e1f2",
+      "date": "2026-12-13",
+      "timestamp": "2026-12-13T09:20:00+02:00",
+      "title_sv": "War update: 132 clashes on front line over past day, Kostiantynivka sector sees fiercest fighting",
+      "title_en": "War update: 132 clashes on front line over past day, Kostiantynivka sector sees fiercest fighting",
+      "summary_sv": "On December 12, a total of 132 combat engagements between Ukraine’s Defense Forces and Russian invaders were recorded along the front line.",
+      "summary_en": "On December 12, a total of 132 combat engagements between Ukraine’s Defense Forces and Russian invaders were recorded along the front line.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ryssland",
+        "uk",
+        "usa",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4194688-war-update-132-clashes-on-front-line-over-past-day-kostiantynivka-sector-sees-fiercest-fighting.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-13-9ecf57",
       "date": "2026-12-13",
@@ -450,11 +488,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "eu",
-        "ryssland",
-        "ukraina",
         "usa",
-        "uk"
+        "ukraina",
+        "uk",
+        "eu",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -474,10 +512,10 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Civila mål",
-        "Robotanfall",
         "Kyjiv",
-        "Ukraina"
+        "Ukraina",
+        "Civila mål",
+        "Robotanfall"
       ]
     },
     {
@@ -796,9 +834,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
-        "uk",
         "ukraina",
-        "eu"
+        "eu",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -818,8 +856,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Polen",
-        "Ukraina"
+        "Ukraina",
+        "Polen"
       ]
     },
     {
@@ -1234,8 +1272,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Infrastruktur",
-        "Ukraina"
+        "Ukraina",
+        "Infrastruktur"
       ]
     },
     {
