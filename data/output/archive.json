@@ -1,7 +1,88 @@
 {
-  "total_archived_events": 9417,
-  "last_archived_rotation": "2026-12-14T06:04:55.403491+00:00",
+  "total_archived_events": 9419,
+  "last_archived_rotation": "2026-12-14T06:31:56.989387+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-13-165ee7",
+      "date": "2026-12-13",
+      "timestamp": "2026-12-13T08:23:00+02:00",
+      "title_sv": "Luftförsvaret slår ner 80 drönare när Ryssland attackerar Ukraina över natten",
+      "title_en": "Air defenses down 80 drones as Russia attacks Ukraine overnight",
+      "summary_sv": "Ukrainas luftförsvarsstyrkor neutraliserade 80 drönare som använts av ryska inkräktare för att attackera landet sedan kvällen den 12 december.",
+      "summary_en": "Ukraine’s air defense forces neutralized 80 drones used by Russian invaders to attack the country since the evening of December 12.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "eu_ees",
+      "parter_intressenter": [
+        "ryssland",
+        "ukraina",
+        "usa",
+        "eu",
+        "uk"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4194676-air-defenses-down-80-drones-as-russia-attacks-ukraine-overnight.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Drönare",
+        "Luftförsvar",
+        "Ukraina"
+      ]
+    },
+    {
+      "id": "evt-2026-12-13-9de279",
+      "date": "2026-12-13",
+      "timestamp": "2026-12-13T08:05:00+02:00",
+      "title_sv": "Russian forces attack Dnipropetrovsk region overnight, damaging transport and energy infrastructure",
+      "title_en": "Russian forces attack Dnipropetrovsk region overnight, damaging transport and energy infrastructure",
+      "summary_sv": "Russian forces attacked the Dnipropetrovsk region overnight with drones, FPV drones and artillery, damaging transport infrastructure, an energy facility and an office building.",
+      "summary_en": "Russian forces attacked the Dnipropetrovsk region overnight with drones, FPV drones and artillery, damaging transport infrastructure, an energy facility and an office building.",
+      "location_name": "Dnipro",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ukraina",
+        "usa",
+        "ryssland"
+      ],
+      "syfte": {
+        "kategori": "strategiskt_mal",
+        "beskrivning_sv": "Strategiskt mål: Slå ut civil energiförsörjning och vinterberedskap.",
+        "beskrivning_en": "Strategic goal: Incapacitate civilian heating and electrical resilience ahead of winter."
+      },
+      "egenskaper_anfallsmal": "energiproduktion",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4194672-russian-forces-attack-dnipropetrovsk-region-overnight-damaging-transport-and-energy-infrastructure.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina",
+        "Drönare",
+        "Energi",
+        "Dnipro"
+      ]
+    },
     {
       "id": "evt-2026-12-13-5fef77",
       "date": "2026-12-13",
@@ -286,18 +367,18 @@
       "id": "evt-2026-12-13-a3a6f7",
       "date": "2026-12-13",
       "timestamp": "2026-12-13T03:20:49+00:00",
-      "title_sv": "Ukraine war briefing: Putin to join G20 via video call, Trump says, as Zelenskyy slams Kyiv’s absence",
+      "title_sv": "Krigsbriefing i Ukraina: Putin går med i G20 via videosamtal, säger Trump, medan Zelenskyy kritiserar Kyjivs frånvaro",
       "title_en": "Ukraine war briefing: Putin to join G20 via video call, Trump says, as Zelenskyy slams Kyiv’s absence",
-      "summary_sv": "Trump, ahead of the summit in Miami, expresses confidence Putin will stop escalating the war.",
+      "summary_sv": "Trump, inför toppmötet i Miami, uttrycker förtroende för Putin kommer att sluta eskalera kriget.",
       "summary_en": "Trump, ahead of the summit in Miami, expresses confidence Putin will stop escalating the war.",
       "location_name": "Kyjiv",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ryssland",
-        "uk",
         "ukraina",
         "usa",
+        "ryssland",
+        "uk",
         "eu"
       ],
       "syfte": {
@@ -318,9 +399,9 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
+        "Robotanfall",
         "Civila mål",
         "Ukraina",
-        "Robotanfall",
         "Kyjiv"
       ]
     },
@@ -597,14 +678,14 @@
       "timestamp": "2026-12-12T23:19:36+00:00",
       "title_sv": "Utländskt företag som sålde undermåliga trupputrustning till Ukraina 2022 ger tillbaka cirka 3,7 miljoner dollar efter att ha förlorat skiljedomsförfarandet till sitt försvarsministerium",
       "title_en": "Foreign firm that sold substandard troop gear to Ukraine in 2022 returns about $3.7 million after losing arbitration to its Defense Ministry",
-      "summary_sv": "Leverantören kämpade mot domen i ukrainska domstolar och betalade först efter att Kyjiv flyttade för att verkställa den i företagets hemland.",
+      "summary_sv": "Leverantören bekämpade domen i ukrainska domstolar och betalade först efter att Kyjiv flyttade för att verkställa den i företagets hemland.",
       "summary_en": "The supplier fought the ruling in Ukrainian courts and paid only after Kyiv moved to enforce it in the firm's home country.",
       "location_name": "Kyjiv",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "uk",
-        "ukraina"
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -640,9 +721,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
-        "eu",
+        "ukraina",
         "uk",
-        "ukraina"
+        "eu"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -714,9 +795,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
+        "ukraina",
         "usa",
-        "uk",
-        "ukraina"
+        "uk"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1047,18 +1128,18 @@
       "id": "evt-2026-12-12-628c24",
       "date": "2026-12-12",
       "timestamp": "2026-12-12T20:15:54+00:00",
-      "title_sv": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
+      "title_sv": "Trump höjer rösten mot Zelenskyy och uppmanar till en resa till Moskva i ett spänt telefonsamtal, rapporterar FT",
       "title_en": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
-      "summary_sv": "US president reportedly questions Ukrainian president’s commitment to ending war Russia is waging in his country Donald Trump’s turbulent relationship with Volodymyr ⁠Zelenskyy has again hit trouble, with the US president reportedly raising his voice at his Ukrainian counterpart and questioning whether he was committed to ending the war being...",
+      "summary_sv": "USA:s president ifrågasätter enligt uppgift den ukrainska presidentens engagemang för att få ett slut på kriget.",
       "summary_en": "US president reportedly questions Ukrainian president’s commitment to ending war Russia is waging in his country Donald Trump’s turbulent relationship with Volodymyr ⁠Zelenskyy has again hit trouble, with the US president reportedly raising his voice at his Ukrainian counterpart and questioning whether he was committed to ending the war being...",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "usa",
-        "ryssland",
         "uk",
-        "ukraina"
+        "ukraina",
+        "usa",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
