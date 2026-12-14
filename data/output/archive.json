@@ -1,7 +1,45 @@
 {
-  "total_archived_events": 9424,
-  "last_archived_rotation": "2026-12-14T08:04:25.684698+00:00",
+  "total_archived_events": 9425,
+  "last_archived_rotation": "2026-12-14T08:21:08.971998+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-13-a5ca41",
+      "date": "2026-12-13",
+      "timestamp": "2026-12-13T10:20:00+02:00",
+      "title_sv": "Rysk attack sätter lågor i Ivano-Frankivsk, skadar en",
+      "title_en": "Russian attack sets warehouse ablaze in Ivano-Frankivsk, injures one",
+      "summary_sv": "En rysk attack satte ett lager i brand i ett industriområde i Ivano-Frankivsk, skadade fordon och andra byggnader och skadade en person.",
+      "summary_en": "A Russian attack set a warehouse ablaze in an industrial zone in Ivano-Frankivsk, damaging vehicles and non-residential buildings and injuring one person.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ryssland",
+        "ukraina",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "akta_syfte",
+        "beskrivning_sv": "Äkta syfte: Terrorisering och psykologisk utmattning av civilbefolkningen i urbana områden.",
+        "beskrivning_en": "Underlying purpose: Psychological attrition and terrorizing the civilian urban populace."
+      },
+      "egenskaper_anfallsmal": "helt_civila",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4194706-russian-attack-sets-warehouse-ablaze-in-ivanofrankivsk-injures-one.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Civila mål",
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-13-d98def",
       "date": "2026-12-13",
@@ -556,19 +594,19 @@
       "id": "evt-2026-12-13-a3a6f7",
       "date": "2026-12-13",
       "timestamp": "2026-12-13T03:20:49+00:00",
-      "title_sv": "Krigsbriefing i Ukraina: Putin går med i G20 via videosamtal, säger Trump, medan Zelenskyy kritiserar Kyjivs frånvaro",
+      "title_sv": "Ukraine war briefing: Putin to join G20 via video call, Trump says, as Zelenskyy slams Kyiv’s absence",
       "title_en": "Ukraine war briefing: Putin to join G20 via video call, Trump says, as Zelenskyy slams Kyiv’s absence",
-      "summary_sv": "Trump, inför toppmötet i Miami, uttrycker förtroende för Putin kommer att sluta eskalera kriget.",
+      "summary_sv": "Trump, ahead of the summit in Miami, expresses confidence Putin will stop escalating the war.",
       "summary_en": "Trump, ahead of the summit in Miami, expresses confidence Putin will stop escalating the war.",
       "location_name": "Kyjiv",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
+        "ukraina",
         "ryssland",
         "eu",
-        "usa",
         "uk",
-        "ukraina"
+        "usa"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -588,9 +626,9 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Civila mål",
-        "Ukraina",
         "Kyjiv",
+        "Ukraina",
+        "Civila mål",
         "Robotanfall"
       ]
     },
@@ -894,8 +932,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Kyjiv"
+        "Kyjiv",
+        "Ukraina"
       ]
     },
     {
@@ -910,8 +948,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
-        "ukraina",
         "eu",
+        "ukraina",
         "uk"
       ],
       "syfte": {
@@ -932,8 +970,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Polen",
-        "Ukraina"
+        "Ukraina",
+        "Polen"
       ]
     },
     {
@@ -985,8 +1023,8 @@
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
         "ukraina",
-        "usa",
-        "uk"
+        "uk",
+        "usa"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
