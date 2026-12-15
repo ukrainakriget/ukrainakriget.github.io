@@ -1,7 +1,46 @@
 {
-  "total_archived_events": 9487,
-  "last_archived_rotation": "2026-12-15T00:05:50.655774+00:00",
+  "total_archived_events": 9488,
+  "last_archived_rotation": "2026-12-15T00:35:27.280529+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-14-aeb46c",
+      "date": "2026-12-14",
+      "timestamp": "2026-12-14T02:30:00+02:00",
+      "title_sv": "Russia destroys Maritime Museum at Khortytsia National Reserve",
+      "title_en": "Russia destroys Maritime Museum at Khortytsia National Reserve",
+      "summary_sv": "Russian forces destroyed the Maritime Museum, part of the Khortytsia National Reserve, during a large-scale attack on Zaporizjzja on December 13.",
+      "summary_en": "Russian forces destroyed the Maritime Museum, part of the Khortytsia National Reserve, during a large-scale attack on Zaporizhzhia on December 13.",
+      "location_name": "Zaporizjzja",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "eu_ees",
+      "parter_intressenter": [
+        "usa",
+        "ryssland",
+        "eu",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-society/4194822-russia-destroys-maritime-museum-at-khortytsia-national-reserve.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina",
+        "Zaporizjzja"
+      ]
+    },
     {
       "id": "evt-2026-12-14-c71cb8",
       "date": "2026-12-14",
@@ -554,10 +593,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
         "usa",
-        "uk"
+        "uk",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -898,11 +937,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ukraina",
-        "ryssland",
         "eu",
+        "ukraina",
         "usa",
-        "uk"
+        "uk",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
