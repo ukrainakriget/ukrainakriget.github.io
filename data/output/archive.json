@@ -1,7 +1,45 @@
 {
-  "total_archived_events": 9868,
-  "last_archived_rotation": "2026-12-17T18:02:14.912761+00:00",
+  "total_archived_events": 9870,
+  "last_archived_rotation": "2026-12-17T18:24:54.947284+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-16-e9792b",
+      "date": "2026-12-16",
+      "timestamp": "2026-12-16T20:20:00+02:00",
+      "title_sv": "Ukraina, USA, ryska delegationer diskuterar mekanismer för att svara på överträdelser av vapenvilan – Budanov",
+      "title_en": "Ukraine, US, Russian delegations discuss mechanisms for responding to ceasefire violations – Budanov",
+      "summary_sv": "Representanter för delegationerna från Ukraina, USA och Ryssland diskuterade mekanismer för att dokumentera och reagera på eventuella brott mot en vapenvila under jul- och nyårshelgerna.",
+      "summary_en": "Representatives of the delegations from Ukraine, the United States and Russia discussed mechanisms for documenting and responding to any violations of a ceasefire during the Christmas and New Year holidays.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "ryssland",
+        "usa",
+        "ukraina",
+        "uk"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-polytics/4196047-ukraine-us-russian-delegations-discuss-mechanisms-for-responding-to-ceasefire-violations-budanov.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-16-5a2da5",
       "date": "2026-12-16",
@@ -307,6 +345,57 @@
         "Robotanfall",
         "Ukraina"
       ]
+    },
+    {
+      "id": "evt-2026-12-16-40d441",
+      "date": "2026-12-16",
+      "timestamp": "2026-12-16T18:22:36+00:00",
+      "title_sv": "Trumps team myser med Ryssland – finns det något slut i sikte på kriget i Ukraina? – Det senaste",
+      "title_en": "Trump’s team cosies up to Russia – is there any end in sight to the war in Ukraine? – The Latest",
+      "summary_sv": "Bilder som visar den ryske utrikesministern Sergej Lavrov gnugga axlar med Vita husets toppmästare inklusive JD Vance och Marco Rubio har fått en hård motreaktion. Bilderna, tagna vid Mar-a-Lago efter måndagens G20-middag, har väckt kritik mot ett toppmöte varefter en deklaration på 3 000 ord publicerades.",
+      "summary_en": "Pictures showing Russian foreign minister Sergei Lavrov rubbing shoulders with White House top brass including JD Vance and Marco Rubio have drawn a fierce backlash. The images, captured at Mar-a-Lago after Monday’s G20 dinner, have provoked criticism of a summit after which a 3,000-word declaration was published.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "uk",
+        "ukraina",
+        "usa",
+        "ryssland"
+      ],
+      "syfte": {
+        "kategori": "strategiskt_mal",
+        "beskrivning_sv": "Strategiskt mål: Konsolidera internationella allianser och försvarssamarbete.",
+        "beskrivning_en": "Strategic goal: Consolidate international alliances and security agreements."
+      },
+      "egenskaper_anfallsmal": "diplomatiskt_politiskt",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "bekraftad",
+        "motivering_sv": "Bekräftad av 2 samstämmiga rapporter från The Guardian (Ukraine) samt räddningstjänsten DSNS.",
+        "motivering_en": "Confirmed by 2 corroborating reports from The Guardian (Ukraine) and official emergency services."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "The Guardian (Ukraine)",
+      "kallurl": "https://www.theguardian.com/news/audio/2026/dec/16/trump-russia-any-end-in-sight-war-ukraine-the-latest",
+      "kallkategori": "Internationellt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina"
+      ],
+      "relaterade_kallor": [
+        {
+          "kalla": "The Guardian (Ukraine)",
+          "titel": "Hindrar Trumps vänskap med Putin fred i Ukraina? - Det senaste",
+          "url": "https://www.theguardian.com/news/video/2026/dec/16/is-trumps-friendship-with-putin-preventing-peace-in-ukraine-the-latest"
+        },
+        {
+          "kalla": "The Guardian (Ukraine)",
+          "titel": "Trumps team myser med Ryssland – finns det något slut i sikte på kriget i Ukraina? – Det senaste",
+          "url": "https://www.theguardian.com/news/audio/2026/dec/16/trump-russia-any-end-in-sight-war-ukraine-the-latest"
+        }
+      ],
+      "cluster_count": 2
     },
     {
       "id": "evt-2026-12-16-93a502",
@@ -930,9 +1019,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ukraina",
         "uk",
-        "eu"
+        "eu",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -952,8 +1041,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Infrastruktur"
+        "Infrastruktur",
+        "Ukraina"
       ]
     },
     {
@@ -1083,9 +1172,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
-        "usa"
+        "usa",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1312,10 +1401,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
-        "ryssland",
-        "ukraina",
         "uk",
-        "usa"
+        "ukraina",
+        "usa",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1388,8 +1477,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1409,9 +1498,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
         "Drönare",
-        "Kyjiv"
+        "Kyjiv",
+        "Ukraina"
       ]
     },
     {
@@ -1703,10 +1792,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
-        "ukraina",
         "uk",
-        "usa"
+        "ukraina",
+        "usa",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1726,8 +1815,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Infrastruktur"
+        "Infrastruktur",
+        "Ukraina"
       ]
     },
     {
@@ -1742,10 +1831,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
-        "ukraina",
         "uk",
-        "usa"
+        "ukraina",
+        "usa",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1765,8 +1854,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Infrastruktur"
+        "Infrastruktur",
+        "Ukraina"
       ]
     },
     {
@@ -3362,10 +3451,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "uk",
-        "ukraina",
-        "eu",
         "ryssland",
+        "eu",
+        "ukraina",
+        "uk",
         "usa"
       ],
       "syfte": {
@@ -3386,9 +3475,9 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
         "Infrastruktur",
-        "Zaporizjzja"
+        "Zaporizjzja",
+        "Ukraina"
       ]
     },
     {
