@@ -1,7 +1,44 @@
 {
-  "total_archived_events": 10154,
-  "last_archived_rotation": "2026-12-19T21:32:25.619461+00:00",
+  "total_archived_events": 10156,
+  "last_archived_rotation": "2026-12-19T22:02:15.295497+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-18-7e451f",
+      "date": "2026-12-18",
+      "timestamp": "2026-12-18T23:37:00+02:00",
+      "title_sv": "France provides Ukraine with over 100,000 doses of flu vaccine for military personnel",
+      "title_en": "France provides Ukraine with over 100,000 doses of flu vaccine for military personnel",
+      "summary_sv": "France has delivered a large batch of flu vaccines to Ukraine as part of international humanitarian assistance. The vaccines are intended for service members and civilian medical personnel treating them.",
+      "summary_en": "France has delivered a large batch of flu vaccines to Ukraine as part of international humanitarian assistance. The vaccines are intended for service members and civilian medical personnel treating them.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "eu_ees",
+      "parter_intressenter": [
+        "uk",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "akta_syfte",
+        "beskrivning_sv": "Äkta syfte: Terrorisering och psykologisk utmattning av civilbefolkningen i urbana områden.",
+        "beskrivning_en": "Underlying purpose: Psychological attrition and terrorizing the civilian urban populace."
+      },
+      "egenskaper_anfallsmal": "helt_civila",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-society/4196549-france-provides-ukraine-with-over-100000-doses-of-flu-vaccine-for-military-personnel.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Civila mål",
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-18-4725ca",
       "date": "2026-12-18",
@@ -229,6 +266,46 @@
       ]
     },
     {
+      "id": "evt-2026-12-18-f4bf5f",
+      "date": "2026-12-18",
+      "timestamp": "2026-12-18T21:45:15+00:00",
+      "title_sv": "Ukraina attackerar den ryska bron till Krim, säger Ryssland",
+      "title_en": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "summary_sv": "Tågtrafiken avbröts tillfälligt, sade Rysslands transportministerium, men omfattningen av skadorna är oklart.",
+      "summary_en": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "location_name": "Krym",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "ockuperade_ukraina",
+      "parter_intressenter": [
+        "uk",
+        "usa",
+        "ryssland",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "BBC News (Europe)",
+      "kallurl": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "kallkategori": "Internationellt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Krym",
+        "Ukraina",
+        "Infrastruktur"
+      ]
+    },
+    {
       "id": "evt-2026-12-18-d78ca6",
       "date": "2026-12-18",
       "timestamp": "2026-12-18T21:30:00+02:00",
@@ -391,9 +468,9 @@
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
         "usa",
+        "uk",
         "ukraina",
-        "ryssland",
-        "uk"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -413,8 +490,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Robotanfall"
+        "Robotanfall",
+        "Ukraina"
       ]
     },
     {
@@ -430,9 +507,9 @@
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
         "usa",
+        "uk",
         "ukraina",
-        "ryssland",
-        "uk"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "operationellt_mal",
@@ -452,8 +529,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Robotanfall"
+        "Robotanfall",
+        "Ukraina"
       ]
     },
     {
@@ -1460,9 +1537,9 @@
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
         "usa",
+        "uk",
         "ukraina",
-        "ryssland",
-        "uk"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1482,8 +1559,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Kyjiv",
         "Energi",
+        "Kyjiv",
         "Ukraina"
       ]
     },
@@ -1596,10 +1673,10 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Energi",
-        "Ukraina",
+        "Robotanfall",
         "Drönare",
-        "Robotanfall"
+        "Energi",
+        "Ukraina"
       ]
     },
     {
@@ -1654,9 +1731,9 @@
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
         "usa",
+        "uk",
         "ukraina",
-        "ryssland",
-        "uk"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1676,8 +1753,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Krym"
+        "Krym",
+        "Ukraina"
       ]
     },
     {
@@ -2053,8 +2130,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Robotanfall"
+        "Robotanfall",
+        "Ukraina"
       ]
     },
     {
@@ -2455,9 +2532,9 @@
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
         "usa",
+        "uk",
         "ukraina",
-        "ryssland",
-        "uk"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2477,10 +2554,10 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
+        "Infrastruktur",
         "Krym",
         "Drönare",
-        "Infrastruktur"
+        "Ukraina"
       ]
     },
     {
@@ -2534,9 +2611,9 @@
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
         "usa",
+        "uk",
         "ukraina",
-        "ryssland",
-        "uk"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2705,8 +2782,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Infrastruktur"
+        "Infrastruktur",
+        "Ukraina"
       ]
     },
     {
