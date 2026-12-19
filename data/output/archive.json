@@ -1,7 +1,83 @@
 {
-  "total_archived_events": 10062,
-  "last_archived_rotation": "2026-12-19T08:41:08.244664+00:00",
+  "total_archived_events": 10064,
+  "last_archived_rotation": "2026-12-19T09:05:47.321070+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-18-478e4c",
+      "date": "2026-12-18",
+      "timestamp": "2026-12-18T11:00:00+02:00",
+      "title_sv": "Ryska attacker lämnar konsumenter utan ström i sju regioner – Ukrenergo",
+      "title_en": "Russian attacks leave consumers without power in seven regions – Ukrenergo",
+      "summary_sv": "Från och med morgonen den 18 december har nya ryska attacker lämnat konsumenter utan el i sju regioner.",
+      "summary_en": "As of the morning of December 18, new Russian attacks have left consumers without electricity in seven regions.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ukraina",
+        "usa",
+        "uk",
+        "ryssland"
+      ],
+      "syfte": {
+        "kategori": "strategiskt_mal",
+        "beskrivning_sv": "Strategiskt mål: Slå ut civil energiförsörjning och vinterberedskap.",
+        "beskrivning_en": "Strategic goal: Incapacitate civilian heating and electrical resilience ahead of winter."
+      },
+      "egenskaper_anfallsmal": "energiproduktion",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-economy/4196618-russian-attacks-leave-consumers-without-power-in-seven-regions-ukrenergo.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Energi",
+        "Ukraina"
+      ]
+    },
+    {
+      "id": "evt-2026-12-18-9b055c",
+      "date": "2026-12-18",
+      "timestamp": "2026-12-18T10:45:00+02:00",
+      "title_sv": "Bilder visar Krimbron efter attack över natten",
+      "title_en": "Photos show Crimean Bridge after overnight attack",
+      "summary_sv": "Järnvägsbågen på den illegalt konstruerade Krimbron verkar stå kvar efter en rapporterad ny attack mot korsningen, rapporterade Crimean Wind Monitoring Telegram-kanalen den 18 december och publicerade vad den beskrev som nya fotografier av bron.",
+      "summary_en": "The railway arch of the illegally constructed Crimean Bridge appears to remain standing following a reported new attack on the crossing, the Crimean Wind monitoring Telegram channel reported on Dec. 18, publishing what it described as recent photographs of the bridge.",
+      "location_name": "Krym",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "ockuperade_ukraina",
+      "parter_intressenter": [
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "The New Voice of Ukraine",
+      "kallurl": "https://english.nv.ua/russian-war/photos-show-crimean-bridge-after-new-attack-50669173.html",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Infrastruktur",
+        "Krym",
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-18-56ddeb",
       "date": "2026-12-18",
@@ -946,10 +1022,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "uk",
         "ukraina",
-        "usa",
-        "ryssland"
+        "ryssland",
+        "uk",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1058,11 +1134,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
-        "usa",
-        "ryssland",
-        "uk",
         "eu",
-        "ukraina"
+        "usa",
+        "ukraina",
+        "ryssland",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1099,8 +1175,8 @@
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
         "ukraina",
-        "usa",
-        "ryssland"
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
