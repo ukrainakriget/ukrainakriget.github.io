@@ -1,7 +1,45 @@
 {
-  "total_archived_events": 10173,
-  "last_archived_rotation": "2026-12-20T06:03:12.236092+00:00",
+  "total_archived_events": 10174,
+  "last_archived_rotation": "2026-12-20T06:31:53.935513+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-19-5cdb47",
+      "date": "2026-12-19",
+      "timestamp": "2026-12-19T08:05:00+02:00",
+      "title_sv": "Ilsk oljeraffinaderi i Ryssland i brand efter attack, rapporterar sociala medier",
+      "title_en": "Ilsk oil refinery in Russia on fire after attack, social media reports",
+      "summary_sv": "Ett oljeraffinaderi har drabbats i Krasnodar Krai i Ryska federationen. En brand utbröt i anläggningen efter attacken.",
+      "summary_en": "An oil refinery has been hit in the Krasnodar Krai of the Russian Federation. A fire broke out at the facility following the attack.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ukraina",
+        "ryssland",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4196903-ilsk-oil-refinery-in-russia-on-fire-after-attack-social-media-reports.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Infrastruktur",
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-19-1f3e5d",
       "date": "2026-12-19",
@@ -214,11 +252,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ryssland",
-        "ukraina",
-        "usa",
         "eu",
-        "uk"
+        "usa",
+        "ukraina",
+        "uk",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -481,11 +519,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "ryssland",
-        "ukraina",
-        "usa",
         "eu",
-        "uk"
+        "usa",
+        "ukraina",
+        "uk",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -505,9 +543,9 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Kyjiv",
         "Civila mål",
         "Ukraina",
+        "Kyjiv",
         "Drönare"
       ]
     },
@@ -1125,16 +1163,16 @@
       "timestamp": "2026-12-18T20:48:06+00:00",
       "title_sv": "Kommer snart: Ukrainas Gripen-jaktare och deras dödliga Meteor-missiler",
       "title_en": "Coming soon: Ukraine’s Gripen fighters and their deadly Meteor missiles",
-      "summary_sv": "Med 120 km Meteor-missiler kan Ukrainas ex-svenska Gripen-jaktare trubba Rysslands glidbombningskampanj.",
+      "summary_sv": "Med 120 km Meteor-missiler kan Ukrainas ex-svenska Gripen-jaktare avtrubba Rysslands glidbombningskampanj.",
       "summary_en": "With 120-km Meteor missiles, Ukraine's ex-Swedish Gripen fighters could blunt Russia's glide-bombing campaign.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
+        "ukraina",
         "usa",
-        "uk",
         "ryssland",
-        "ukraina"
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1162,7 +1200,7 @@
       "id": "evt-2026-12-18-996c37",
       "date": "2026-12-18",
       "timestamp": "2026-12-18T20:48:02+00:00",
-      "title_sv": "En Flamingo flög rekordhöga 2 185 km för att träffa Rysslands Iskander-bränslefabrik i Perm. Ukraina hade skickat den på en ny rutt",
+      "title_sv": "En Flamingo flög rekordhöga 2 185 km för att träffa Rysslands bränslefabrik Iskander i Perm. Ukraina hade skickat den på en ny rutt",
       "title_en": "A Flamingo flew a record 2,185 km to hit Russia’s Iskander fuel plant in Perm. Ukraine had sent it on a new route",
       "summary_sv": "En ukrainsk kryssningsmissil träffade en rysk krutfabrik cirka 1 500 km bort. Men hur?",
       "summary_en": "A Ukrainian cruise missile hit a Russian gunpowder factory about 1,500 km away. But how?",
@@ -1170,10 +1208,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
+        "ukraina",
         "usa",
-        "uk",
         "ryssland",
-        "ukraina"
+        "uk"
       ],
       "syfte": {
         "kategori": "operationellt_mal",
