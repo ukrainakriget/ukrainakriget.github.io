@@ -1,7 +1,45 @@
 {
-  "total_archived_events": 10244,
-  "last_archived_rotation": "2026-12-20T22:02:17.322064+00:00",
+  "total_archived_events": 10246,
+  "last_archived_rotation": "2026-12-20T22:31:52.343354+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-20-d1a920",
+      "date": "2026-12-20",
+      "timestamp": "2026-12-20T00:24:00+02:00",
+      "title_sv": "Ryssland attackerar Naftogaz-anläggningar åtta gånger på en vecka",
+      "title_en": "Russia attacks Naftogaz facilities eight times in one week",
+      "summary_sv": "Ryska styrkor attackerade Naftogaz Groups anläggningar varje dag under den senaste veckan, med åtta attacker rapporterade under fem dagar. En anställd dödades och en annan skadades.",
+      "summary_en": "Russian forces attacked Naftogaz Group facilities every day over the past week, with eight strikes reported over five days. One employee was killed and another injured.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ryssland",
+        "usa",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-economy/4197040-russia-attacks-naftogaz-facilities-eight-times-in-one-week.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina",
+        "Infrastruktur"
+      ]
+    },
     {
       "id": "evt-2026-12-19-dadb80",
       "date": "2026-12-19",
@@ -162,6 +200,44 @@
       ]
     },
     {
+      "id": "evt-2026-12-19-cbcfc2",
+      "date": "2026-12-19",
+      "timestamp": "2026-12-19T22:22:00+00:00",
+      "title_sv": "\"Jag är inte säker på om många européer förstår hur farligt ögonblick vi befinner oss i nu är\": Kremls insider förklarar varför Putin ser Europa som ett parti i krig – The Guardian",
+      "title_en": "“I’m not sure if many Europeans understand just how dangerous moment we are in now is”: Kremlin insider explains why Putin sees Europe as party to war – The Guardian",
+      "summary_sv": "Rysslands skuggkrig i Europa och spionerna som tävlar om att läsa det.",
+      "summary_en": "Russia's shadow war in Europe and the spies racing to read it.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "eu_ees",
+      "parter_intressenter": [
+        "eu",
+        "ryssland",
+        "ukraina",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Euromaidan Press",
+      "kallurl": "https://euromaidanpress.com/2026/12/20/im-not-sure-if-many-europeans-understand-just-how-dangerous-moment-we-are-in-now-is-kremlin-insider-explains-why-putin-sees-europe-as-party-to-war-the-guardian/",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina"
+      ]
+    },
+    {
       "id": "evt-2026-12-19-9ce4a0",
       "date": "2026-12-19",
       "timestamp": "2026-12-19T22:17:00+02:00",
@@ -211,11 +287,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
+        "eu",
+        "uk",
         "ryssland",
         "ukraina",
-        "usa",
-        "eu",
-        "uk"
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -235,9 +311,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
+        "Polen",
         "Infrastruktur",
-        "Polen"
+        "Ukraina"
       ]
     },
     {
@@ -252,8 +328,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "eu",
         "uk",
+        "eu",
         "ukraina"
       ],
       "syfte": {
@@ -367,8 +443,8 @@
       "parter_intressenter": [
         "uk",
         "ryssland",
-        "usa",
-        "ukraina"
+        "ukraina",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -388,8 +464,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Drönare"
+        "Drönare",
+        "Ukraina"
       ]
     },
     {
@@ -463,9 +539,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
+        "Kyjiv",
         "Drönare",
-        "Ukraina",
-        "Kyjiv"
+        "Ukraina"
       ]
     },
     {
@@ -815,7 +891,7 @@
       "timestamp": "2026-12-19T18:33:48+00:00",
       "title_sv": "Ukraina anklagar mannen för en bilbomb i Kyjiv som dödade militärbefälhavaren",
       "title_en": "Ukraine charges man over Kyiv car bomb that killed military commander",
-      "summary_sv": "Ryskfödd 66-åring som flydde till Vitryssland misstänkt för att ha fört in fordon till Ukraina på instruktioner från Ryssland Ukrainas säkerhetstjänst har anklagat en man för att ha organiserat en bombning i centrala Kyjiv tidigare denna månad som dödade en dekorerad ukrainsk befälhavare och tre andra personer, har tjänstemän sagt.",
+      "summary_sv": "Ryskfödd 66-åring som flydde till Vitryssland misstänkt för att ha fört in fordon i Ukraina på instruktioner från Ryssland Ukrainas säkerhetstjänst har anklagat en man för att ha organiserat en bombdåd i centrala Kyjiv tidigare denna månad som dödade en dekorerad ukrainsk befälhavare och tre andra personer, har tjänstemän sagt.",
       "summary_en": "Russian-born 66-year-old who fled to Belarus suspected of bringing vehicle into Ukraine on instructions from Russia Ukraine’s security service has charged a man with organising a bombing in central Kyiv earlier this month that killed a decorated Ukrainian commander and three other people, officials have said.The Security Service of Ukraine,...",
       "location_name": "Kyjiv",
       "tidshorisont": "dagligen",
@@ -823,8 +899,8 @@
       "parter_intressenter": [
         "uk",
         "ryssland",
-        "usa",
-        "ukraina"
+        "ukraina",
+        "usa"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -844,8 +920,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Kyjiv"
+        "Kyjiv",
+        "Ukraina"
       ]
     },
     {
@@ -861,8 +937,8 @@
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
         "ryssland",
-        "usa",
-        "ukraina"
+        "ukraina",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1005,17 +1081,17 @@
       "timestamp": "2026-12-19T17:22:40+00:00",
       "title_sv": "Rumänien anklagar Ryssland för att ha attackerat tre lastfartyg i Natolandets vatten",
       "title_en": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "summary_sv": "Oron har ökat i Europa över ryska åtgärder mot länder som stöder Ukraina.",
+      "summary_sv": "Oron har ökat i hela Europa över ryska åtgärder mot länder som stöder Ukraina.",
       "summary_en": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
+        "eu",
+        "uk",
         "ryssland",
         "ukraina",
-        "usa",
-        "eu",
-        "uk"
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1167,8 +1243,8 @@
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
         "uk",
-        "usa",
-        "ukraina"
+        "ukraina",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1188,8 +1264,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Kyjiv"
+        "Kyjiv",
+        "Ukraina"
       ]
     },
     {
@@ -1782,8 +1858,8 @@
       "parter_intressenter": [
         "uk",
         "ryssland",
-        "usa",
-        "ukraina"
+        "ukraina",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1803,10 +1879,10 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
         "Zaporizjzja",
+        "Infrastruktur",
         "Drönare",
-        "Infrastruktur"
+        "Ukraina"
       ]
     },
     {
