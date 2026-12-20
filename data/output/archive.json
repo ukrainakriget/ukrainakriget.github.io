@@ -1,7 +1,45 @@
 {
-  "total_archived_events": 10162,
-  "last_archived_rotation": "2026-12-20T00:32:12.157943+00:00",
+  "total_archived_events": 10163,
+  "last_archived_rotation": "2026-12-20T01:02:34.117498+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-19-bbc7ac",
+      "date": "2026-12-19",
+      "timestamp": "2026-12-19T02:43:00+02:00",
+      "title_sv": "Democrats could push through Ukraine aid with March budget bill",
+      "title_en": "Democrats could push through Ukraine aid with March budget bill",
+      "summary_sv": "The incoming U.S. Congress will maintain strong bipartisan support for a new Ukraine military aid package, Rep. Rosa De Lauro, who is expected to lead the House Appropriations Committee, said on Dec. 18.",
+      "summary_en": "The incoming U.S. Congress will maintain strong bipartisan support for a new Ukraine military aid package, Rep. Rosa De Lauro, who is expected to lead the House Appropriations Committee, said on Dec. 18.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ukraina",
+        "usa",
+        "uk"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "The New Voice of Ukraine",
+      "kallurl": "https://english.nv.ua/nation/democrats-could-push-through-ukraine-aid-with-march-budget-bill-50669452.html",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Infrastruktur",
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-19-ade0c2",
       "date": "2026-12-19",
@@ -691,16 +729,16 @@
       "timestamp": "2026-12-18T20:48:06+00:00",
       "title_sv": "Kommer snart: Ukrainas Gripen-jaktare och deras dödliga Meteor-missiler",
       "title_en": "Coming soon: Ukraine’s Gripen fighters and their deadly Meteor missiles",
-      "summary_sv": "Med 120 km Meteor-missiler kan Ukrainas ex-svenska Gripen-jaktare trubba Rysslands glidbombningskampanj.",
+      "summary_sv": "Med 120 km Meteor-missiler kan Ukrainas ex-svenska Gripen-jaktare avtrubba Rysslands glidbombningskampanj.",
       "summary_en": "With 120-km Meteor missiles, Ukraine's ex-Swedish Gripen fighters could blunt Russia's glide-bombing campaign.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "usa",
-        "ukraina",
+        "uk",
         "ryssland",
-        "uk"
+        "usa",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -728,7 +766,7 @@
       "id": "evt-2026-12-18-996c37",
       "date": "2026-12-18",
       "timestamp": "2026-12-18T20:48:02+00:00",
-      "title_sv": "En Flamingo flög rekordhöga 2 185 km för att träffa Rysslands Iskander-bränslefabrik i Perm. Ukraina hade skickat den på en ny rutt",
+      "title_sv": "En Flamingo flög rekordhöga 2 185 km för att träffa Rysslands bränslefabrik Iskander i Perm. Ukraina hade skickat den på en ny rutt",
       "title_en": "A Flamingo flew a record 2,185 km to hit Russia’s Iskander fuel plant in Perm. Ukraine had sent it on a new route",
       "summary_sv": "En ukrainsk kryssningsmissil träffade en rysk krutfabrik cirka 1 500 km bort. Men hur?",
       "summary_en": "A Ukrainian cruise missile hit a Russian gunpowder factory about 1,500 km away. But how?",
@@ -736,10 +774,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "usa",
-        "ukraina",
+        "uk",
         "ryssland",
-        "uk"
+        "usa",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "operationellt_mal",
@@ -1766,10 +1804,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "usa",
-        "ukraina",
+        "uk",
         "ryssland",
-        "uk"
+        "usa",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1789,8 +1827,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Kyjiv",
         "Ukraina",
+        "Kyjiv",
         "Energi"
       ]
     },
@@ -1881,9 +1919,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
+        "ryssland",
         "usa",
-        "ukraina",
-        "ryssland"
+        "ukraina"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1904,9 +1942,9 @@
       "arkiverad": true,
       "tags": [
         "Ukraina",
+        "Robotanfall",
         "Energi",
-        "Drönare",
-        "Robotanfall"
+        "Drönare"
       ]
     },
     {
@@ -1960,10 +1998,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "usa",
-        "ukraina",
+        "uk",
         "ryssland",
-        "uk"
+        "usa",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2338,9 +2376,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
+        "uk",
         "usa",
-        "ukraina",
-        "uk"
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2753,7 +2791,7 @@
       "id": "evt-2026-12-18-afa5ea",
       "date": "2026-12-18",
       "timestamp": "2026-12-18T13:22:23+00:00",
-      "title_sv": "Ukraina attackerar Kerch-järnvägsbron som förbinder det annekterade Krim med Ryssland",
+      "title_sv": "Ukraina attackerar Kerchs järnvägsbro som förbinder det annekterade Krim med Ryssland",
       "title_en": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
       "summary_sv": "Tågtrafiken stoppades tillfälligt på återstående brospann efter att den parallella vägbanan störtades förra månaden. Ukrainska drönare har attackerat Kerch-järnvägsbron som förbinder den annekterade Krimhalvön med Ryssland, sade Moskva, efter att liknande attacker förra månaden fällde den parallella vägbanan.",
       "summary_en": "Train traffic temporarily halted on remaining span of bridge after parallel roadway was brought down last month Ukrainian drones have attacked the Kerch rail bridge linking the annexed Crimean peninsula to Russia, Moscow said, after similar strikes last month brought down the parallel roadway.The attacks led to a suspension of rail traffic but...",
@@ -2761,10 +2799,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "usa",
-        "ukraina",
+        "uk",
         "ryssland",
-        "uk"
+        "usa",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2786,8 +2824,8 @@
       "tags": [
         "Infrastruktur",
         "Ukraina",
-        "Krym",
-        "Drönare"
+        "Drönare",
+        "Krym"
       ]
     },
     {
