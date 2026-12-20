@@ -1,7 +1,46 @@
 {
-  "total_archived_events": 10197,
-  "last_archived_rotation": "2026-12-20T10:32:47.326998+00:00",
+  "total_archived_events": 10198,
+  "last_archived_rotation": "2026-12-20T11:02:49.740458+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-19-9abe6c",
+      "date": "2026-12-19",
+      "timestamp": "2026-12-19T12:42:00+02:00",
+      "title_sv": "Ukraina namnger misstänkt för terroristattack som dödade brig. General Sirchenko",
+      "title_en": "Ukraine names suspect in terrorist attack that killed Brig. Gen. Sirchenko",
+      "summary_sv": "Ukrainas säkerhetstjänst SBU har formellt namngett en misstänkt i frånvaro i terrorattacken i Kyjiv som dödade brig. General Serhii Sirchenko och tre andra personer den 11 december, rapporterade byrån den 19 december.",
+      "summary_en": "Ukraine’s SBU Security Service has formally named a suspect in absentia in the terrorist attack in Kyiv that killed Brig. Gen. Serhii Sirchenko and three other people on Dec. 11, the agency reported on Dec. 19.",
+      "location_name": "Kyjiv",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ukraina",
+        "usa",
+        "uk"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "The New Voice of Ukraine",
+      "kallurl": "https://english.nv.ua/russian-war/kyiv-car-bombing-suspect-charged-police-release-video-of-dec-11-blast-50669492.html",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina",
+        "Kyjiv",
+        "Infrastruktur"
+      ]
+    },
     {
       "id": "evt-2026-12-19-99b69e",
       "date": "2026-12-19",
@@ -590,8 +629,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "uk",
         "ryssland",
+        "uk",
         "ukraina"
       ],
       "syfte": {
@@ -1139,11 +1178,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "eu",
-        "ryssland",
-        "ukraina",
         "uk",
-        "usa"
+        "usa",
+        "ukraina",
+        "eu",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1406,11 +1445,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "eu",
-        "ryssland",
-        "ukraina",
         "uk",
-        "usa"
+        "usa",
+        "ukraina",
+        "eu",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -1430,9 +1469,9 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
+        "Civila mål",
         "Ukraina",
         "Drönare",
-        "Civila mål",
         "Kyjiv"
       ]
     },
