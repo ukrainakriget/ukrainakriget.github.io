@@ -1,7 +1,44 @@
 {
-  "total_archived_events": 10306,
-  "last_archived_rotation": "2026-12-21T16:06:03.803334+00:00",
+  "total_archived_events": 10307,
+  "last_archived_rotation": "2026-12-21T16:35:46.647285+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-20-50d61a",
+      "date": "2026-12-20",
+      "timestamp": "2026-12-20T18:29:00+02:00",
+      "title_sv": "Zelensky says Russia lost more than 26,000 troops in first half of December",
+      "title_en": "Zelensky says Russia lost more than 26,000 troops in first half of December",
+      "summary_sv": "During the first half of December, Defence Forces units on the front line recorded over 26,000 strikes against the occupiers.",
+      "summary_en": "During the first half of December, Defence Forces units on the front line recorded over 26,000 strikes against the occupiers.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "ryssland",
+        "usa",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4197272-zelensky-says-russia-lost-more-than-26000-troops-in-first-half-of-december.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-20-e0913b",
       "date": "2026-12-20",
@@ -396,11 +433,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "eu",
-        "ryssland",
-        "uk",
         "usa",
-        "ukraina"
+        "uk",
+        "ukraina",
+        "ryssland",
+        "eu"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -421,9 +458,9 @@
       "arkiverad": true,
       "tags": [
         "Ukraina",
-        "Drönare",
+        "Infrastruktur",
         "Kyjiv",
-        "Infrastruktur"
+        "Drönare"
       ]
     },
     {
@@ -1990,11 +2027,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "ryssland",
-        "ukraina",
-        "eu",
         "usa",
-        "uk"
+        "uk",
+        "ukraina",
+        "ryssland",
+        "eu"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2015,8 +2052,8 @@
       "arkiverad": true,
       "tags": [
         "Ukraina",
-        "Robotanfall",
-        "Krym"
+        "Krym",
+        "Robotanfall"
       ]
     },
     {
@@ -2068,9 +2105,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
+        "eu",
         "usa",
-        "ukraina",
-        "eu"
+        "ukraina"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
