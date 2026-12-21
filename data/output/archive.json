@@ -1,7 +1,101 @@
 {
-  "total_archived_events": 10289,
-  "last_archived_rotation": "2026-12-21T12:32:04.694959+00:00",
+  "total_archived_events": 10293,
+  "last_archived_rotation": "2026-12-21T13:05:56.863104+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-20-ba153a",
+      "date": "2026-12-20",
+      "timestamp": "2026-12-20T14:45:00+02:00",
+      "title_sv": "Ryska styrkor attackerade Kyjiv i morse och skadade en person",
+      "title_en": "Russian forces attack Kyiv this morning, injuring one person",
+      "summary_sv": "Ryssland attackerade Kyjiv med en drönare på morgonen den 20 december. UAV-skräp föll på en väg i huvudstadens Holosiyivskyi-distrikt.",
+      "summary_en": "Russia attacked Kyiv with a drone on the morning of Dec. 20. UAV debris fell on a road in the capital's Holosiyivskyi district.",
+      "location_name": "Kyjiv",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "usa",
+        "ryssland",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "The New Voice of Ukraine",
+      "kallurl": "https://english.nv.ua/nation/russia-attacks-kyiv-with-drone-this-morning-aftermath-50669630.html",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Kyjiv",
+        "Ukraina",
+        "Drönare"
+      ]
+    },
+    {
+      "id": "evt-2026-12-20-6f55c4",
+      "date": "2026-12-20",
+      "timestamp": "2026-12-20T14:45:00+02:00",
+      "title_sv": "200+ drones and missiles target Kerch bridge, rail traffic halted",
+      "title_en": "200+ drones and missiles target Kerch bridge, rail traffic halted",
+      "summary_sv": "Rail traffic across the Kerch Bridge has been suspended following an attack involving more than 200 drones and missiles, according to Russian-installed authorities in occupied Crimea.",
+      "summary_en": "Rail traffic across the Kerch Bridge has been suspended following an attack involving more than 200 drones and missiles, according to Russian-installed authorities in occupied Crimea.",
+      "location_name": "Krym",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "ockuperade_ukraina",
+      "parter_intressenter": [
+        "ryssland",
+        "usa",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "strategiskt_mal",
+        "beskrivning_sv": "Strategiskt mål: Slå ut civil energiförsörjning och vinterberedskap.",
+        "beskrivning_en": "Strategic goal: Incapacitate civilian heating and electrical resilience ahead of winter."
+      },
+      "egenskaper_anfallsmal": "energiproduktion",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "bekraftad",
+        "motivering_sv": "Bekräftad av 2 samstämmiga rapporter från Ukrinform samt räddningstjänsten DSNS.",
+        "motivering_en": "Confirmed by 2 corroborating reports from Ukrinform and official emergency services."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4197195-200-drones-and-missiles-target-kerch-bridge-rail-traffic-halted.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Drönare",
+        "Energi",
+        "Infrastruktur",
+        "Krym",
+        "Robotanfall",
+        "Ukraina"
+      ],
+      "relaterade_kallor": [
+        {
+          "kalla": "Ukrinform",
+          "titel": "200+ drones and missiles target Kerch bridge, rail traffic halted",
+          "url": "https://www.ukrinform.net/rubric-ato/4197195-200-drones-and-missiles-target-kerch-bridge-rail-traffic-halted.html"
+        },
+        {
+          "kalla": "Ukrinform",
+          "titel": "Ryska myndigheter rapporterar blackout över det ockuperade Krim",
+          "url": "https://www.ukrinform.net/rubric-ato/4197238-russian-authorities-report-blackout-across-occupied-crimea.html"
+        }
+      ],
+      "cluster_count": 2
+    },
     {
       "id": "evt-2026-12-20-128b99",
       "date": "2026-12-20",
@@ -237,6 +331,42 @@
       ]
     },
     {
+      "id": "evt-2026-12-20-dd3a8b",
+      "date": "2026-12-20",
+      "timestamp": "2026-12-20T13:00:00+00:00",
+      "title_sv": "Two years ago, Ukraine was desperately short of artillery shells. Now it makes half of them, and its own howitzers",
+      "title_en": "Two years ago, Ukraine was desperately short of artillery shells. Now it makes half of them, and its own howitzers",
+      "summary_sv": "Without much fanfare, Ukraine has addressed one of its biggest battlefield crises: a shortage of 155-mm artillery shells.",
+      "summary_en": "Without much fanfare, Ukraine has addressed one of its biggest battlefield crises: a shortage of 155-mm artillery shells.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ukraina",
+        "uk"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Euromaidan Press",
+      "kallurl": "https://euromaidanpress.com/2026/12/20/end-artillery-crisis/",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina"
+      ]
+    },
+    {
       "id": "evt-2026-12-20-c0e8a4",
       "date": "2026-12-20",
       "timestamp": "2026-12-20T12:44:00+02:00",
@@ -273,6 +403,46 @@
         "Ukraina",
         "Krym",
         "Infrastruktur"
+      ]
+    },
+    {
+      "id": "evt-2026-12-20-ade2dc",
+      "date": "2026-12-20",
+      "timestamp": "2026-12-20T12:38:11+00:00",
+      "title_sv": "The 2,000 Ukrainian civilians Russia should never have taken: Kyiv sends the list, and every captive is promised a parcel",
+      "title_en": "The 2,000 Ukrainian civilians Russia should never have taken: Kyiv sends the list, and every captive is promised a parcel",
+      "summary_sv": "Russia holds them in breach of international humanitarian law, Kyiv says, yet Ukraine has no Russian civilians to swap and is asking Washington to help get them out.",
+      "summary_en": "Russia holds them in breach of international humanitarian law, Kyiv says, yet Ukraine has no Russian civilians to swap and is asking Washington to help get them out.",
+      "location_name": "Kyjiv",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "usa",
+        "uk",
+        "ukraina",
+        "ryssland"
+      ],
+      "syfte": {
+        "kategori": "akta_syfte",
+        "beskrivning_sv": "Äkta syfte: Terrorisering och psykologisk utmattning av civilbefolkningen i urbana områden.",
+        "beskrivning_en": "Underlying purpose: Psychological attrition and terrorizing the civilian urban populace."
+      },
+      "egenskaper_anfallsmal": "helt_civila",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Euromaidan Press",
+      "kallurl": "https://euromaidanpress.com/2026/12/20/the-2000-ukrainian-civilians-russia-should-never-have-taken-kyiv-sends-the-list-and-every-captive-is-promised-a-parcel/",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Kyjiv",
+        "Ukraina",
+        "Civila mål"
       ]
     },
     {
@@ -433,17 +603,17 @@
       "id": "evt-2026-12-20-3df79e",
       "date": "2026-12-20",
       "timestamp": "2026-12-20T12:02:49+00:00",
-      "title_sv": "Rumäniens president är säker på att drönarna som träffade tre fartyg utanför Natos kust var ryska och kom från det ockuperade Krim: \"Beviset är deras bana\"",
+      "title_sv": "Romania’s president is certain the drones that hit three vessels off NATO’s coast were Russian and came from occupied Crimea: “The proof is their trajectory”",
       "title_en": "Romania’s president is certain the drones that hit three vessels off NATO’s coast were Russian and came from occupied Crimea: “The proof is their trajectory”",
-      "summary_sv": "Flygvägarna avgjorde det för Bukarest, medan Natos egen talesperson fortfarande lämnar tillskrivningen till Rumänien.",
+      "summary_sv": "The flight paths settled it for Bucharest, while NATO's own spokesperson still leaves the attribution to Romania.",
       "summary_en": "The flight paths settled it for Bucharest, while NATO's own spokesperson still leaves the attribution to Romania.",
       "location_name": "Krym",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
         "usa",
-        "ryssland",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -463,8 +633,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
         "Krym",
+        "Ukraina",
         "Drönare"
       ]
     },
@@ -548,17 +718,17 @@
       "id": "evt-2026-12-20-8573e3",
       "date": "2026-12-20",
       "timestamp": "2026-12-20T11:26:51+00:00",
-      "title_sv": "Serbien ber utländska utredare om hjälp när amerikansk underrättelsetjänst pekar på Rysslands militära spioner över TNT-anläggningens sprängningar",
+      "title_sv": "Serbia asks foreign investigators for help as US intelligence points to Russia’s military spies over the TNT plant blasts",
       "title_en": "Serbia asks foreign investigators for help as US intelligence points to Russia’s military spies over the TNT plant blasts",
-      "summary_sv": "Belgrad vill att externa experter ska avgöra om ett brott mot arbetsrutiner eller avsiktligt sabotage förstörde fabriken och härjade staden runt den.",
+      "summary_sv": "Belgrade wants outside experts to settle whether a breach of work procedures or deliberate sabotage wrecked the factory and ravaged the town around it.",
       "summary_en": "Belgrade wants outside experts to settle whether a breach of work procedures or deliberate sabotage wrecked the factory and ravaged the town around it.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
         "usa",
-        "ryssland",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "operationellt_mal",
@@ -738,18 +908,18 @@
       "id": "evt-2026-12-20-988772",
       "date": "2026-12-20",
       "timestamp": "2026-12-20T10:29:59+00:00",
-      "title_sv": "En tjeckisk flygplanstillverkare kommer att bygga fyra L-39 Skyfox-jetplan i Ukraina för att jaga ryska drönare, medan Kyjiv fortfarande hoppas på de L-159-attackjetplan som den först ville ha",
+      "title_sv": "A Czech planemaker will build Ukraine four L-39 Skyfox jets to hunt Russian drones, while Kyiv still hopes for the L-159 attack jets it first wanted",
       "title_en": "A Czech planemaker will build Ukraine four L-39 Skyfox jets to hunt Russian drones, while Kyiv still hopes for the L-159 attack jets it first wanted",
-      "summary_sv": "Prag uteslöt att sälja arméns L-159, och nya Skyfox fick kontraktet.",
+      "summary_sv": "Prague ruled out selling the army's L-159s, and the new Skyfox got the contract.",
       "summary_en": "Prague ruled out selling the army's L-159s, and the new Skyfox got the contract.",
       "location_name": "Kyjiv",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
         "usa",
-        "ryssland",
+        "uk",
         "ukraina",
-        "uk"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -769,9 +939,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
+        "Drönare",
         "Kyjiv",
-        "Drönare"
+        "Ukraina"
       ]
     },
     {
@@ -818,17 +988,17 @@
       "id": "evt-2026-12-20-873fde",
       "date": "2026-12-20",
       "timestamp": "2026-12-20T10:20:10+00:00",
-      "title_sv": "Ryssland hugger ut en väg ur Kerchbrons järnvägsspännvidd, en månad efter att ha förlorat vägbågen – och bron attackeras igen",
+      "title_sv": "Russia carves a road out of the Kerch bridge’s rail span, a month after losing the road arch—and the bridge is attacked again",
       "title_en": "Russia carves a road out of the Kerch bridge’s rail span, a month after losing the road arch—and the bridge is attacked again",
-      "summary_sv": "Att ta bort ett spår från tågen är ett stopp som lämnar järnvägen med mindre kapacitet, och spännvidden den beror på förblir ett mål.",
+      "summary_sv": "Taking a track away from the trains is a stopgap that leaves the railway with less capacity, and the span it depends on remains a target.",
       "summary_en": "Taking a track away from the trains is a stopgap that leaves the railway with less capacity, and the span it depends on remains a target.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
         "usa",
-        "ryssland",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -848,8 +1018,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Infrastruktur"
+        "Infrastruktur",
+        "Ukraina"
       ]
     },
     {
@@ -962,8 +1132,8 @@
       "kallkategori": "Militäranalytiker & författare",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Infrastruktur"
+        "Infrastruktur",
+        "Ukraina"
       ]
     },
     {
@@ -1393,17 +1563,17 @@
       "id": "evt-2026-12-20-bbb54e",
       "date": "2026-12-20",
       "timestamp": "2026-12-20T05:00:57+00:00",
-      "title_sv": "\"Diktatorer arbetar bättre och bättre tillsammans\": den vitryska aktivisten Ales Bialiatski om kampen för demokrati i Europa",
+      "title_sv": "‘Dictators are working better and better together’: Belarusian activist Ales Bialiatski on fight for democracy in Europe",
       "title_en": "‘Dictators are working better and better together’: Belarusian activist Ales Bialiatski on fight for democracy in Europe",
-      "summary_sv": "Nobels fredspristagare säger att detta är \"den sista uppblossningen av det postsovjetiska förflutna\", men han är fortfarande tydlig med hotet mot friheten som dessa regimer utgör. Efter 1 613 dagar i ett vitryskt fångläger trodde inte människorättsaktivisten Ales Bialiatski att han var på väg att bli frigiven.",
+      "summary_sv": "Nobel peace prize winner says this is ‘the last flare-up of the post-Soviet past’ but he remains clear about the threat to freedom these regimes pose After 1,613 days in a Belarusian prison camp, the human rights activist Ales Bialiatski did not believe he was about to be freed.",
       "summary_en": "Nobel peace prize winner says this is ‘the last flare-up of the post-Soviet past’ but he remains clear about the threat to freedom these regimes pose After 1,613 days in a Belarusian prison camp, the human rights activist Ales Bialiatski did not believe he was about to be freed.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
-        "usa",
         "eu",
-        "ukraina"
+        "ukraina",
+        "usa"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1505,18 +1675,18 @@
       "id": "evt-2026-12-20-65d7ec",
       "date": "2026-12-20",
       "timestamp": "2026-12-20T02:20:41+00:00",
-      "title_sv": "Krigsbriefing i Ukraina: Rumänien tvivlar inte på att Ryssland är ansvarigt för drönareattacker i Svarta havet",
+      "title_sv": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea",
       "title_en": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea",
-      "summary_sv": "Europeiska ledare anklagar Moskva för \"eskalering\" efter att handelsfartyg träffat på fredagen; två människor dödades i Ukrainas Zaporizjzja.",
+      "summary_sv": "European leaders accuse Moscow of ‘escalation’ after merchant vessels hit on Friday; two people killed in Ukraine’s Zaporizjzja.",
       "summary_en": "European leaders accuse Moscow of ‘escalation’ after merchant vessels hit on Friday; two people killed in Ukraine’s Zaporizhzhia.",
       "location_name": "Zaporizjzja",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
+        "ryssland",
         "usa",
         "eu",
         "ukraina",
-        "ryssland",
         "uk"
       ],
       "syfte": {
@@ -1537,9 +1707,9 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Infrastruktur",
         "Zaporizjzja",
+        "Infrastruktur",
+        "Ukraina",
         "Drönare"
       ]
     },
