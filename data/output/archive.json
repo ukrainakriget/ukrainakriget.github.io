@@ -1,7 +1,84 @@
 {
-  "total_archived_events": 10429,
-  "last_archived_rotation": "2026-12-22T18:02:31.770423+00:00",
+  "total_archived_events": 10431,
+  "last_archived_rotation": "2026-12-22T18:32:13.446828+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-21-88bdd0",
+      "date": "2026-12-21",
+      "timestamp": "2026-12-21T20:24:00+02:00",
+      "title_sv": "Drone attack on Zhmerynka leaves 12 injured, one dead",
+      "title_en": "Drone attack on Zhmerynka leaves 12 injured, one dead",
+      "summary_sv": "The injury toll from a Russian drone attack on Zhmerinka, Vinnytsia region, has risen to 12. One person was also killed.",
+      "summary_en": "The injury toll from a Russian drone attack on Zhmerinka, Vinnytsia region, has risen to 12. One person was also killed.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ryssland",
+        "usa",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4197637-drone-attack-on-zhmerynka-leaves-12-injured-one-dead.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Drönare",
+        "Ukraina"
+      ]
+    },
+    {
+      "id": "evt-2026-12-21-740aeb",
+      "date": "2026-12-21",
+      "timestamp": "2026-12-21T20:09:00+02:00",
+      "title_sv": "Nya ryska attacker mot Zaporizjzja skadar fyra, skadar bilar och byggnader",
+      "title_en": "New Russian attacks on Zaporizhzhia injure four, damage cars and buildings",
+      "summary_sv": "Ryska styrkor har återigen attackerat Zaporizhzhias Voznesenivskyi-distrikt, skadat tre personer och skadat civila fordon, rapporterade lokala myndigheter.",
+      "summary_en": "Russian forces have again attacked Zaporizhzhia’s Voznesenivskyi district, injuring three people and damaging civilian vehicles, local authorities reported.",
+      "location_name": "Zaporizjzja",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ukraina",
+        "usa",
+        "ryssland"
+      ],
+      "syfte": {
+        "kategori": "akta_syfte",
+        "beskrivning_sv": "Äkta syfte: Terrorisering och psykologisk utmattning av civilbefolkningen i urbana områden.",
+        "beskrivning_en": "Underlying purpose: Psychological attrition and terrorizing the civilian urban populace."
+      },
+      "egenskaper_anfallsmal": "helt_civila",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4197633-new-russian-attacks-on-zaporizhzhia-injure-four-damage-cars-and-buildings.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina",
+        "Zaporizjzja",
+        "Civila mål"
+      ]
+    },
     {
       "id": "evt-2026-12-21-b05aa6",
       "date": "2026-12-21",
@@ -1035,7 +1112,7 @@
       "id": "evt-2026-12-21-a7f982",
       "date": "2026-12-21",
       "timestamp": "2026-12-21T15:43:38+00:00",
-      "title_sv": "Den ukrainska vapentillverkaren Fire Point byggde delar av Rysslands Kerch-bro från Moskvas egna ritningar – och testade sedan en stålskärande drönare på dem",
+      "title_sv": "Den ukrainska vapentillverkaren Fire Point byggde delar av Rysslands Kerch-bro från Moskvas egna ritningar - och testade sedan en stålskärande drönare på dem",
       "title_en": "Ukrainian arms maker Fire Point built pieces of Russia’s Kerch bridge from Moscow’s own blueprints—then tested a steel-cutting drone on them",
       "summary_sv": "Projektet på 37,5 miljoner dollar kom ur företagets egen ficka, innan missiler och drönare träffade den riktiga bron.",
       "summary_en": "The $37.5 million project came out of the company's own pocket, before missiles and drones hit the real bridge.",
@@ -1043,10 +1120,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
         "usa",
-        "uk"
+        "uk",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1066,10 +1143,10 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Infrastruktur",
         "Ukraina",
+        "Robotanfall",
         "Drönare",
-        "Robotanfall"
+        "Infrastruktur"
       ]
     },
     {
@@ -1652,10 +1729,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
         "usa",
-        "uk"
+        "uk",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1676,10 +1753,10 @@
       "arkiverad": true,
       "tags": [
         "Kyjiv",
+        "Ukraina",
         "Robotanfall",
         "Drönare",
-        "Infrastruktur",
-        "Ukraina"
+        "Infrastruktur"
       ]
     },
     {
@@ -2002,10 +2079,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "eu",
+        "uk",
         "ukraina",
         "usa",
-        "uk",
+        "eu",
         "ryssland"
       ],
       "syfte": {
@@ -3050,9 +3127,9 @@
       "kallkategori": "Militäranalytiker & författare",
       "arkiverad": true,
       "tags": [
-        "Infrastruktur",
         "Ukraina",
-        "Drönare"
+        "Drönare",
+        "Infrastruktur"
       ]
     },
     {
@@ -3185,10 +3262,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
         "usa",
-        "uk"
+        "uk",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -3208,9 +3285,9 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Infrastruktur",
         "Ukraina",
-        "Krym"
+        "Krym",
+        "Infrastruktur"
       ]
     },
     {
