@@ -1,7 +1,42 @@
 {
-  "total_archived_events": 10440,
-  "last_archived_rotation": "2026-12-22T23:06:33.754487+00:00",
+  "total_archived_events": 10441,
+  "last_archived_rotation": "2026-12-22T23:36:04.423391+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-22-0580c7",
+      "date": "2026-12-22",
+      "timestamp": "2026-12-22T01:32:00+02:00",
+      "title_sv": "Tyskland förvärvar 50 % av aktierna i Leopard-tanktillverkaren KNDS",
+      "title_en": "Germany to acquire 50% stake in Leopard tank maker KNDS",
+      "summary_sv": "Den tyska federala regeringen har undertecknat ett köpeavtal för att förvärva en andel på 50 % i KNDS, den tysk-franska försvarsgruppen känd för att tillverka Leopard 2 huvudstridsstridsvagnar och annan militär utrustning.",
+      "summary_en": "The German federal government has signed a purchase agreement to acquire a 50% stake in KNDS, the German-French defense group known for manufacturing Leopard 2 main battle tanks and other military equipment.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "eu_ees",
+      "parter_intressenter": [
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-economy/4197368-germany-to-acquire-50-stake-in-leopard-tank-maker-knds.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-22-d7ddc2",
       "date": "2026-12-22",
@@ -740,9 +775,9 @@
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
         "usa",
-        "ryssland",
         "ukraina",
-        "uk"
+        "uk",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1469,9 +1504,9 @@
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
         "usa",
-        "ryssland",
         "ukraina",
-        "uk"
+        "uk",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1491,10 +1526,10 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Infrastruktur",
+        "Drönare",
         "Robotanfall",
         "Ukraina",
-        "Drönare"
+        "Infrastruktur"
       ]
     },
     {
@@ -2078,9 +2113,9 @@
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
         "usa",
-        "ryssland",
         "ukraina",
-        "uk"
+        "uk",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2100,11 +2135,11 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
+        "Infrastruktur",
         "Kyjiv",
         "Robotanfall",
         "Ukraina",
-        "Drönare",
-        "Infrastruktur"
+        "Drönare"
       ]
     },
     {
@@ -2427,11 +2462,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ryssland",
-        "uk",
         "eu",
-        "usa",
-        "ukraina"
+        "ryssland",
+        "ukraina",
+        "uk",
+        "usa"
       ],
       "syfte": {
         "kategori": "operationellt_mal",
