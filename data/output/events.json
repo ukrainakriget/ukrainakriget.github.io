@@ -1,7 +1,47 @@
 {
-  "last_updated": "2026-12-22T17:16:44.348040+00:00",
-  "total_active_events": 119,
+  "last_updated": "2026-12-22T17:33:12.475718+00:00",
+  "total_active_events": 120,
   "events": [
+    {
+      "id": "evt-2026-12-22-842764",
+      "date": "2026-12-22",
+      "timestamp": "2026-12-22T19:22:00+02:00",
+      "title_sv": "Ukraina träffar den centrala järnvägsbron som används för att försörja ryska styrkor i söder",
+      "title_en": "Ukraine hits key railway bridge used to supply Russian forces in the south",
+      "summary_sv": "Ukrainska styrkor slog Syvash-järnvägsbron som förbinder det ryskockuperade Kherson-oblasten med Krim, vilket gav ytterligare ett slag mot Rysslands militära logistik i södra Ukraina, rapporterade generalstaben för Ukrainas väpnade styrkor den 22 december.",
+      "summary_en": "Ukrainian forces struck the Syvash railway bridge connecting Russian-occupied Kherson Oblast with Crimea, dealing another blow to Russia’s military logistics in southern Ukraine, the General Staff of Ukraine’s Armed Forces reported on Dec. 22.",
+      "location_name": "Cherson",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "ockuperade_ukraina",
+      "parter_intressenter": [
+        "ryssland",
+        "uk",
+        "ukraina",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "The New Voice of Ukraine",
+      "kallurl": "https://english.nv.ua/russian-war/ukraine-strikes-syvash-rail-bridge-linking-occupied-crimea-to-kherson-oblast-50670265.html",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": false,
+      "tags": [
+        "Infrastruktur",
+        "Cherson",
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-22-d8abfa",
       "date": "2026-12-22",
@@ -14,9 +54,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
+        "ryssland",
         "usa",
-        "ukraina",
-        "ryssland"
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -36,15 +76,52 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Infrastruktur"
+        "Infrastruktur",
+        "Ukraina"
+      ]
+    },
+    {
+      "id": "evt-2026-12-22-c89d38",
+      "date": "2026-12-22",
+      "timestamp": "2026-12-22T18:58:00+02:00",
+      "title_sv": "Zelensky och Trump når en överenskommelse om leveranser av interceptor under samtalen",
+      "title_en": "Zelensky and Trump reach agreement on interceptor supplies during talks",
+      "summary_sv": "President Volodymyr Zelensky höll ett telefonsamtal med USA:s president Donald Trump, under vilket de diskuterade leveransen av avlyssningsmissiler, fångväxling och en vapenvila över jul och nyårshelgerna.",
+      "summary_en": "President Volodymyr Zelensky held a telephone conversation with US President Donald Trump, during which they discussed the supply of interceptor missiles, prisoner exchanges and a ceasefire over Christmas and the New Year holidays.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "usa",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-polytics/4197968-zelensky-and-trump-reach-agreement-on-interceptor-supplies-during-talks.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": false,
+      "tags": [
+        "Robotanfall",
+        "Ukraina"
       ]
     },
     {
       "id": "evt-2026-12-22-b47c26",
       "date": "2026-12-22",
       "timestamp": "2026-12-22T18:31:00+02:00",
-      "title_sv": "Slidstvo.Info-journalister namnger deltagare i Peace Party-sammankomsten i Wien",
+      "title_sv": "Slidstvo.Infos journalister namnger deltagare i Peace Party-sammankomsten i Wien",
       "title_en": "Slidstvo.Info journalists name participants in Peace Party gathering in Vienna",
       "summary_sv": "Nya detaljer har dykt upp om deltagarna och aktiviteterna i Peace Party-projektet, som samlar före detta ukrainska tjänstemän, politiker och bloggare som flytt utomlands och främjar pro-ryska diskussionspunkter, enligt resultat som rapporterats i en undersökning av Slidstvo.Info.",
       "summary_en": "New details have emerged about the participants and activities of the Peace Party project, which brings together former Ukrainian officials, politicians, and bloggers who fled abroad and promotes pro-Russian talking points, according to findings reported in an investigation by Slidstvo.Info.",
@@ -52,10 +129,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "usa",
-        "ukraina",
         "ryssland",
-        "uk"
+        "uk",
+        "ukraina",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -75,8 +152,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Infrastruktur"
+        "Infrastruktur",
+        "Ukraina"
       ]
     },
     {
@@ -91,9 +168,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
+        "ryssland",
         "usa",
-        "ukraina",
-        "ryssland"
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -130,8 +207,8 @@
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
         "usa",
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -166,11 +243,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
-        "eu",
         "ryssland",
         "usa",
+        "kina",
         "ukraina",
-        "kina"
+        "eu"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -200,16 +277,16 @@
       "timestamp": "2026-12-22T17:59:00+02:00",
       "title_sv": "Ukrainska styrkor attackerar Syvash-järnvägsbron som används av den ryska armén",
       "title_en": "Ukrainian forces strike Syvash railway bridge used by Russian army",
-      "summary_sv": "Den ukrainska försvarsstyrkan har träffat Syvash-järnvägsbron i Cherson-regionen, som Ryssland hade använt för att förse sina trupper.",
+      "summary_sv": "Den ukrainska försvarsstyrkan har träffat Syvash-järnvägsbron i Kherson-regionen, som Ryssland hade använt för att förse sina trupper.",
       "summary_en": "The Ukrainian Defence Forces have struck the Syvash railway bridge in the Kherson region, which Russia had been using to supply its troops.",
       "location_name": "Cherson",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "usa",
-        "ukraina",
         "ryssland",
-        "uk"
+        "uk",
+        "ukraina",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -229,9 +306,9 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
+        "Infrastruktur",
         "Cherson",
-        "Ukraina",
-        "Infrastruktur"
+        "Ukraina"
       ]
     },
     {
@@ -246,8 +323,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -282,9 +359,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
+        "ryssland",
         "usa",
-        "ukraina",
-        "ryssland"
+        "ukraina"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -304,8 +381,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Energi"
+        "Energi",
+        "Ukraina"
       ]
     },
     {
@@ -320,10 +397,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "usa",
-        "ukraina",
         "ryssland",
-        "uk"
+        "uk",
+        "ukraina",
+        "usa"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -358,10 +435,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "usa",
-        "ukraina",
         "ryssland",
-        "uk"
+        "uk",
+        "ukraina",
+        "usa"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -381,8 +458,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Drönare"
+        "Drönare",
+        "Ukraina"
       ]
     },
     {
@@ -397,11 +474,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "uk",
-        "eu",
         "ryssland",
+        "uk",
         "usa",
-        "ukraina"
+        "ukraina",
+        "eu"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -436,9 +513,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
+        "ryssland",
         "usa",
-        "ukraina",
-        "ryssland"
+        "ukraina"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -474,8 +551,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -495,8 +572,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Robotanfall"
+        "Robotanfall",
+        "Ukraina"
       ]
     },
     {
@@ -511,9 +588,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
+        "ryssland",
         "usa",
-        "ukraina",
-        "ryssland"
+        "ukraina"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -533,8 +610,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
         "Charkiv",
+        "Ukraina",
         "Civila mål"
       ]
     },
@@ -572,8 +649,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Kyjiv"
+        "Kyjiv",
+        "Ukraina"
       ]
     },
     {
@@ -588,11 +665,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "uk",
         "ryssland",
+        "uk",
         "usa",
-        "ukraina",
-        "kina"
+        "kina",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -628,8 +705,8 @@
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
         "usa",
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -649,9 +726,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
         "Luftförsvar",
-        "Infrastruktur"
+        "Infrastruktur",
+        "Ukraina"
       ]
     },
     {
@@ -679,11 +756,11 @@
       "niva_vetskap_sannolikhet": {
         "procent": 100,
         "niva": "bekraftad",
-        "motivering_sv": "Bekräftad av 2 samstämmiga rapporter från The New Voice of Ukraine, Ukrinform samt räddningstjänsten DSNS.",
-        "motivering_en": "Confirmed by 2 corroborating reports from The New Voice of Ukraine, Ukrinform and official emergency services."
+        "motivering_sv": "Bekräftad av 2 samstämmiga rapporter från The New Voice of Ukraine, The New Voice of Ukraine, Ukrinform samt räddningstjänsten DSNS.",
+        "motivering_en": "Confirmed by 2 corroborating reports from The New Voice of Ukraine, The New Voice of Ukraine, Ukrinform and official emergency services."
       },
       "effekt_maluppfyllnad": "delvis",
-      "kalla": "The New Voice of Ukraine, Ukrinform",
+      "kalla": "The New Voice of Ukraine, The New Voice of Ukraine, Ukrinform",
       "kallurl": "https://www.ukrinform.net/rubric-polytics/4197835-zelensky-i-received-neither-a-message-nor-a-phone-call-from-zaluzhnyi-about-resignation.html",
       "kallkategori": "Flera verifierade källor",
       "arkiverad": false,
@@ -693,14 +770,14 @@
       ],
       "relaterade_kallor": [
         {
+          "kalla": "The New Voice of Ukraine, Ukrinform",
+          "titel": "Zelensky: Jag fick varken ett meddelande eller ett telefonsamtal från Zaluzhnyi om avgång",
+          "url": "https://www.ukrinform.net/rubric-polytics/4197835-zelensky-i-received-neither-a-message-nor-a-phone-call-from-zaluzhnyi-about-resignation.html"
+        },
+        {
           "kalla": "The New Voice of Ukraine",
           "titel": "Zaluzhnyi varnade inte Zelenskyy för att han planerade att avgå som ambassadör",
           "url": "https://english.nv.ua/nation/zelenskyy-says-zaluzhnyi-did-not-notify-him-of-plan-to-resign-as-ambassador-50670238.html"
-        },
-        {
-          "kalla": "Ukrinform",
-          "titel": "Zelensky: Jag fick varken ett meddelande eller ett telefonsamtal från Zaluzhnyi om avgång",
-          "url": "https://www.ukrinform.net/rubric-polytics/4197835-zelensky-i-received-neither-a-message-nor-a-phone-call-from-zaluzhnyi-about-resignation.html"
         }
       ],
       "cluster_count": 2
@@ -717,8 +794,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -738,8 +815,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Infrastruktur"
+        "Infrastruktur",
+        "Ukraina"
       ]
     },
     {
@@ -754,10 +831,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "usa",
-        "ukraina",
         "ryssland",
-        "uk"
+        "uk",
+        "ukraina",
+        "usa"
       ],
       "syfte": {
         "kategori": "operationellt_mal",
@@ -777,8 +854,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Drönare"
+        "Drönare",
+        "Ukraina"
       ]
     },
     {
@@ -787,16 +864,16 @@
       "timestamp": "2026-12-22T16:01:45+00:00",
       "title_sv": "Ryssland kämpar fortfarande för en stad som de förklarade intagen i juli: 43 attacker på en dag på Kostiantynivka-fronten i Ukrainas Donetsk-oblast",
       "title_en": "Russia is still fighting for a city it declared captured in July: 43 attacks in one day on the Kostiantynivka front in Ukraine’s Donetsk Oblast",
-      "summary_sv": "Även vissa ryska militärbloggare erkänner att deras trupper inte kan få ett fast grepp om staden, konstaterar Institute for the Study of War.",
+      "summary_sv": "Även en del ryska militärbloggare erkänner att deras trupper inte kan få ett fast grepp om staden, noterar Institute for the Study of War.",
       "summary_en": "Even some Russian military bloggers acknowledge their troops cannot get a firm hold on the city, the Institute for the Study of War notes.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "usa",
-        "ukraina",
         "ryssland",
-        "uk"
+        "uk",
+        "ukraina",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -831,10 +908,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "usa",
-        "ukraina",
         "ryssland",
-        "uk"
+        "uk",
+        "ukraina",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -854,9 +931,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
+        "Infrastruktur",
         "Ukraina",
-        "Dnipro",
-        "Infrastruktur"
+        "Dnipro"
       ]
     },
     {
@@ -871,9 +948,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
+        "ryssland",
         "usa",
-        "ukraina",
-        "ryssland"
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -893,9 +970,9 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
         "Kyjiv",
-        "Drönare"
+        "Drönare",
+        "Ukraina"
       ]
     },
     {
@@ -910,10 +987,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "usa",
-        "ukraina",
         "ryssland",
-        "uk"
+        "uk",
+        "ukraina",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -933,9 +1010,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
         "Kyjiv",
-        "Robotanfall"
+        "Robotanfall",
+        "Ukraina"
       ]
     },
     {
@@ -950,10 +1027,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "usa",
-        "ukraina",
         "ryssland",
-        "uk"
+        "uk",
+        "ukraina",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -973,9 +1050,9 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
+        "Infrastruktur",
         "Robotanfall",
-        "Infrastruktur"
+        "Ukraina"
       ]
     },
     {
@@ -991,8 +1068,8 @@
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
         "usa",
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1027,8 +1104,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1063,10 +1140,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "usa",
-        "ukraina",
         "ryssland",
-        "uk"
+        "uk",
+        "ukraina",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1086,9 +1163,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
+        "Infrastruktur",
         "Ukraina",
-        "Krym",
-        "Infrastruktur"
+        "Krym"
       ]
     },
     {
@@ -1103,10 +1180,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "usa",
-        "ukraina",
         "ryssland",
-        "uk"
+        "uk",
+        "ukraina",
+        "usa"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1126,10 +1203,10 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Energi",
+        "Robotanfall",
         "Charkiv",
-        "Robotanfall"
+        "Ukraina",
+        "Energi"
       ]
     },
     {
@@ -1183,10 +1260,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "usa",
-        "ukraina",
         "ryssland",
-        "uk"
+        "uk",
+        "ukraina",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1206,9 +1283,9 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
+        "Infrastruktur",
         "Ukraina",
-        "Dnipro",
-        "Infrastruktur"
+        "Dnipro"
       ]
     },
     {
@@ -1223,8 +1300,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1259,10 +1336,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "usa",
-        "ukraina",
         "ryssland",
-        "uk"
+        "uk",
+        "ukraina",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1282,8 +1359,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Charkiv"
+        "Charkiv",
+        "Ukraina"
       ]
     },
     {
@@ -1330,14 +1407,14 @@
       "timestamp": "2026-12-22T14:10:00+02:00",
       "title_sv": "Operation Whale: Skelia berättar om befrielsen av Komyshuvakha",
       "title_en": "Operation Whale: Skelia recounts liberation of Komyshuvakha",
-      "summary_sv": "Soldater från de ukrainska väpnade styrkornas 425:e separata överfallsregemente \"Skelia\" har släppt filmer som dokumenterar befrielsen av Komyshuvakha som en del av Operation \"Kyt\" (\"Whale\").",
+      "summary_sv": "Soldater från den ukrainska försvarsmaktens 425:e separata överfallsregemente \"Skelia\" har släppt filmer som dokumenterar befrielsen av Komyshuvakha som en del av operation \"Kyt\" (\"Whale\").",
       "summary_en": "Soldiers of the Ukrainian Armed Forces’ 425th Separate Assault Regiment “Skelia” have released footage documenting the liberation of Komyshuvakha as part of Operation “Kyt” (“Whale”).",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1447,10 +1524,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "usa",
-        "ukraina",
         "ryssland",
-        "uk"
+        "uk",
+        "ukraina",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1470,8 +1547,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Kyjiv"
+        "Kyjiv",
+        "Ukraina"
       ]
     },
     {
@@ -1486,8 +1563,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1507,8 +1584,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Robotanfall"
+        "Robotanfall",
+        "Ukraina"
       ]
     },
     {
@@ -1523,11 +1600,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "uk",
-        "eu",
         "ryssland",
+        "uk",
         "usa",
-        "ukraina"
+        "ukraina",
+        "eu"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1547,8 +1624,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Kyjiv"
+        "Kyjiv",
+        "Ukraina"
       ]
     },
     {
@@ -1639,9 +1716,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
+        "ryssland",
         "usa",
-        "ukraina",
-        "ryssland"
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1661,9 +1738,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
+        "Infrastruktur",
         "Ukraina",
-        "Krym",
-        "Infrastruktur"
+        "Krym"
       ]
     },
     {
@@ -1903,9 +1980,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
+        "ryssland",
         "usa",
-        "ukraina",
-        "ryssland"
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2250,10 +2327,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "usa",
-        "ukraina",
         "ryssland",
-        "uk"
+        "uk",
+        "ukraina",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2273,10 +2350,10 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Kyjiv",
         "Luftförsvar",
-        "Robotanfall"
+        "Kyjiv",
+        "Robotanfall",
+        "Ukraina"
       ]
     },
     {
@@ -2783,10 +2860,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "usa",
-        "ukraina",
         "ryssland",
-        "uk"
+        "uk",
+        "ukraina",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2939,9 +3016,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
+        "ryssland",
         "usa",
-        "ukraina",
-        "ryssland"
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2961,10 +3038,10 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Zaporizjzja",
+        "Infrastruktur",
         "Drönare",
-        "Infrastruktur"
+        "Ukraina",
+        "Zaporizjzja"
       ]
     },
     {
@@ -2979,10 +3056,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "usa",
-        "ukraina",
         "ryssland",
-        "uk"
+        "uk",
+        "ukraina",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -3002,8 +3079,8 @@
       "kallkategori": "Militäranalytiker & författare",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Robotanfall"
+        "Robotanfall",
+        "Ukraina"
       ]
     },
     {
@@ -3172,10 +3249,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "usa",
-        "ukraina",
         "ryssland",
-        "uk"
+        "uk",
+        "ukraina",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -3195,9 +3272,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
+        "Infrastruktur",
         "Ukraina",
-        "Zaporizjzja",
-        "Infrastruktur"
+        "Zaporizjzja"
       ]
     },
     {
@@ -3251,10 +3328,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
-        "usa",
-        "ukraina",
         "ryssland",
-        "uk"
+        "uk",
+        "ukraina",
+        "usa"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -3274,8 +3351,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Robotanfall"
+        "Robotanfall",
+        "Ukraina"
       ]
     },
     {
@@ -3677,10 +3754,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "usa",
-        "ukraina",
         "ryssland",
-        "uk"
+        "uk",
+        "ukraina",
+        "usa"
       ],
       "syfte": {
         "kategori": "operationellt_mal",
@@ -3700,8 +3777,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Drönare"
+        "Drönare",
+        "Ukraina"
       ]
     },
     {
@@ -3933,16 +4010,16 @@
       "timestamp": "2026-12-22T00:48:33+00:00",
       "title_sv": "Ukrainas krigsgenomgång: Kyjiv säger att 100 kvadratkilometer frontlinjeterritorium återtagits över östra Donbas",
       "title_en": "Ukraine war briefing: Kyiv says 100 sq km of frontline territory reclaimed across eastern Donbas",
-      "summary_sv": "Ukrainsk militär säger att mark fångats som en del av \"Operation Vivaldi\", i det industriella hjärtat som Vladimir Putin länge har eftertraktat.",
+      "summary_sv": "Ukrainsk militär säger att land fångats som en del av \"Operation Vivaldi\", i det industriella hjärtat som Vladimir Putin länge har eftertraktat.",
       "summary_en": "Ukrainian military says land captured as part of ‘Operation Vivaldi’, in industrial heartland that Vladimir Putin has long coveted.",
       "location_name": "Kyjiv",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "usa",
-        "ukraina",
         "ryssland",
-        "uk"
+        "uk",
+        "ukraina",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -3962,8 +4039,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Kyjiv"
+        "Kyjiv",
+        "Ukraina"
       ]
     },
     {
@@ -4504,43 +4581,6 @@
       ]
     },
     {
-      "id": "evt-2026-12-21-11ed0a",
-      "date": "2026-12-21",
-      "timestamp": "2026-12-21T19:20:00+02:00",
-      "title_sv": "Defense Minister Khmara meets defense industry executives to discuss 2027 procurement plans",
-      "title_en": "Defense Minister Khmara meets defense industry executives to discuss 2027 procurement plans",
-      "summary_sv": "Ukrainian Defense Minister Yevhenii Khmara has discussed the Defense Forces’ requirements for 2027, procurement planning, and the expansion of domestic defense production with representatives of Ukraine’s defense industry.",
-      "summary_en": "Ukrainian Defense Minister Yevhenii Khmara has discussed the Defense Forces’ requirements for 2027, procurement planning, and the expansion of domestic defense production with representatives of Ukraine’s defense industry.",
-      "location_name": "Ukraina (nationellt)",
-      "tidshorisont": "dagligen",
-      "geografiskt_omrade": "fria_ukraina",
-      "parter_intressenter": [
-        "ukraina",
-        "uk",
-        "usa"
-      ],
-      "syfte": {
-        "kategori": "taktiskt_mal",
-        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
-        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
-      },
-      "egenskaper_anfallsmal": "militara_resurser",
-      "niva_vetskap_sannolikhet": {
-        "procent": 95,
-        "niva": "hog",
-        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
-        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
-      },
-      "effekt_maluppfyllnad": "delvis",
-      "kalla": "Ukrinform",
-      "kallurl": "https://www.ukrinform.net/rubric-economy/4197619-defense-minister-khmara-meets-defense-industry-executives-to-discuss-2027-procurement-plans.html",
-      "kallkategori": "Statlig nyhetsbyrå",
-      "arkiverad": false,
-      "tags": [
-        "Ukraina"
-      ]
-    },
-    {
       "id": "evt-2026-12-21-d2b70e",
       "date": "2026-12-21",
       "timestamp": "2026-12-21T18:35:49+00:00",
@@ -4552,10 +4592,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "usa",
-        "ukraina",
         "ryssland",
-        "uk"
+        "uk",
+        "ukraina",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
