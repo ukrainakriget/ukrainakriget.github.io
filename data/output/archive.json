@@ -1,6 +1,6 @@
 {
-  "total_archived_events": 10328,
-  "last_archived_rotation": "2026-12-22T00:36:07.946868+00:00",
+  "total_archived_events": 10329,
+  "last_archived_rotation": "2026-12-22T01:06:28.717064+00:00",
   "events": [
     {
       "id": "evt-2026-12-21-118196",
@@ -76,6 +76,55 @@
       "tags": [
         "Ukraina"
       ]
+    },
+    {
+      "id": "evt-2026-12-21-cb96c2",
+      "date": "2026-12-21",
+      "timestamp": "2026-12-21T00:58:39+00:00",
+      "title_sv": "Krigsbriefing i Ukraina: familjer uppmanas att fly från den belägrade staden under kort vapenvila",
+      "title_en": "Ukraine war briefing: families urged to flee besieged city during brief Christmas truce",
+      "summary_sv": "Omkring 20 000 människor finns kvar i Sloviansk, inklusive 344 barn, säger tjänstemän. Ukraina får 3,15 miljarder dollar i stöd från Kanada.",
+      "summary_en": "About 20,000 people remain in Sloviansk, including 344 children, officials say. Ukraine secures $3.15bn in support from Canada.",
+      "location_name": "Kyjiv",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "ockuperade_ukraina",
+      "parter_intressenter": [
+        "eu",
+        "ryssland",
+        "uk",
+        "ukraina",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "akta_syfte",
+        "beskrivning_sv": "Äkta syfte: Terrorisering och psykologisk utmattning av civilbefolkningen i urbana områden.",
+        "beskrivning_en": "Underlying purpose: Psychological attrition and terrorizing the civilian urban populace."
+      },
+      "egenskaper_anfallsmal": "helt_civila",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "bekraftad",
+        "motivering_sv": "Bekräftad av 2 samstämmiga rapporter från The Guardian (Ukraine) samt räddningstjänsten DSNS.",
+        "motivering_en": "Confirmed by 2 corroborating reports from The Guardian (Ukraine) and official emergency services."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "The Guardian (Ukraine)",
+      "kallurl": "https://www.theguardian.com/world/2026/dec/21/ukraine-war-briefing-families-evacuate-sloviansk-christmas-truce",
+      "kallkategori": "Internationellt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Civila mål",
+        "Kyjiv",
+        "Ukraina"
+      ],
+      "relaterade_kallor": [
+        {
+          "kalla": "The Guardian (Ukraine)",
+          "titel": "Krigsbriefing i Ukraina: familjer uppmanas att fly från den belägrade staden under kort vapenvila",
+          "url": "https://www.theguardian.com/world/2026/dec/21/ukraine-war-briefing-families-evacuate-sloviansk-christmas-truce"
+        }
+      ],
+      "cluster_count": 2
     },
     {
       "id": "evt-2026-12-21-4b3cf5",
@@ -1236,11 +1285,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
+        "ryssland",
         "ukraina",
-        "uk",
         "eu",
-        "usa",
-        "ryssland"
+        "uk",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1260,8 +1309,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
         "Kyjiv",
+        "Ukraina",
         "Drönare",
         "Infrastruktur"
       ]
