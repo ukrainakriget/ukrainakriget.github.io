@@ -1,7 +1,44 @@
 {
-  "last_updated": "2026-12-22T04:31:58.969211+00:00",
+  "last_updated": "2026-12-22T05:02:44.373334+00:00",
   "total_active_events": 113,
   "events": [
+    {
+      "id": "evt-2026-12-22-5c1cd0",
+      "date": "2026-12-22",
+      "timestamp": "2026-12-22T06:33:00+02:00",
+      "title_sv": "Zelensky beställer ett system för gratis resor för arbetare i viktiga roller",
+      "title_en": "Zelensky orders scheme for free travel for workers in essential roles",
+      "summary_sv": "President Volodymyr Zelensky har instruerat att ett system med riktat stöd till arbetare i kritiska yrken ska införas senast i april, vilket kommer att ge fria resor på alla former av transporter i alla regioner i Ukraina.",
+      "summary_en": "President Volodymyr Zelensky has instructed that a system of targeted support for workers in critical professions be put in place by April, which will provide free travel on all forms of transport in all regions of Ukraine.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ukraina",
+        "uk"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-society/4197663-zelensky-orders-scheme-for-free-travel-for-workers-in-essential-roles.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": false,
+      "tags": [
+        "Ukraina",
+        "Infrastruktur"
+      ]
+    },
     {
       "id": "evt-2026-12-22-750705",
       "date": "2026-12-22",
@@ -14,11 +51,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "usa",
-        "uk",
         "ryssland",
-        "ukraina",
-        "eu"
+        "eu",
+        "uk",
+        "usa",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -38,8 +75,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
-        "Ukraina"
+        "Ukraina",
+        "Infrastruktur"
       ]
     },
     {
@@ -48,14 +85,14 @@
       "timestamp": "2026-12-22T04:40:00+02:00",
       "title_sv": "Fire Point avslöjar förberedelserna bakom attacken på Kerch Bridge",
       "title_en": "Fire Point reveals preparations behind strike on Kerch Bridge",
-      "summary_sv": "Fire Point har släppt en dokumentär som belyser forsknings- och ingenjörsinsatserna bakom de ukrainska försvarsstyrkornas insats mot Kerchbron.",
+      "summary_sv": "Fire Point har släppt en dokumentär som kastar ljus över forsknings- och ingenjörsinsatserna bakom de ukrainska försvarsstyrkornas insats mot Kerchbron.",
       "summary_en": "Fire Point has released a documentary shedding light on the research and engineering efforts behind the Ukrainian Defense Forces’ operation targeting the Kerch Bridge.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "uk",
-        "ukraina"
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -75,8 +112,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
-        "Ukraina"
+        "Ukraina",
+        "Infrastruktur"
       ]
     },
     {
@@ -91,8 +128,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "uk",
-        "ukraina"
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -128,8 +165,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "uk",
-        "ukraina"
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -149,8 +186,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
-        "Ukraina"
+        "Ukraina",
+        "Infrastruktur"
       ]
     },
     {
@@ -192,19 +229,19 @@
       "id": "evt-2026-12-22-518725",
       "date": "2026-12-22",
       "timestamp": "2026-12-22T00:48:33+00:00",
-      "title_sv": "Ukrainas krigsgenomgång: Kyjiv säger att 100 kvadratkilometer frontlinjeterritorium återtagits över östra Donbas",
+      "title_sv": "Ukraina krigsgenomgång: Kyjiv säger att 100 kvadratkilometer frontlinjeterritorium återtagits över östra Donbas",
       "title_en": "Ukraine war briefing: Kyiv says 100 sq km of frontline territory reclaimed across eastern Donbas",
-      "summary_sv": "Ukrainsk militär säger att mark fångats som en del av \"Operation Vivaldi\", i det industriella hjärtat som Vladimir Putin länge har eftertraktat.",
+      "summary_sv": "Ukrainsk militär säger att land fångats som en del av \"Operation Vivaldi\", i det industriella hjärtat som Vladimir Putin länge har eftertraktat.",
       "summary_en": "Ukrainian military says land captured as part of ‘Operation Vivaldi’, in industrial heartland that Vladimir Putin has long coveted.",
       "location_name": "Kyjiv",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "usa",
-        "uk",
         "ryssland",
-        "ukraina",
-        "eu"
+        "eu",
+        "uk",
+        "usa",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -224,9 +261,9 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": false,
       "tags": [
+        "Ukraina",
         "Drönare",
         "Kyjiv",
-        "Ukraina",
         "Civila mål"
       ]
     },
@@ -263,8 +300,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Kyjiv",
         "Ukraina",
+        "Kyjiv",
         "Civila mål"
       ]
     },
@@ -281,8 +318,8 @@
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
         "ukraina",
-        "usa",
-        "ryssland"
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -302,8 +339,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Drönare",
-        "Ukraina"
+        "Ukraina",
+        "Drönare"
       ]
     },
     {
@@ -318,10 +355,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "uk",
         "ukraina",
+        "ryssland",
         "usa",
-        "ryssland"
+        "uk"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -341,8 +378,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Robotanfall",
-        "Ukraina"
+        "Ukraina",
+        "Robotanfall"
       ]
     },
     {
@@ -357,9 +394,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "uk",
         "ukraina",
-        "eu"
+        "eu",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -379,8 +416,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Polen",
-        "Ukraina"
+        "Ukraina",
+        "Polen"
       ]
     },
     {
@@ -396,8 +433,8 @@
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
         "ukraina",
-        "usa",
-        "ryssland"
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -417,8 +454,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Energi",
-        "Ukraina"
+        "Ukraina",
+        "Energi"
       ]
     },
     {
@@ -427,15 +464,15 @@
       "timestamp": "2026-12-21T21:32:00+02:00",
       "title_sv": "Rysk drönarattack i Donetsk-regionen dödar tre allmännyttiga arbetare och skadar två andra civila",
       "title_en": "Russian drone strike in Donetsk region kills three utility workers and injures two other civilians",
-      "summary_sv": "I Donetsk-regionen dödades tre allmännyttiga arbetare på väg till jobbet idag, den 21 december, till följd av en attack av en rysk raketdriven drönare, medan två andra civila skadades.",
+      "summary_sv": "I Donetsk-regionen dödades idag, den 21 december, tre allmännyttiga arbetare på väg till jobbet som ett resultat av en attack av en rysk raketdriven drönare, medan två andra civila skadades.",
       "summary_en": "In the Donetsk region, three utility workers on their way to work were killed today, 21 December, as a result of a strike by a Russian rocket-powered drone, whilst two other civilians were injured.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
         "ukraina",
-        "usa",
-        "ryssland"
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -455,8 +492,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Drönare",
         "Ukraina",
+        "Drönare",
         "Civila mål"
       ]
     },
@@ -472,10 +509,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "uk",
         "ukraina",
+        "ryssland",
         "usa",
-        "ryssland"
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -505,15 +542,15 @@
       "timestamp": "2026-12-21T20:39:00+02:00",
       "title_sv": "Rysk kombinerad attack mot Zaporizjzja skadar minst 19, attacker pågår",
       "title_en": "Russian combined attack on Zaporizhzhia injures at least 19, strikes ongoing",
-      "summary_sv": "Ryska styrkor inledde en kombinerad attack mot Zaporizjzja med missiler, drönare och flygbomber på måndagskvällen och skadade minst 19 personer. Misshandeln pågår.",
+      "summary_sv": "Ryska styrkor inledde en kombinerad attack mot Zaporizjzja med missiler, drönare och flygbomber på måndagskvällen och skadade minst 19 personer. Överfallet pågår.",
       "summary_en": "Russian forces launched a combined attack on Zaporizhzhia using missiles, drones, and aerial bombs on Monday evening, injuring at least 19 people. The assault is ongoing.",
       "location_name": "Zaporizjzja",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
         "ukraina",
-        "usa",
-        "ryssland"
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -533,10 +570,10 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Robotanfall",
-        "Drönare",
         "Ukraina",
-        "Zaporizjzja"
+        "Robotanfall",
+        "Zaporizjzja",
+        "Drönare"
       ]
     },
     {
@@ -552,8 +589,8 @@
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
         "ukraina",
-        "usa",
-        "ryssland"
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -573,8 +610,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Drönare",
-        "Ukraina"
+        "Ukraina",
+        "Drönare"
       ]
     },
     {
@@ -628,8 +665,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "uk",
-        "ukraina"
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -701,11 +738,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "usa",
-        "uk",
         "ryssland",
-        "ukraina",
-        "eu"
+        "eu",
+        "uk",
+        "usa",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -725,8 +762,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
-        "Ukraina"
+        "Ukraina",
+        "Infrastruktur"
       ]
     },
     {
@@ -816,8 +853,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "uk",
-        "ukraina"
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -950,9 +987,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Krym",
+        "Ukraina",
         "Infrastruktur",
-        "Ukraina"
+        "Krym"
       ]
     },
     {
@@ -967,10 +1004,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "uk",
         "ukraina",
+        "ryssland",
         "usa",
-        "ryssland"
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1006,10 +1043,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "uk",
         "ukraina",
+        "ryssland",
         "usa",
-        "ryssland"
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1029,8 +1066,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
-        "Ukraina"
+        "Ukraina",
+        "Infrastruktur"
       ]
     },
     {
@@ -1078,17 +1115,17 @@
       "timestamp": "2026-12-21T18:19:00+02:00",
       "title_sv": "\"Zelenskyy blev chockad.\" Kushner pressade på för att återställa ryska gasflöden till Europa via Ukraina, rapporterar WSJ",
       "title_en": "‘Zelenskyy was shocked.’ Kushner pushed to restore Russian gas flows to Europe via Ukraine, WSJ reports",
-      "summary_sv": "De europeiska gaspriserna skulle falla med 30% så snart Ryssland fick återöppna rörledningar som går genom Ukraina, sa USA:s president Donald Trumps sändebud Jared Kushner till europeiska motsvarigheter under samtalen och hävdade att Ryssland inte kunde förbli ekonomiskt isolerat från EU på obestämd tid, rapporterade The Wall Street Journal (WSJ).",
+      "summary_sv": "De europeiska gaspriserna skulle falla med 30 % så snart Ryssland fick återöppna rörledningar som löper genom Ukraina, sa USA:s president Donald Trumps sändebud Jared Kushner till europeiska motsvarigheter under samtalen och hävdade att Ryssland inte kunde förbli ekonomiskt isolerat från EU på obestämd tid, rapporterade The Wall Street Journal...",
       "summary_en": "European gas prices would fall by 30% as soon as Russia was allowed to reopen pipelines running through Ukraine, U.S. President Donald Trump’s envoy Jared Kushner told European counterparts during talks, arguing that Russia could not remain economically isolated from the European Union indefinitely, The Wall Street Journal (WSJ) reported.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "usa",
-        "uk",
         "ryssland",
-        "ukraina",
-        "eu"
+        "eu",
+        "uk",
+        "usa",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1108,8 +1145,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
-        "Ukraina"
+        "Ukraina",
+        "Infrastruktur"
       ]
     },
     {
@@ -1162,10 +1199,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "uk",
         "ukraina",
+        "eu",
         "usa",
-        "eu"
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1185,9 +1222,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
+        "Ukraina",
         "Polen",
-        "Ukraina"
+        "Infrastruktur"
       ]
     },
     {
@@ -1242,8 +1279,8 @@
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
         "ukraina",
-        "usa",
-        "ryssland"
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1317,11 +1354,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "usa",
-        "uk",
         "ryssland",
-        "ukraina",
-        "eu"
+        "eu",
+        "uk",
+        "usa",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1348,7 +1385,7 @@
       "id": "evt-2026-12-21-342dad",
       "date": "2026-12-21",
       "timestamp": "2026-12-21T16:55:00+02:00",
-      "title_sv": "Broattacker på Krim tvingar tågpassagerare upp på båtar över Kerchsundet",
+      "title_sv": "Attacker på Krimbron tvingar tågpassagerare upp på båtar över Kerchsundet",
       "title_en": "Crimean bridge strikes force train passengers onto boats across Kerch Strait",
       "summary_sv": "Passagerare på långdistanståg färjas över Kerchsundet på gratisbåtar efter en framgångsrik ukrainsk attack på Krimbron, sade ockupationens \"transportministerium\" på Krim den 21 december.",
       "summary_en": "Passengers on long-distance trains are being ferried across the Kerch Strait on free boats after a successful Ukrainian attack on the Crimean bridge, the occupation “transport ministry” in Crimea said on Dec. 21.",
@@ -1356,8 +1393,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "uk",
-        "ukraina"
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1377,9 +1414,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Krym",
+        "Ukraina",
         "Infrastruktur",
-        "Ukraina"
+        "Krym"
       ]
     },
     {
@@ -1425,7 +1462,7 @@
       "id": "evt-2026-12-21-3a2176",
       "date": "2026-12-21",
       "timestamp": "2026-12-21T16:50:00+02:00",
-      "title_sv": "Zelenskyy leder presidentvalet, medan Zaluzhnyi har högre allmänhetens förtroende – undersökning",
+      "title_sv": "Zelenskyy leder presidentvalsundersökningen, medan Zaluzhnyi har högre allmänhetens förtroende – undersökning",
       "title_en": "Zelenskyy leads presidential poll, while Zaluzhnyi has higher public trust – survey",
       "summary_sv": "Ukrainas president Volodymyr Zelenskyy leder presidentvalsrankingen, med 27,5 % av de tillfrågade som sa att de skulle rösta på honom om ett val hölls snart, enligt en ratinggruppundersökning som genomfördes den 16-17 december.",
       "summary_en": "Ukrainian President Volodymyr Zelenskyy leads the presidential election ranking, with 27.5% of respondents saying they would vote for him if an election were held soon, according to a Rating Group survey conducted on Dec. 16-17.",
@@ -1433,8 +1470,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "uk",
         "ukraina",
+        "uk",
         "usa"
       ],
       "syfte": {
@@ -1507,8 +1544,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "uk",
         "ukraina",
+        "uk",
         "usa"
       ],
       "syfte": {
@@ -1536,7 +1573,7 @@
       "id": "evt-2026-12-21-1e69e3",
       "date": "2026-12-21",
       "timestamp": "2026-12-21T16:19:00+02:00",
-      "title_sv": "The Guardian skriver om den ukrainska balett Shchedryk på National Opera",
+      "title_sv": "The Guardian skriver om den ukrainska baletten Shchedryk på National Opera",
       "title_en": "The Guardian writes about Ukrainian ballet Shchedryk at National Opera",
       "summary_sv": "Den brittiska författaren och journalisten Charlotte Higgins skrev en artikel för The Guardian om baletten Shchedryk, vars premiär är planerad till 24 och 25 december på National Opera of Ukraine. Den nya ukrainska baletten är baserad på den ukrainska kompositören Mykola Leontovychs liv.",
       "summary_en": "British writer and journalist Charlotte Higgins wrote an article for The Guardian about the ballet Shchedryk, whose premiere is scheduled for Dec. 24 and 25 at the National Opera of Ukraine. The new Ukrainian ballet is based on the life of Ukrainian composer Mykola Leontovych.",
@@ -1544,8 +1581,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "uk",
-        "ukraina"
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1621,8 +1658,8 @@
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
         "ukraina",
-        "usa",
-        "ryssland"
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "operationellt_mal",
@@ -1642,8 +1679,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Krym",
-        "Ukraina"
+        "Ukraina",
+        "Krym"
       ]
     },
     {
@@ -1696,10 +1733,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "uk",
         "ukraina",
+        "ryssland",
         "usa",
-        "ryssland"
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1719,10 +1756,10 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Robotanfall",
-        "Drönare",
+        "Ukraina",
         "Infrastruktur",
-        "Ukraina"
+        "Robotanfall",
+        "Drönare"
       ]
     },
     {
@@ -1737,8 +1774,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "uk",
-        "ukraina"
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1758,8 +1795,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
-        "Ukraina"
+        "Ukraina",
+        "Infrastruktur"
       ]
     },
     {
@@ -1879,7 +1916,7 @@
       "id": "evt-2026-12-21-8ce849",
       "date": "2026-12-21",
       "timestamp": "2026-12-21T14:45:47+00:00",
-      "title_sv": "401 ryska soldater som frigavs i fångbyten dödades senare eller försvann, enligt en lista från ett ukrainskt projekt som hjälper ryssar att kapitulera",
+      "title_sv": "401 ryska soldater som släpptes i fångbyten dödades senare eller försvann, enligt en lista från ett ukrainskt projekt som hjälper ryssar att kapitulera",
       "title_en": "401 Russian soldiers freed in prisoner swaps were later killed or went missing, according to a list by a Ukrainian project that helps Russians surrender",
       "summary_sv": "En rysk butik testade 20 av namnen mot läckta ryska register och hittade dödsattester för de flesta män som det kunde spåra, även om vissa datum inte stämde.",
       "summary_en": "A Russian outlet tested 20 of the names against leaked Russian records and found death certificates for most of the men it could trace, though some dates did not match.",
@@ -1887,10 +1924,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "uk",
         "ukraina",
+        "ryssland",
         "usa",
-        "ryssland"
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1956,16 +1993,16 @@
       "timestamp": "2026-12-21T14:37:06+00:00",
       "title_sv": "Rysslands militärspioner lade ut mordbrand till polska brottslingar – polska spionfångare väntade i Gdańsk",
       "title_en": "Russia’s military spies outsourced arson to Polish criminals—Polish spy-catchers were waiting in Gdańsk",
-      "summary_sv": "Fyra polacker sitter nu häktade på anklagelser som inkluderar spionage, och Polens säkerhetsbyrå kallar att fallet fortfarande utvecklas.",
+      "summary_sv": "Fyra polacker sitter nu häktade för anklagelser som inkluderar spionage, och Polens säkerhetsbyrå kallar att fallet fortfarande utvecklas.",
       "summary_en": "Four Poles now sit in custody on charges that include espionage, and Poland's security agency calls the case still developing.",
       "location_name": "Polen & västra gränsen",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
         "ukraina",
+        "ryssland",
         "usa",
-        "eu",
-        "ryssland"
+        "eu"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1985,8 +2022,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Polen",
-        "Ukraina"
+        "Ukraina",
+        "Polen"
       ]
     },
     {
@@ -2305,10 +2342,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "uk",
         "ukraina",
+        "ryssland",
         "usa",
-        "ryssland"
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2328,11 +2365,11 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Drönare",
-        "Infrastruktur",
         "Robotanfall",
-        "Kyjiv",
-        "Ukraina"
+        "Ukraina",
+        "Infrastruktur",
+        "Drönare",
+        "Kyjiv"
       ]
     },
     {
@@ -2347,8 +2384,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "uk",
         "ukraina",
+        "uk",
         "usa"
       ],
       "syfte": {
@@ -2506,8 +2543,8 @@
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
         "ukraina",
-        "usa",
-        "ryssland"
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -2543,8 +2580,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "uk",
         "ukraina",
+        "uk",
         "usa"
       ],
       "syfte": {
@@ -2565,8 +2602,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
-        "Ukraina"
+        "Ukraina",
+        "Infrastruktur"
       ]
     },
     {
@@ -2575,15 +2612,15 @@
       "timestamp": "2026-12-21T13:08:30+00:00",
       "title_sv": "Europeiska utredare ska hjälpa Serbien att fastställa orsaken till dödlig explosion",
       "title_en": "European investigators to help Serbia establish cause of deadly explosion",
-      "summary_sv": "Ett team från Eurojust kommer att hjälpa lokala åklagare att jämföra misstänkt sabotage och drönareattacker från andra håll i Europa.",
+      "summary_sv": "Ett team från Eurojust kommer att hjälpa lokala åklagare att jämföra misstänkta sabotage- och drönarattacker från andra håll i Europa.",
       "summary_en": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
         "ukraina",
-        "usa",
-        "eu"
+        "eu",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2603,8 +2640,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Drönare",
-        "Ukraina"
+        "Ukraina",
+        "Drönare"
       ]
     },
     {
@@ -2655,11 +2692,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "usa",
-        "uk",
         "ryssland",
-        "ukraina",
-        "eu"
+        "eu",
+        "uk",
+        "usa",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "operationellt_mal",
@@ -2694,11 +2731,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "usa",
-        "uk",
         "ryssland",
-        "ukraina",
-        "eu"
+        "eu",
+        "uk",
+        "usa",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -3064,10 +3101,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "uk",
         "ukraina",
+        "ryssland",
         "usa",
-        "ryssland"
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -3087,8 +3124,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Luftförsvar",
-        "Ukraina"
+        "Ukraina",
+        "Luftförsvar"
       ]
     },
     {
@@ -3104,8 +3141,8 @@
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
         "ukraina",
-        "usa",
-        "ryssland"
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -3125,9 +3162,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Drönare",
         "Ukraina",
         "Zaporizjzja",
+        "Drönare",
         "Civila mål"
       ]
     },
@@ -3262,9 +3299,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "usa",
-        "uk",
         "ryssland",
+        "uk",
+        "usa",
         "ukraina",
         "kina"
       ],
@@ -3286,9 +3323,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
+        "Ukraina",
         "Robotanfall",
-        "Drönare",
-        "Ukraina"
+        "Drönare"
       ]
     },
     {
@@ -3681,9 +3718,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "uk",
         "ukraina",
-        "eu"
+        "eu",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -3703,9 +3740,9 @@
       "kallkategori": "Militäranalytiker & författare",
       "arkiverad": false,
       "tags": [
-        "Drönare",
+        "Ukraina",
         "Infrastruktur",
-        "Ukraina"
+        "Drönare"
       ]
     },
     {
@@ -3798,11 +3835,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "usa",
-        "uk",
         "ryssland",
-        "ukraina",
-        "eu"
+        "eu",
+        "uk",
+        "usa",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -3822,8 +3859,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
-        "Ukraina"
+        "Ukraina",
+        "Infrastruktur"
       ]
     },
     {
@@ -3838,10 +3875,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "uk",
         "ukraina",
+        "ryssland",
         "usa",
-        "ryssland"
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -3861,9 +3898,9 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Krym",
+        "Ukraina",
         "Infrastruktur",
-        "Ukraina"
+        "Krym"
       ]
     },
     {
@@ -3879,8 +3916,8 @@
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
         "ukraina",
-        "usa",
-        "ryssland"
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "operationellt_mal",
@@ -3900,9 +3937,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Luftförsvar",
+        "Ukraina",
         "Drönare",
-        "Ukraina"
+        "Luftförsvar"
       ]
     },
     {
@@ -4227,45 +4264,6 @@
       ]
     },
     {
-      "id": "evt-2026-12-21-7e7e86",
-      "date": "2026-12-21",
-      "timestamp": "2026-12-21T06:50:00+02:00",
-      "title_sv": "Russia is not invincible, Ukraine must be supported with all available means – future Bundeswehr chief",
-      "title_en": "Russia is not invincible, Ukraine must be supported with all available means – future Bundeswehr chief",
-      "summary_sv": "Despite expanding its military and developing its defense industry, Russia has strategic weaknesses, particularly its dependence on external supplies and heavy personnel losses.",
-      "summary_en": "Despite expanding its military and developing its defense industry, Russia has strategic weaknesses, particularly its dependence on external supplies and heavy personnel losses.",
-      "location_name": "Ukraina (nationellt)",
-      "tidshorisont": "dagligen",
-      "geografiskt_omrade": "resten_av_varlden",
-      "parter_intressenter": [
-        "usa",
-        "uk",
-        "ukraina",
-        "ryssland"
-      ],
-      "syfte": {
-        "kategori": "taktiskt_mal",
-        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
-        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
-      },
-      "egenskaper_anfallsmal": "civil_infrastruktur",
-      "niva_vetskap_sannolikhet": {
-        "procent": 95,
-        "niva": "hog",
-        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
-        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
-      },
-      "effekt_maluppfyllnad": "delvis",
-      "kalla": "Ukrinform",
-      "kallurl": "https://www.ukrinform.net/rubric-ato/4197334-russia-is-not-invincible-ukraine-must-be-supported-with-all-available-means-future-bundeswehr-chief.html",
-      "kallkategori": "Statlig nyhetsbyrå",
-      "arkiverad": false,
-      "tags": [
-        "Ukraina",
-        "Infrastruktur"
-      ]
-    },
-    {
       "id": "evt-2026-12-21-26da99",
       "date": "2026-12-21",
       "timestamp": "2026-12-21T06:32:34+00:00",
@@ -4317,10 +4315,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "uk",
         "ukraina",
+        "ryssland",
         "usa",
-        "ryssland"
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -4340,8 +4338,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Kyjiv",
-        "Ukraina"
+        "Ukraina",
+        "Kyjiv"
       ]
     }
   ],
