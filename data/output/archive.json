@@ -1,7 +1,84 @@
 {
-  "total_archived_events": 10459,
-  "last_archived_rotation": "2026-12-23T07:36:08.007488+00:00",
+  "total_archived_events": 10461,
+  "last_archived_rotation": "2026-12-23T08:05:44.708138+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-22-822e76",
+      "date": "2026-12-22",
+      "timestamp": "2026-12-22T10:00:00+02:00",
+      "title_sv": "Luftvärn skjuter ned 114 ryska drönare som skjutits upp mot Ukraina sedan kvällen",
+      "title_en": "Air defences shoot down 114 Russian drones launched against Ukraine since evening",
+      "summary_sv": "Luftförsvarsstyrkor har skjutit ner 114 av de 154 drönare som använts av ryska inkräktare för att attackera Ukraina sedan kvällen den 21 december.",
+      "summary_en": "Air defence forces have shot down 114 of the 154 drones used by Russian invaders to attack Ukraine since the evening of 21 December.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "ryssland",
+        "ukraina",
+        "uk",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "avvardad",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4197722-air-defences-shoot-down-114-russian-drones-launched-against-ukraine-since-evening.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Drönare",
+        "Ukraina"
+      ]
+    },
+    {
+      "id": "evt-2026-12-22-ceb7ee",
+      "date": "2026-12-22",
+      "timestamp": "2026-12-22T09:57:00+02:00",
+      "title_sv": "Ryssland försöker gå med i en undersökning av Serbiens explosion i Prva Iskra-fabriken",
+      "title_en": "Russia seeks to join probe into Serbia’s Prva Iskra plant explosion",
+      "summary_sv": "Ryssland vill gå med i en utredning om den dödliga explosionen i Serbiens sprängämnesfabrik Prva Iskra som dödade 16 personer, rapporterade Bloomberg den 21 december, med hänvisning till ekonomiminister Maxim Reshetnikov.",
+      "summary_en": "Russia wants to join an investigation into the deadly blast at Serbia’s Prva Iskra explosives plant that killed 16 people, Bloomberg reported on December 21, citing Economy Minister Maxim Reshetnikov.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ryssland",
+        "ukraina",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "The New Voice of Ukraine",
+      "kallurl": "https://english.nv.ua/nation/moscow-seeks-to-join-investigation-into-prva-iskra-plant-explosion-50670077.html",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Infrastruktur",
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-22-390aba",
       "date": "2026-12-22",
@@ -440,10 +517,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
-        "uk",
         "ukraina",
-        "usa"
+        "usa",
+        "ryssland",
+        "uk"
       ],
       "syfte": {
         "kategori": "operationellt_mal",
@@ -702,10 +779,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
-        "uk",
         "ukraina",
-        "usa"
+        "usa",
+        "ryssland",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
