@@ -1,7 +1,44 @@
 {
-  "total_archived_events": 10441,
-  "last_archived_rotation": "2026-12-23T00:05:52.694994+00:00",
+  "total_archived_events": 10442,
+  "last_archived_rotation": "2026-12-23T00:36:03.390075+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-22-6a23a8",
+      "date": "2026-12-22",
+      "timestamp": "2026-12-22T02:25:00+02:00",
+      "title_sv": "Ukrainska aktivister håller demonstration i London för att hålla Ukrainas krig i rampljuset",
+      "title_en": "Ukrainian activists hold rally in London to keep Ukraine war in spotlight",
+      "summary_sv": "En traditionell demonstration till stöd för Ukraina ägde rum i London den 20 december, med en jultåg, en konsert med ukrainska sånger och julsånger och en insamling för att stödja ukrainska barn.",
+      "summary_en": "A traditional rally in support of Ukraine took place in London on December 20, featuring a Christmas procession, a concert of Ukrainian songs and carols, and a fundraiser to support Ukrainian children.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "eu_ees",
+      "parter_intressenter": [
+        "uk",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-society/4197548-ukrainian-activists-hold-rally-in-london-to-keep-ukraine-war-in-spotlight.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina",
+        "Infrastruktur"
+      ]
+    },
     {
       "id": "evt-2026-12-22-0580c7",
       "date": "2026-12-22",
@@ -774,10 +811,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
+        "uk",
         "usa",
-        "uk"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -797,8 +834,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Zaporizjzja"
+        "Zaporizjzja",
+        "Ukraina"
       ]
     },
     {
@@ -1503,10 +1540,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
+        "uk",
         "usa",
-        "uk"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1527,8 +1564,8 @@
       "arkiverad": true,
       "tags": [
         "Infrastruktur",
-        "Ukraina",
         "Drönare",
+        "Ukraina",
         "Robotanfall"
       ]
     },
@@ -2112,10 +2149,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
+        "uk",
         "usa",
-        "uk"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2135,11 +2172,11 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
+        "Infrastruktur",
         "Drönare",
         "Robotanfall",
         "Kyjiv",
-        "Ukraina",
-        "Infrastruktur"
+        "Ukraina"
       ]
     },
     {
@@ -2462,11 +2499,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
+        "eu",
+        "ryssland",
         "uk",
         "ukraina",
-        "usa",
-        "eu",
-        "ryssland"
+        "usa"
       ],
       "syfte": {
         "kategori": "operationellt_mal",
