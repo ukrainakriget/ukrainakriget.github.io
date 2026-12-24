@@ -1,7 +1,47 @@
 {
-  "total_archived_events": 10634,
-  "last_archived_rotation": "2026-12-24T14:06:15.035777+00:00",
+  "total_archived_events": 10635,
+  "last_archived_rotation": "2026-12-24T14:36:18.818355+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-23-57b277",
+      "date": "2026-12-23",
+      "timestamp": "2026-12-23T16:33:00+02:00",
+      "title_sv": "Rysk attack mot lägenhetshuset Zaporizjzja skadar tre personer",
+      "title_en": "Russian attack on Zaporizhzhia apartment block injures three people",
+      "summary_sv": "I Zaporizjzja attackerade ryska styrkor ett höghus med en drönare; tre personer ska ha skadats.",
+      "summary_en": "In Zaporizhzhia, Russian forces attacked a high-rise block with a drone; three people are reported to have been injured.",
+      "location_name": "Zaporizjzja",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ryssland",
+        "usa",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "akta_syfte",
+        "beskrivning_sv": "Äkta syfte: Terrorisering och psykologisk utmattning av civilbefolkningen i urbana områden.",
+        "beskrivning_en": "Underlying purpose: Psychological attrition and terrorizing the civilian urban populace."
+      },
+      "egenskaper_anfallsmal": "helt_civila",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4198266-russian-attack-on-zaporizhzhia-apartment-block-injures-three-people.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Civila mål",
+        "Zaporizjzja",
+        "Drönare",
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-23-2474f3",
       "date": "2026-12-23",
@@ -599,10 +639,10 @@
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
         "ukraina",
-        "ryssland",
         "uk",
         "eu",
-        "usa"
+        "usa",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -622,11 +662,11 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Drönare",
         "Ukraina",
+        "Robotanfall",
+        "Drönare",
         "Kyjiv",
-        "Civila mål",
-        "Robotanfall"
+        "Civila mål"
       ]
     },
     {
@@ -1980,9 +2020,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "uk",
+        "ryssland",
         "ukraina",
-        "ryssland"
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2002,8 +2042,8 @@
       "kallkategori": "Militäranalytiker & författare",
       "arkiverad": true,
       "tags": [
-        "Kyjiv",
         "Ukraina",
+        "Kyjiv",
         "Robotanfall"
       ]
     },
