@@ -1,7 +1,45 @@
 {
-  "total_archived_events": 10564,
-  "last_archived_rotation": "2026-12-24T02:06:02.968397+00:00",
+  "total_archived_events": 10566,
+  "last_archived_rotation": "2026-12-24T02:36:12.190108+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-23-38c624",
+      "date": "2026-12-23",
+      "timestamp": "2026-12-23T04:31:00+02:00",
+      "title_sv": "Ukrainska luftburna styrkor stöter bort ryskt mekaniserat anfall i Huliaipole-sektorn mitt i dimma",
+      "title_en": "Ukrainian airborne forces repel Russian mechanised assault in Huliaipole sector amid fog",
+      "summary_sv": "Den ukrainska försvarsstyrkan har slagit tillbaka ett mekaniserat angrepp av ryska inkräktare i Huliaipole-sektorn.",
+      "summary_en": "The Ukrainian Defence Forces have repelled a mechanised assault by Russian invaders in the Huliaipole sector.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ryssland",
+        "usa",
+        "uk",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "avvardad",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4197966-ukrainian-airborne-forces-repel-russian-mechanised-assault-in-huliaipole-sector-amid-fog.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-23-86eeb3",
       "date": "2026-12-23",
@@ -77,6 +115,48 @@
       "tags": [
         "Ukraina",
         "Infrastruktur"
+      ]
+    },
+    {
+      "id": "evt-2026-12-23-486185",
+      "date": "2026-12-23",
+      "timestamp": "2026-12-23T02:16:54+00:00",
+      "title_sv": "Ukraine war briefing: Kyiv strikes Russia with first locally made ballistic missile; IMF warns of mounting debt",
+      "title_en": "Ukraine war briefing: Kyiv strikes Russia with first locally made ballistic missile; IMF warns of mounting debt",
+      "summary_sv": "Ukrainian president hails ‘100% effective strike’ using domestically produced missile, IMF says current debt levels ‘unsustainable’.",
+      "summary_en": "Ukrainian president hails ‘100% effective strike’ using domestically produced missile, IMF says current debt levels ‘unsustainable’.",
+      "location_name": "Kyjiv",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "ukraina",
+        "usa",
+        "ryssland",
+        "uk"
+      ],
+      "syfte": {
+        "kategori": "akta_syfte",
+        "beskrivning_sv": "Äkta syfte: Terrorisering och psykologisk utmattning av civilbefolkningen i urbana områden.",
+        "beskrivning_en": "Underlying purpose: Psychological attrition and terrorizing the civilian urban populace."
+      },
+      "egenskaper_anfallsmal": "helt_civila",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "The Guardian (Ukraine)",
+      "kallurl": "https://www.theguardian.com/world/2026/dec/23/ukraine-war-briefing-kyiv-strikes-russia-with-first-locally-made-ballistic-missile-imf-warns-of-mounting-debt",
+      "kallkategori": "Internationellt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Robotanfall",
+        "Kyjiv",
+        "Drönare",
+        "Ukraina",
+        "Civila mål"
       ]
     },
     {
@@ -669,10 +749,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "uk",
-        "usa",
         "ukraina",
-        "ryssland"
+        "usa",
+        "ryssland",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
