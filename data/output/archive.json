@@ -1,7 +1,44 @@
 {
-  "total_archived_events": 10655,
-  "last_archived_rotation": "2026-12-24T19:02:47.409026+00:00",
+  "total_archived_events": 10659,
+  "last_archived_rotation": "2026-12-24T19:35:39.875596+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-23-fbd44c",
+      "date": "2026-12-23",
+      "timestamp": "2026-12-23T21:24:00+02:00",
+      "title_sv": "Ukraina säkrar mer än 90 miljarder euro i internationellt stöd i år – Koretskyi",
+      "title_en": "Ukraine secures more than €90 billion in international support this year – Koretskyi",
+      "summary_sv": "Ukraina har fått mer än 90 miljarder euro i internationellt stöd i år, har premiärminister Serhii Koretskyi sagt.",
+      "summary_en": "Ukraine has received more than €90 billion in international support this year, Prime Minister Serhii Koretskyi has said.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ukraina",
+        "uk"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-economy/4198380-ukraine-secures-more-than-90-billion-in-international-support-this-year-koretskyi.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Infrastruktur",
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-23-de66a0",
       "date": "2026-12-23",
@@ -196,6 +233,92 @@
       ]
     },
     {
+      "id": "evt-2026-12-23-740a5a",
+      "date": "2026-12-23",
+      "timestamp": "2026-12-23T19:28:27+00:00",
+      "title_sv": "SpaceX säger att det bromsade Starlink i Ukraina på grund av obehörig användning av drönare",
+      "title_en": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+      "summary_sv": "Det handlar om skillnaden mellan Starlink, en kommersiell internettjänst, och Starshield, en militärtjänst Space X sa att de införde hastighetsbegränsningar för Ukrainas tillgång till Starlinks satellitinternet i oktober på grund av misstänkt obehörig användning av drönare.",
+      "summary_en": "At issue is the distinction between Starlink, a commercial internet service, and Starshield, a military service Space X said it imposed speed ⁠limits on Ukraine’s access to Starlink ⁠satellite internet in October over suspected unauthorised drone use.The restrictions had sparked a dispute involving the Ukrainian president, ‌Volodymyr Zelenskyy,...",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "usa",
+        "uk",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "strategiskt_mal",
+        "beskrivning_sv": "Strategiskt mål: Konsolidera internationella allianser och försvarssamarbete.",
+        "beskrivning_en": "Strategic goal: Consolidate international alliances and security agreements."
+      },
+      "egenskaper_anfallsmal": "diplomatiskt_politiskt",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "bekraftad",
+        "motivering_sv": "Bekräftad av 2 samstämmiga rapporter från The Guardian (Ukraine) samt räddningstjänsten DSNS.",
+        "motivering_en": "Confirmed by 2 corroborating reports from The Guardian (Ukraine) and official emergency services."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "The Guardian (Ukraine)",
+      "kallurl": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+      "kallkategori": "Internationellt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Drönare",
+        "Ukraina"
+      ],
+      "relaterade_kallor": [
+        {
+          "kalla": "The Guardian (Ukraine)",
+          "titel": "SpaceX säger att det bromsade Starlink i Ukraina på grund av obehörig användning av drönare",
+          "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use"
+        }
+      ],
+      "cluster_count": 2
+    },
+    {
+      "id": "evt-2026-12-23-46c360",
+      "date": "2026-12-23",
+      "timestamp": "2026-12-23T19:15:39+00:00",
+      "title_sv": "Ryssland slår mot Kyjiv före julen vapenvila. Trump lovar \"ett litet paket\" med interceptorer, färre än en natts missiler, säger europeisk tjänsteman",
+      "title_en": "Russia pounds Kyiv before Christmas truce. Trump promises “one small package” of interceptors, fewer than one night’s missiles, European official says",
+      "summary_sv": "Kyjiv hoppas kunna ta hem 700 fler fångar under semesteruppehållen, även om dess militär inte såg några tecken den 22 december på att ryska trupper förberedde sig för att stoppa.",
+      "summary_en": "Kyiv hopes to bring 700 more prisoners home during the holiday pauses, though its military saw no sign on 22 December that Russian troops were preparing to stop.",
+      "location_name": "Kyjiv",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "eu_ees",
+      "parter_intressenter": [
+        "ryssland",
+        "eu",
+        "usa",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Euromaidan Press",
+      "kallurl": "https://euromaidanpress.com/2026/12/23/russia-pounds-kyiv-before-christmas-truce-trump-promises-one-small-package-of-interceptors-fewer-than-one-nights-missiles-european-official-says/",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Robotanfall",
+        "Ukraina",
+        "Kyjiv"
+      ]
+    },
+    {
       "id": "evt-2026-12-23-913db8",
       "date": "2026-12-23",
       "timestamp": "2026-12-23T19:12:00+02:00",
@@ -231,6 +354,47 @@
       "arkiverad": true,
       "tags": [
         "Ukraina"
+      ]
+    },
+    {
+      "id": "evt-2026-12-23-838e55",
+      "date": "2026-12-23",
+      "timestamp": "2026-12-23T19:09:17+00:00",
+      "title_sv": "Frankrike samlar 10 länder och företag för att tillverka interceptorer i Ukraina istället för att bara skicka dem. Produktionen startar 2027",
+      "title_en": "France gathers 10 countries and companies to make interceptors in Ukraine instead of just shipping them. Production starts in 2027",
+      "summary_sv": "De första interceptorerna ska testas i början av nästa år, eftersom ryska drönare och missiler fortsätter att testa Ukrainas luftförsvar.",
+      "summary_en": "The first interceptors are due for testing early next year, as Russian drones and missiles keep testing Ukraine's air defenses.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "eu_ees",
+      "parter_intressenter": [
+        "ukraina",
+        "uk",
+        "ryssland",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Euromaidan Press",
+      "kallurl": "https://euromaidanpress.com/2026/12/23/france-gathers-10-countries-and-companies-to-make-interceptors-in-ukraine-instead-of-just-shipping-them-production-starts-in-2027/",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina",
+        "Robotanfall",
+        "Luftförsvar",
+        "Drönare"
       ]
     },
     {
@@ -508,18 +672,18 @@
       "id": "evt-2026-12-23-7ccf48",
       "date": "2026-12-23",
       "timestamp": "2026-12-23T17:21:09+00:00",
-      "title_sv": "Ryska attacker mot Ukraina dödade minst 19 personer före vapenvilan i jul",
+      "title_sv": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
       "title_en": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
-      "summary_sv": "Missil- och drönsattacker som lanserades timmar innan Moskva och Kyjiv planerade att inleda den första av tre vapenvila över helgdagar Ryssland slog Ukraina med missiler och drönare över natten och in på onsdagseftermiddagen, vilket kastade Kyjiv i mörker och dödade minst 19 människor över hela landet timmar innan en vapenvila för julen skulle...",
+      "summary_sv": "Missile and drone strikes launched hours before Moscow and Kyiv scheduled to begin first of three holiday ceasefires Russia pounded Ukraine with missiles and drones overnight and into Wednesday afternoon, plunging Kyiv into darkness and killing at least 19 people across the country hours before a Christmas truce was scheduled to take effect.The...",
       "summary_en": "Missile and drone strikes launched hours before Moscow and Kyiv scheduled to begin first of three holiday ceasefires Russia pounded Ukraine with missiles and drones overnight and into Wednesday afternoon, plunging Kyiv into darkness and killing at least 19 people across the country hours before a Christmas truce was scheduled to take effect.The...",
       "location_name": "Kyjiv",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
         "ryssland",
-        "ukraina",
+        "uk",
         "usa",
-        "uk"
+        "ukraina"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -539,11 +703,11 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Energi",
+        "Kyjiv",
         "Robotanfall",
         "Ukraina",
         "Drönare",
-        "Kyjiv"
+        "Energi"
       ]
     },
     {
@@ -626,17 +790,17 @@
       "id": "evt-2026-12-23-e8e025",
       "date": "2026-12-23",
       "timestamp": "2026-12-23T16:54:36+00:00",
-      "title_sv": "Finland säger att obemannat föremål sköts ner efter att ha korsat östgränsen till Ryssland",
+      "title_sv": "Finland says unmanned object shot down after crossing eastern border with Russia",
       "title_en": "Finland says unmanned object shot down after crossing eastern border with Russia",
-      "summary_sv": "Tjänstemän sa att föremålet troligen var ett obemannat flygplan eller missil, men vägrade att säga om det hade avfyrats från Ryssland.",
+      "summary_sv": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
       "summary_en": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
         "ryssland",
-        "ukraina",
-        "usa"
+        "usa",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -656,8 +820,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Robotanfall"
+        "Robotanfall",
+        "Ukraina"
       ]
     },
     {
@@ -1404,19 +1568,19 @@
       "id": "evt-2026-12-23-bce68e",
       "date": "2026-12-23",
       "timestamp": "2026-12-23T13:13:07+00:00",
-      "title_sv": "\"När kommer det här äntligen att ta slut?\": 19 dödade i Ukraina timmar före julvapenvilan – video",
+      "title_sv": "'When will this finally end?': 19 killed in Ukraine hours before Christmas truce – video",
       "title_en": "'When will this finally end?': 19 killed in Ukraine hours before Christmas truce – video",
-      "summary_sv": "Ryssland har attackerat Ukraina med drönare och ballistiska missiler och dödat minst 19 personer, enligt ukrainska myndigheter, timmar innan en vapenvila för julen skulle träda i kraft. Invånare i Kyjiv beskrev sin terror över natten efter attentaten satte flerbostadshus i brand och störde strömmen.",
+      "summary_sv": "Russia has attacked Ukraine with drones and ballistic missiles, killing at least 19 people, according to Ukrainian authorities, hours before a Christmas truce was due to take effect. Residents in Kyiv described their terror overnight after the strikes set apartment buildings ablaze and disrupted power.",
       "summary_en": "Russia has attacked Ukraine with drones and ballistic missiles, killing at least 19 people, according to Ukrainian authorities, hours before a Christmas truce was due to take effect. Residents in Kyiv described their terror overnight after the strikes set apartment buildings ablaze and disrupted power.",
       "location_name": "Kyjiv",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "usa",
+        "uk",
         "eu",
-        "ukraina",
         "ryssland",
-        "uk"
+        "usa",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -1436,11 +1600,11 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Civila mål",
+        "Kyjiv",
         "Robotanfall",
         "Ukraina",
         "Drönare",
-        "Kyjiv"
+        "Civila mål"
       ]
     },
     {
@@ -2795,8 +2959,8 @@
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
         "ryssland",
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2816,9 +2980,9 @@
       "kallkategori": "Militäranalytiker & författare",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
+        "Kyjiv",
         "Robotanfall",
-        "Kyjiv"
+        "Ukraina"
       ]
     },
     {
