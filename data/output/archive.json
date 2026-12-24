@@ -1,7 +1,45 @@
 {
-  "total_archived_events": 10641,
-  "last_archived_rotation": "2026-12-24T16:02:38.140078+00:00",
+  "total_archived_events": 10642,
+  "last_archived_rotation": "2026-12-24T16:33:33.713572+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-23-b12773",
+      "date": "2026-12-23",
+      "timestamp": "2026-12-23T18:27:00+02:00",
+      "title_sv": "Rysk massattack mot Kyjiv dödar åtta och skadar mer än 35",
+      "title_en": "Russian mass attack on Kyiv kills eight and injures more than 35",
+      "summary_sv": "Åtta människor dödades och mer än 35 andra skadades i Kyjiv till följd av ryska attacker som började på kvällen den 22 december.",
+      "summary_en": "Eight people were killed and more than 35 others injured in Kyiv as a result of Russian attacks that began on the evening of 22 December.",
+      "location_name": "Kyjiv",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "usa",
+        "ryssland",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4198329-russian-mass-attack-on-kyiv-kills-eight-and-injures-more-than-35.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Kyjiv",
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-23-c53163",
       "date": "2026-12-23",
@@ -863,17 +901,17 @@
       "timestamp": "2026-12-23T13:13:07+00:00",
       "title_sv": "\"När kommer det här äntligen att ta slut?\": 19 dödade i Ukraina timmar före julvapenvilan – video",
       "title_en": "'When will this finally end?': 19 killed in Ukraine hours before Christmas truce – video",
-      "summary_sv": "Ryssland har attackerat Ukraina med drönare och ballistiska missiler och dödat minst 19 personer, enligt ukrainska myndigheter, timmar innan en vapenvila för julen skulle träda i kraft. Invånare i Kyjiv beskrev sin terror över natten efter attentaten satte flerbostadshus i brand och störde strömmen.",
+      "summary_sv": "Ryssland har attackerat Ukraina med drönare och ballistiska missiler och dödat minst 19 personer, enligt ukrainska myndigheter, timmar innan en vapenvila i julen skulle träda i kraft. Invånare i Kyjiv beskrev sin terror över natten efter attentaten satte flerbostadshus i brand och störde strömmen.",
       "summary_en": "Russia has attacked Ukraine with drones and ballistic missiles, killing at least 19 people, according to Ukrainian authorities, hours before a Christmas truce was due to take effect. Residents in Kyiv described their terror overnight after the strikes set apartment buildings ablaze and disrupted power.",
       "location_name": "Kyjiv",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ryssland",
-        "uk",
+        "ukraina",
         "eu",
+        "ryssland",
         "usa",
-        "ukraina"
+        "uk"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -893,11 +931,11 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Robotanfall",
-        "Ukraina",
         "Drönare",
         "Kyjiv",
-        "Civila mål"
+        "Civila mål",
+        "Ukraina",
+        "Robotanfall"
       ]
     },
     {
@@ -2251,9 +2289,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
-        "uk"
+        "uk",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2273,8 +2311,8 @@
       "kallkategori": "Militäranalytiker & författare",
       "arkiverad": true,
       "tags": [
-        "Robotanfall",
         "Ukraina",
+        "Robotanfall",
         "Kyjiv"
       ]
     },
