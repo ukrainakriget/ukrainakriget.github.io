@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-25T22:02:26.089412+00:00",
-  "total_active_events": 86,
+  "last_updated": "2026-12-25T22:32:37.996787+00:00",
+  "total_active_events": 88,
   "events": [
     {
       "id": "evt-2026-12-25-f5935b",
@@ -14,9 +14,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
+        "usa",
         "uk",
         "ryssland",
-        "usa",
         "ukraina"
       ],
       "syfte": {
@@ -85,7 +85,7 @@
       "timestamp": "2026-12-25T22:58:00+02:00",
       "title_sv": "Schema för strömavbrott kommer att gälla i de flesta ukrainska regioner på lördag",
       "title_en": "Power outage schedules to be in effect in most Ukrainian regions on Saturday",
-      "summary_sv": "Tidsscheman för strömavbrott kommer att gälla i de flesta regioner i Ukraina lördagen den 26 december.",
+      "summary_sv": "Schema för strömavbrott per timme kommer att gälla i de flesta regioner i Ukraina lördagen den 26 december.",
       "summary_en": "Hourly power outage schedules will be in effect in most regions of Ukraine on Saturday, December 26.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
@@ -165,9 +165,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
+        "usa",
         "uk",
         "ryssland",
-        "usa",
         "ukraina"
       ],
       "syfte": {
@@ -191,6 +191,45 @@
         "Ukraina",
         "Civila mål",
         "Zaporizjzja"
+      ]
+    },
+    {
+      "id": "evt-2026-12-25-34661c",
+      "date": "2026-12-25",
+      "timestamp": "2026-12-25T22:23:34+00:00",
+      "title_sv": "Julstilleståndet mellan Ryssland och Ukraina slutar utan rapporter om större attacker",
+      "title_en": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+      "summary_sv": "Den korta vapenvilan var den första av tre som USA förmedlade tidigare denna månad och täckte jul, nyår och den ortodoxa julen.",
+      "summary_en": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "usa",
+        "uk",
+        "ryssland",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "BBC News (Europe)",
+      "kallurl": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "kallkategori": "Internationellt nyhetsmedium",
+      "arkiverad": false,
+      "tags": [
+        "Ukraina",
+        "Infrastruktur"
       ]
     },
     {
@@ -272,6 +311,46 @@
       ]
     },
     {
+      "id": "evt-2026-12-25-02b9bf",
+      "date": "2026-12-25",
+      "timestamp": "2026-12-25T21:54:32+00:00",
+      "title_sv": "Vapenvilan i Ryssland och Ukraina slutar med anklagelser om brott men inga större attacker",
+      "title_en": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+      "summary_sv": "Den första av tre vapenvila under semesterperioden håller i stort sett men Moskva avvisar krav på förlängning En vapenvila mellan Ryssland och Ukraina avslutades på fredagskvällen utan rapporter om större attacker, även om båda sidor anklagade varandra för att ha brutit mot vapenvilan.",
+      "summary_en": "First of three truces over holiday period largely holds but Moscow rejects calls for extension A truce between Russia and Ukraine ended on Friday evening without reports of major strikes, although both sides accused each other of violating the ceasefire.Russia rejected Ukrainian and European calls for the truce to be extended.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "ryssland",
+      "parter_intressenter": [
+        "ukraina",
+        "ryssland",
+        "eu",
+        "uk",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "The Guardian (Ukraine)",
+      "kallurl": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+      "kallkategori": "Internationellt nyhetsmedium",
+      "arkiverad": false,
+      "tags": [
+        "Ukraina",
+        "Infrastruktur"
+      ]
+    },
+    {
       "id": "evt-2026-12-25-ddd1ab",
       "date": "2026-12-25",
       "timestamp": "2026-12-25T21:40:00+02:00",
@@ -319,9 +398,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
+        "usa",
         "uk",
         "ryssland",
-        "usa",
         "ukraina"
       ],
       "syfte": {
@@ -343,8 +422,8 @@
       "arkiverad": false,
       "tags": [
         "Ukraina",
-        "Infrastruktur",
-        "Krym"
+        "Krym",
+        "Infrastruktur"
       ]
     },
     {
@@ -359,8 +438,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
         "usa",
+        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -383,47 +462,8 @@
       "tags": [
         "Ukraina",
         "Civila mål",
-        "Drönare",
-        "Zaporizjzja"
-      ]
-    },
-    {
-      "id": "evt-2026-12-25-34661c",
-      "date": "2026-12-25",
-      "timestamp": "2026-12-25T21:14:34+00:00",
-      "title_sv": "Julvapenvilan mellan Ryssland och Ukraina slutar utan rapporter om större attacker",
-      "title_en": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-      "summary_sv": "Den korta vapenvilan var den första av tre som USA förmedlade tidigare denna månad och täckte julen, nyåret och den ortodoxa julen.",
-      "summary_en": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
-      "location_name": "Ukraina (nationellt)",
-      "tidshorisont": "dagligen",
-      "geografiskt_omrade": "fria_ukraina",
-      "parter_intressenter": [
-        "uk",
-        "ryssland",
-        "usa",
-        "ukraina"
-      ],
-      "syfte": {
-        "kategori": "taktiskt_mal",
-        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
-        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
-      },
-      "egenskaper_anfallsmal": "civil_infrastruktur",
-      "niva_vetskap_sannolikhet": {
-        "procent": 95,
-        "niva": "hog",
-        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
-        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
-      },
-      "effekt_maluppfyllnad": "delvis",
-      "kalla": "BBC News (Europe)",
-      "kallurl": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "kallkategori": "Internationellt nyhetsmedium",
-      "arkiverad": false,
-      "tags": [
-        "Ukraina",
-        "Infrastruktur"
+        "Zaporizjzja",
+        "Drönare"
       ]
     },
     {
@@ -475,9 +515,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "eu",
-        "ryssland",
         "usa",
+        "ryssland",
+        "eu",
         "ukraina"
       ],
       "syfte": {
@@ -506,7 +546,7 @@
       "id": "evt-2026-12-25-982a2a",
       "date": "2026-12-25",
       "timestamp": "2026-12-25T20:27:00+02:00",
-      "title_sv": "Det finska gränsbevakningsväsendet släpper flygfoton från nedslagsplatsen för den ryska missilen",
+      "title_sv": "Finska gränsbevakningsväsendet släpper flygfoton från nedslagsplatsen för den ryska missilen",
       "title_en": "Finnish Border Guard releases aerial photos of crash site of Russian missile",
       "summary_sv": "Det finska gränsbevakningsväsendet har släppt flygbilder av platsen där en rysk missil, som avlyssnas den 23 december, kraschade.",
       "summary_en": "The Finnish Border Guard has released aerial photographs of the site where a Russian missile, intercepted on December 23, crashed.",
@@ -514,8 +554,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
-        "ryssland",
         "usa",
+        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -552,9 +592,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
+        "usa",
         "uk",
         "ryssland",
-        "usa",
         "ukraina"
       ],
       "syfte": {
@@ -583,7 +623,7 @@
       "id": "evt-2026-12-25-dfe4af",
       "date": "2026-12-25",
       "timestamp": "2026-12-25T20:03:00+02:00",
-      "title_sv": "Storbritannien förbereder nytt program för att stödja Ukrainas återhämtning",
+      "title_sv": "Storbritannien förbereder ett nytt program för att stödja Ukrainas återhämtning",
       "title_en": "UK preparing new program to support Ukraine’s recovery",
       "summary_sv": "Storbritannien förbereder ett nytt omfattande program för att stödja Ukrainas återhämtning 2027.",
       "summary_en": "The United Kingdom is preparing a new comprehensive program to support Ukraine’s recovery in 2027.",
@@ -620,7 +660,7 @@
       "id": "evt-2026-12-25-c2185e",
       "date": "2026-12-25",
       "timestamp": "2026-12-25T19:41:00+02:00",
-      "title_sv": "EUCOM säger att Ukraina-Ryssland har hållit vapenvila under de senaste 24 timmarna",
+      "title_sv": "EUCOM säger att vapenvilan mellan Ukraina och Ryssland har hållits under de senaste 24 timmarna",
       "title_en": "EUCOM says Ukraine-Russia ceasefire holding over last 24 hrs",
       "summary_sv": "USA:s europeiska kommando (EUCOM) säger att vapenvilan mellan Ukraina och Ryssland har pågått i 24 timmar.",
       "summary_en": "The U.S. European Command (EUCOM) says the ceasefire between Ukraine and Russia has held for 24 hours.",
@@ -629,10 +669,10 @@
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
         "ukraina",
-        "uk",
-        "usa",
+        "ryssland",
         "eu",
-        "ryssland"
+        "uk",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -667,8 +707,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ryssland",
         "usa",
+        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -704,8 +744,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
         "usa",
+        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -743,8 +783,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
         "usa",
+        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -762,6 +802,45 @@
       "effekt_maluppfyllnad": "delvis",
       "kalla": "Euromaidan Press",
       "kallurl": "https://euromaidanpress.com/2026/12/25/orikhiv-assault/",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": false,
+      "tags": [
+        "Ukraina"
+      ]
+    },
+    {
+      "id": "evt-2026-12-25-17c544",
+      "date": "2026-12-25",
+      "timestamp": "2026-12-25T19:05:00+00:00",
+      "title_sv": "\"Varför skulle det vara Ryssland?\" Trump frågar om Serbiens dödliga växtsprängningar. Preliminär amerikansk underrättelsetjänst pekar mot Moskva",
+      "title_en": "“Why would it be Russia?” Trump asks about Serbia’s deadly plant blasts. Preliminary US intelligence points to Moscow",
+      "summary_sv": "I september kallade Moskva europeiska fabriker för att beväpna Ukraina potentiella mål. Washington har erbjudit Serbien FBI:s hjälp att hitta orsaken.",
+      "summary_en": "In September, Moscow called European factories arming Ukraine potential targets. Washington has offered Serbia the FBI's help to find the cause.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "ryssland",
+      "parter_intressenter": [
+        "ukraina",
+        "ryssland",
+        "eu",
+        "uk",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Euromaidan Press",
+      "kallurl": "https://euromaidanpress.com/2026/12/25/why-would-it-be-russia-trump-asks-about-serbias-deadly-plant-blasts-preliminary-us-intelligence-points-to-moscow/",
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
@@ -816,8 +895,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
         "usa",
+        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -854,8 +933,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
         "usa",
+        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -892,9 +971,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
+        "usa",
         "uk",
         "ryssland",
-        "usa",
         "ukraina"
       ],
       "syfte": {
@@ -915,10 +994,10 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Robotanfall",
         "Ukraina",
-        "Drönare",
-        "Kyjiv"
+        "Robotanfall",
+        "Kyjiv",
+        "Drönare"
       ]
     },
     {
@@ -933,9 +1012,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
+        "usa",
         "uk",
         "ryssland",
-        "usa",
         "ukraina"
       ],
       "syfte": {
@@ -972,9 +1051,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
+        "usa",
         "uk",
         "ryssland",
-        "usa",
         "ukraina"
       ],
       "syfte": {
@@ -995,9 +1074,9 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Robotanfall",
         "Ukraina",
-        "Drönare"
+        "Drönare",
+        "Robotanfall"
       ]
     },
     {
@@ -1012,9 +1091,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
+        "usa",
         "uk",
         "ryssland",
-        "usa",
         "ukraina"
       ],
       "syfte": {
@@ -1044,7 +1123,7 @@
       "id": "evt-2026-12-25-ae321b",
       "date": "2026-12-25",
       "timestamp": "2026-12-25T17:01:00+02:00",
-      "title_sv": "Operation Carthage utökas när Ukraina nämner den påstådda knarkkartellens chef och assistent som misstänkta",
+      "title_sv": "Operation Carthage expanderar när Ukraina utnämner den påstådda drogkartellens chef och assistent som misstänkta",
       "title_en": "Operation Carthage expands as Ukraine names alleged drug cartel boss and aide as suspects",
       "summary_sv": "Ukrainas nationella anti-korruptionsbyrå (NABU) och Specialized Anti-Corruption Prosecutor's Office (SAPO) har utfärdat misstankar till den påstådda organisatören av en kriminell organisation som avslöjats under Operation Carthage och en av hans underordnade, meddelade NABU:s presstjänst den 25 december.",
       "summary_en": "Ukraine’s National Anti-Corruption Bureau (NABU) and Specialized Anti-Corruption Prosecutor’s Office (SAPO) have issued notices of suspicion to the alleged organizer of a criminal organization uncovered during Operation Carthage and one of his subordinates, NABU’s press service announced on Dec. 25.",
@@ -1089,9 +1168,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
+        "usa",
         "uk",
         "ryssland",
-        "usa",
         "ukraina"
       ],
       "syfte": {
@@ -1161,14 +1240,14 @@
       "timestamp": "2026-12-25T16:30:00+02:00",
       "title_sv": "Zaporizhzhyas judiska gemenskap förbereder sig för att evakuera allt eftersom ryska attacker intensifieras",
       "title_en": "Zaporizhzhya’s Jewish community prepares to evacuate as Russian attacks intensify",
-      "summary_sv": "Det judiska samfundet i Zaporizhzhya har utropat undantagstillstånd mitt i eskalerande ryska attacker mot staden och förbereder sig för att evakuera sina medlemmar till Dnipro, med den första konvojen som förväntas avgå i gryningen, rapporterade The Jerusalem Post den 24 december.",
+      "summary_sv": "Det judiska samfundet i Zaporizhzhya har utlyst undantagstillstånd mitt i eskalerande ryska attacker mot staden och förbereder sig för att evakuera sina medlemmar till Dnipro, med den första konvojen som förväntas avgå i gryningen, rapporterade The Jerusalem Post den 24 december.",
       "summary_en": "The Jewish community in Zaporizhzhya has declared a state of emergency amid escalating Russian attacks on the city and is preparing to evacuate its members to Dnipro, with the first convoy expected to depart at dawn, The Jerusalem Post reported on Dec. 24.",
       "location_name": "Zaporizjzja",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
         "usa",
+        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -1201,7 +1280,7 @@
       "title_sv": "Experterna om nedskjutna ryska roboten: ”Väldigt allvarligt”",
       "title_en": "The experts on the downed Russian robot: \"Very serious\"",
       "summary_sv": "Det är ”mycket sannolikt” att den kryssningsrobot som det finska försvaret sköt ner den 23 december var rysk, säger Finlands president Alexander Stubb. – En skarp kryssningsrobot i finsk luftrum i fredstid tillhör inte vanligheterna, säger överstelöjtnant Johan Huovinen.",
-      "summary_en": "It is \"very likely\" that the cruise robot that the Finnish defense shot down on December 23 was Russian, says Finnish President Alexander Stubb. - A sharp cruise robot in Finnish airspace in peacetime is not common, says lieutenant colonel Johan Huovinen.",
+      "summary_en": "It is \"very likely\" that the cruise robot that the Finnish defense shot down on December 23 was Russian, says Finnish President Alexander Stubb. - A sharp cruise robot in Finnish airspace in peacetime is not the norm, says lieutenant colonel Johan Huovinen.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
@@ -1317,9 +1396,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
+        "usa",
         "uk",
         "ryssland",
-        "usa",
         "ukraina"
       ],
       "syfte": {
@@ -1394,9 +1473,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
+        "usa",
         "uk",
         "ryssland",
-        "usa",
         "ukraina"
       ],
       "syfte": {
@@ -1547,9 +1626,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
+        "usa",
         "uk",
         "ryssland",
-        "usa",
         "ukraina"
       ],
       "syfte": {
@@ -1578,7 +1657,7 @@
       "id": "evt-2026-12-25-fe3510",
       "date": "2026-12-25",
       "timestamp": "2026-12-25T14:27:00+02:00",
-      "title_sv": "Ukrainare fängslad vid den rysk-georgiska gränsen dömd till 11 år på det ockuperade Krim",
+      "title_sv": "Ukrainare fängslad vid den rysk-georgiska gränsen dömd till 11 år på ockuperade Krim",
       "title_en": "Ukrainian detained at Russian-Georgian border sentenced to 11 years in occupied Crimea",
       "summary_sv": "En ryskkontrollerad domstol på det ockuperade Krim dömde den ukrainske medborgaren Mark Fisun till 11 års fängelse för att ha tillhandahållit ekonomiskt bistånd till en främmande stat, rapporterade det oberoende ryska nyhetsmediet Mediazona den 23 december.",
       "summary_en": "A Russian-controlled court in occupied Crimea sentenced Ukrainian citizen Mark Fisun to 11 years in prison for allegedly providing financial assistance to a foreign state, independent Russian news outlet Mediazona reported on Dec. 23.",
@@ -1586,9 +1665,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
+        "usa",
         "uk",
         "ryssland",
-        "usa",
         "ukraina"
       ],
       "syfte": {
@@ -1610,8 +1689,8 @@
       "arkiverad": false,
       "tags": [
         "Ukraina",
-        "Infrastruktur",
-        "Krym"
+        "Krym",
+        "Infrastruktur"
       ]
     },
     {
@@ -1742,9 +1821,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
+        "usa",
         "uk",
         "ryssland",
-        "usa",
         "ukraina"
       ],
       "syfte": {
@@ -1924,7 +2003,7 @@
       "id": "evt-2026-12-25-44609e",
       "date": "2026-12-25",
       "timestamp": "2026-12-25T12:45:07+00:00",
-      "title_sv": "Finland har störtat en mycket trolig rysk kryssningsmissil nära sin egen sprängämnesdepå, men ser hittills ingen avsiktlig attack",
+      "title_sv": "Finland har nedskjutit en mycket trolig rysk kryssningsmissil nära sin egen sprängämnesdepå, men har hittills inte sett någon avsiktlig attack",
       "title_en": "Finland downed a very likely Russian cruise missile near its own explosives depot, but so far sees no deliberate attack",
       "summary_sv": "Landets president kallade depån en anledning till att öppna eld och varnade för att läsa mer på dess plats.",
       "summary_en": "The country's president called the depot one reason to open fire and warned against reading more into its location.",
@@ -1932,8 +2011,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
         "usa",
+        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -2504,15 +2583,15 @@
       "timestamp": "2026-12-25T10:09:28+00:00",
       "title_sv": "Mindre än två veckor efter att ha signalerat inga nya patrioter, säger Trump att Ukraina kommer att få några",
       "title_en": "Less than two weeks after reportedly signaling no new Patriots, Trump says Ukraine will get some",
-      "summary_sv": "Paketet han lovade Zelenskyy har enligt uppgift mycket färre interceptorer än de missiler som Ryssland avfyrade på en enda natt.",
+      "summary_sv": "Paketet han lovade Zelenskyy har enligt uppgift mycket färre interceptorer än de missiler som Ryssland avfyrade under en enda natt.",
       "summary_en": "The package he promised Zelenskyy reportedly has far fewer interceptors than the missiles Russia fired in a single night.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
+        "usa",
         "uk",
         "ryssland",
-        "usa",
         "ukraina"
       ],
       "syfte": {
@@ -2627,9 +2706,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
+        "usa",
         "uk",
         "ryssland",
-        "usa",
         "ukraina"
       ],
       "syfte": {
@@ -2732,7 +2811,7 @@
       "id": "evt-2026-12-25-edc72f",
       "date": "2026-12-25",
       "timestamp": "2026-12-25T08:53:15+00:00",
-      "title_sv": "Kreml hävdar att båda sidor iakttar vapenvilan under julen, trots \"mindre kränkningar\". Ukraina räknade till 665 ryska beskjutningar under vapenvilan första hela dagen",
+      "title_sv": "Kreml hävdar att båda sidor iakttar vapenvilan för julen, trots \"mindre kränkningar\". Ukraina räknade till 665 ryska beskjutningar under vapenvilan första hela dagen",
       "title_en": "The Kremlin claims both sides are observing the Christmas truce, despite “minor violations.” Ukraine counted 665 Russian shellings on the truce’s first full day",
       "summary_sv": "Under natten satte en rysk drönare eld på två lägenheter på nionde våningen i den södra staden Kherson, och räddningspersonal drog upp två kvinnor från röken.",
       "summary_en": "Overnight, a Russian drone set fire to two ninth-floor apartments in the southern city of Kherson, and rescuers pulled two women from the smoke.",
@@ -2740,9 +2819,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
+        "usa",
         "uk",
         "ryssland",
-        "usa",
         "ukraina"
       ],
       "syfte": {
@@ -2765,8 +2844,8 @@
       "tags": [
         "Ukraina",
         "Civila mål",
-        "Cherson",
-        "Drönare"
+        "Drönare",
+        "Cherson"
       ]
     },
     {
@@ -3019,7 +3098,7 @@
       "id": "evt-2026-12-25-ace2aa",
       "date": "2026-12-25",
       "timestamp": "2026-12-25T05:00:46+00:00",
-      "title_sv": "Att fånga julglädje i Kyjiv som vapenvila ger tillfällig fred",
+      "title_sv": "Att fånga julglädjen i Kyjiv som vapenvila ger tillfällig fred",
       "title_en": "Capturing Christmas joy in Kyiv as a ceasefire brings temporary peace",
       "summary_sv": "Fotografen Iva Sidash har dokumenterat kontrasten mellan krigets hårda verklighet och ukrainares förmåga att hitta sätt att fira och hålla fast vid traditionen",
       "summary_en": "Photographer Iva Sidash has documented the contrast between the harsh reality of war and Ukrainians’ ability to find ways to celebrate and hold on to tradition",
@@ -3140,10 +3219,10 @@
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
         "ukraina",
-        "uk",
-        "usa",
+        "ryssland",
         "eu",
-        "ryssland"
+        "uk",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
