@@ -1,7 +1,46 @@
 {
-  "last_updated": "2026-12-25T03:02:23.273005+00:00",
-  "total_active_events": 105,
+  "last_updated": "2026-12-25T03:24:14.981476+00:00",
+  "total_active_events": 106,
   "events": [
+    {
+      "id": "evt-2026-12-25-9ffd61",
+      "date": "2026-12-25",
+      "timestamp": "2026-12-25T04:26:00+02:00",
+      "title_sv": "Moldaviens president lanserar en insamling för att stödja ukrainare",
+      "title_en": "Moldova’s President launches fundraiser to support Ukrainians",
+      "summary_sv": "Moldaviens president Maia Sandu har tillkännagett lanseringen av en insamlingskampanj för att stödja ukrainare som drabbats av ryska attacker mot städer och energiinfrastruktur.",
+      "summary_en": "Moldovan President Maia Sandu has announced the launch of a fundraising campaign to support Ukrainians affected by Russian attacks on cities and energy infrastructure.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "ryssland",
+        "ukraina",
+        "uk",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "strategiskt_mal",
+        "beskrivning_sv": "Strategiskt mål: Slå ut civil energiförsörjning och vinterberedskap.",
+        "beskrivning_en": "Strategic goal: Incapacitate civilian heating and electrical resilience ahead of winter."
+      },
+      "egenskaper_anfallsmal": "energiproduktion",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-polytics/4198603-moldovas-president-launches-fundraiser-to-support-ukrainians.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": false,
+      "tags": [
+        "Ukraina",
+        "Energi"
+      ]
+    },
     {
       "id": "evt-2026-12-25-51831f",
       "date": "2026-12-25",
@@ -14,8 +53,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "uk",
-        "ukraina"
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -50,11 +89,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "usa",
-        "ukraina",
-        "uk",
         "ryssland",
-        "eu"
+        "uk",
+        "ukraina",
+        "eu",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -74,9 +113,9 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Kyjiv",
         "Infrastruktur",
-        "Ukraina"
+        "Ukraina",
+        "Kyjiv"
       ]
     },
     {
@@ -91,8 +130,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "uk",
-        "ukraina"
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -112,8 +151,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Kyjiv",
-        "Ukraina"
+        "Ukraina",
+        "Kyjiv"
       ]
     },
     {
@@ -122,8 +161,8 @@
       "timestamp": "2026-12-25T01:45:34+00:00",
       "title_sv": "Krigsbriefing i Ukraina: Ryssland har inte fått \"inga andra\" förfrågningar om vapenvila, säger Putin, eftersom den första vapenvilan verkar hålla",
       "title_en": "Ukraine war briefing: Russia has received ‘no other’ truce requests, Putin says, as first ceasefire appears to hold",
-      "summary_sv": "Kommentarer kommer efter att Ukraina och Europa föreslagit att slå samman tre vapenvila för helgdagar till en.",
-      "summary_en": "Comments come after Ukraine and Europe proposed merging three holiday ceasefires into one.",
+      "summary_sv": "Soldater i Zaporizjzja-regionen välkomnar den tillfälliga vapenvilan men tvivlar på att den kommer att ge långsiktiga fördelar.",
+      "summary_en": "Soldiers in Zaporizhzhia region welcome the temporary truce but have doubts it will produce long term benefits.",
       "location_name": "Kyjiv",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
@@ -142,9 +181,9 @@
       "egenskaper_anfallsmal": "energiproduktion",
       "niva_vetskap_sannolikhet": {
         "procent": 95,
-        "niva": "hog",
-        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
-        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+        "niva": "bekraftad",
+        "motivering_sv": "Bekräftad av 2 samstämmiga rapporter från The Guardian (Ukraine) samt räddningstjänsten DSNS.",
+        "motivering_en": "Confirmed by 2 corroborating reports from The Guardian (Ukraine) and official emergency services."
       },
       "effekt_maluppfyllnad": "fullbordad",
       "kalla": "The Guardian (Ukraine)",
@@ -154,16 +193,24 @@
       "tags": [
         "Drönare",
         "Energi",
-        "Ukraina",
+        "Kyjiv",
         "Robotanfall",
-        "Kyjiv"
-      ]
+        "Ukraina"
+      ],
+      "relaterade_kallor": [
+        {
+          "kalla": "The Guardian (Ukraine)",
+          "titel": "Krigsbriefing i Ukraina: Ryssland har inte fått \"inga andra\" förfrågningar om vapenvila, säger Putin, eftersom den första vapenvilan verkar hålla",
+          "url": "https://www.theguardian.com/world/2026/dec/25/ukraine-war-briefing-russia-has-received-no-other-truce-requests-putin-says-as-first-ceasefire-appears-to-hold"
+        }
+      ],
+      "cluster_count": 2
     },
     {
       "id": "evt-2026-12-25-195d10",
       "date": "2026-12-25",
       "timestamp": "2026-12-25T01:31:00+02:00",
-      "title_sv": "Ukraina får de första loken som köps genom Transport Support Fund",
+      "title_sv": "Ukraina får de första loken köpta genom Transport Support Fund",
       "title_en": "Ukraine receives first locomotives bought through Transport Support Fund",
       "summary_sv": "Ukraina har fått två renoverade lok till det statliga järnvägsföretaget Ukrzaliznytsia, köpta genom Ukrainas transportstödfond.",
       "summary_en": "Ukraine has received two refurbished locomotives for state railway company Ukrzaliznytsia, purchased through the Ukraine Transport Support Fund.",
@@ -171,8 +218,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "uk",
-        "ukraina"
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -230,8 +277,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Polen",
-        "Ukraina"
+        "Ukraina",
+        "Polen"
       ]
     },
     {
@@ -246,8 +293,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "uk",
-        "ukraina"
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -283,8 +330,8 @@
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
         "usa",
-        "uk",
-        "ukraina"
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -319,8 +366,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "uk",
-        "ukraina"
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -349,7 +396,7 @@
       "timestamp": "2026-12-24T22:29:00+02:00",
       "title_sv": "SBS höjer Star of Bethlehem över Kyjiv",
       "title_en": "SBS raises Star of Bethlehem above Kyiv",
-      "summary_sv": "Obemannade flygfarkoster (SBS) höjde Betlehemsstjärnan mot himlen ovanför St Sophia Square i Kyjiv.",
+      "summary_sv": "Obemannade flygfarkoster (SBS) höjde Betlehemsstjärnan mot himlen ovanför St Sophia-torget i Kyjiv.",
       "summary_en": "Unmanned aerial vehicles (SBS) raised the Star of Bethlehem into the sky above St Sophia Square in Kyiv.",
       "location_name": "Kyjiv",
       "tidshorisont": "dagligen",
@@ -375,8 +422,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Kyjiv",
-        "Ukraina"
+        "Ukraina",
+        "Kyjiv"
       ]
     },
     {
@@ -391,9 +438,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
-        "uk",
         "ryssland",
         "ukraina",
+        "uk",
         "usa"
       ],
       "syfte": {
@@ -414,10 +461,10 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Kyjiv",
-        "Civila mål",
         "Robotanfall",
-        "Ukraina"
+        "Ukraina",
+        "Kyjiv",
+        "Civila mål"
       ]
     },
     {
@@ -426,15 +473,15 @@
       "timestamp": "2026-12-24T21:47:00+02:00",
       "title_sv": "Putin förnekar att tre kortsiktiga vapenstillestånd slagits samman till en långvarig vapenvila",
       "title_en": "Putin denies that three short-term ceasefires were merged into one long-term truce",
-      "summary_sv": "Kremls ledare Vladimir Putin uppgav att vapenvilan med julen med Ukraina \"generellt iakttas\", men förnekade att ha fått några förslag om att kombinera tre kortsiktiga vapenstillestånd till en enda långvarig vapenvila.",
+      "summary_sv": "Kremls ledare Vladimir Putin uppgav att vapenvilan med julen med Ukraina \"generellt iakttas\", men förnekade att ha fått några förslag om att kombinera tre kortsiktiga vapenvila till en enda långvarig vapenvila.",
       "summary_en": "Kremlin leader Vladimir Putin stated that the Christmas truce with Ukraine is “generally being observed”, but denied having received any proposals to combine three short-term ceasefires into a single, long-term truce.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "uk",
         "ryssland",
-        "ukraina"
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -463,15 +510,15 @@
       "timestamp": "2026-12-24T21:17:00+02:00",
       "title_sv": "Julvapenvila: Ryska trupper lanserar isolerade FPV-drönsattacker men inga massangrepp, säger DeepState",
       "title_en": "Christmas truce: Russian troops launch isolated FPV drone attacks but no mass assaults, DeepState says",
-      "summary_sv": "Förhållandena längs frontlinjen förblir i stort sett lika, med sporadiska drönareattacker från första person (FPV) och enstaka artillerield, men inga storskaliga attacker eller beskjutning hittills, rapporterade övervakningsprojektet Deep State i en bedömning av vapenvilan mellan Ukraina och Ryssland på både bredare och lokal nivå.",
+      "summary_sv": "Förhållandena längs frontlinjen förblir i stort sett lika, med sporadiska drönanattacker från första person (FPV) och tillfällig artillerield, men inga storskaliga attacker eller beskjutning hittills, rapporterade övervakningsprojektet Deep State i en bedömning av vapenvilan mellan Ukraina och Ryssland på både bredare och lokal nivå.",
       "summary_en": "Conditions along the front line remain broadly similar, with sporadic first-person-view (FPV) drone attacks and occasional artillery fire, but no large-scale assaults or shelling so far, the Deep State monitoring project reported in an assessment of the ceasefire between Ukraine and Russia at both the broader and local levels.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "uk",
         "ryssland",
         "ukraina",
+        "uk",
         "usa"
       ],
       "syfte": {
@@ -492,8 +539,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Drönare",
         "Infrastruktur",
+        "Drönare",
         "Ukraina"
       ]
     },
@@ -510,8 +557,8 @@
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
         "usa",
-        "uk",
-        "ukraina"
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -583,9 +630,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "uk",
         "ryssland",
         "ukraina",
+        "uk",
         "usa"
       ],
       "syfte": {
@@ -663,15 +710,15 @@
       "timestamp": "2026-12-24T19:50:00+02:00",
       "title_sv": "Kreml säger att de \"ingenting vet\" om USA:s övervakning av vapenvilan mellan Ukraina och Ryssland",
       "title_en": "Kremlin says it ‘knows nothing’ about U.S. monitoring of Ukraine-Russia ceasefire",
-      "summary_sv": "Moskva \"vet ingenting\" om USA:s övervakning av vapenvila som rapporterats av David Arakhamia, chef för den parlamentariska fraktionen Servant of the People och en medlem av Ukrainas förhandlingsdelegation, sa Kremls talesman Dmitry Peskov.",
+      "summary_sv": "Moskva \"vet ingenting\" om övervakningen av USA:s vapenvila som rapporterats av David Arakhamia, chef för den parlamentariska fraktionen Servant of the People och en medlem av Ukrainas förhandlingsdelegation, sa Kremls talesperson Dmitry Peskov.",
       "summary_en": "Moscow “knows nothing” about the U.S. ceasefire monitoring reported by David Arakhamia, head of the Servant of the People parliamentary faction and a member of Ukraine’s negotiating delegation, Kremlin spokesperson Dmitry Peskov said.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "uk",
         "ryssland",
         "ukraina",
+        "uk",
         "usa"
       ],
       "syfte": {
@@ -708,9 +755,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "usa",
         "ryssland",
-        "ukraina"
+        "ukraina",
+        "usa"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -730,9 +777,9 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Energi",
         "Zaporizjzja",
-        "Ukraina"
+        "Ukraina",
+        "Energi"
       ]
     },
     {
@@ -747,9 +794,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "usa",
         "ryssland",
-        "ukraina"
+        "ukraina",
+        "usa"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -769,8 +816,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Energi",
-        "Ukraina"
+        "Ukraina",
+        "Energi"
       ]
     },
     {
@@ -785,8 +832,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "uk",
-        "ukraina"
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -821,8 +868,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "uk",
-        "ukraina"
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -849,7 +896,7 @@
       "id": "evt-2026-12-24-55a825",
       "date": "2026-12-24",
       "timestamp": "2026-12-24T18:36:00+02:00",
-      "title_sv": "Ryssland skjuter upp drönare mot Zaporizjzja under vapenvilan i julen, en smäll hördes i staden",
+      "title_sv": "Ryssland skjuter upp drönare mot Zaporizjzja under vapenvilan i jul, vilket hördes i staden",
       "title_en": "Russia launches drone toward Zaporizhzhia during Christmas truce, blast heard in city",
       "summary_sv": "Ryska styrkor lanserade en drönare mot Zaporizhzhya under julens vapenvila, rapporterade Ukrainas flygvapen den 24 december.",
       "summary_en": "Russian forces launched a drone toward Zaporizhzhya during the Christmas ceasefire, Ukraine’s Air Force reported on Dec. 24.",
@@ -857,9 +904,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "uk",
         "ryssland",
         "ukraina",
+        "uk",
         "usa"
       ],
       "syfte": {
@@ -880,9 +927,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Drönare",
         "Zaporizjzja",
         "Infrastruktur",
+        "Drönare",
         "Ukraina"
       ]
     },
@@ -967,7 +1014,7 @@
       "id": "evt-2026-12-24-68ecbe",
       "date": "2026-12-24",
       "timestamp": "2026-12-24T18:00:00+02:00",
-      "title_sv": "Europeiska ledare uppmanar Ukraina och Ryssland att förlänga vapenvilan för julen efter helgdagar",
+      "title_sv": "Europeiska ledare uppmanar Ukraina och Ryssland att förlänga vapenvilan för jul efter helgdagar",
       "title_en": "European leaders urge Ukraine and Russia to extend Christmas ceasefire beyond holidays",
       "summary_sv": "Ledarna för E5-länderna och EU-institutionerna välkomnade julens vapenvila mellan Ukraina och Ryssland och uppmanade till att förlänga den efter helgerna, sade EU-kommissionens presstjänst.",
       "summary_en": "Leaders of the E5 countries and European Union institutions welcomed the Christmas ceasefire between Ukraine and Russia and called for extending it beyond the holidays, the European Commission’s press service said.",
@@ -975,11 +1022,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "usa",
-        "ukraina",
-        "uk",
         "ryssland",
-        "eu"
+        "uk",
+        "ukraina",
+        "eu",
+        "usa"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1052,9 +1099,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "uk",
         "ryssland",
         "ukraina",
+        "uk",
         "usa"
       ],
       "syfte": {
@@ -1129,9 +1176,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "uk",
         "ryssland",
         "ukraina",
+        "uk",
         "usa"
       ],
       "syfte": {
@@ -1168,8 +1215,8 @@
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
         "usa",
-        "uk",
-        "ukraina"
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1279,9 +1326,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "uk",
         "ryssland",
         "ukraina",
+        "uk",
         "usa"
       ],
       "syfte": {
@@ -1317,9 +1364,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "uk",
         "ryssland",
         "ukraina",
+        "uk",
         "usa"
       ],
       "syfte": {
@@ -1340,10 +1387,10 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Energi",
         "Drönare",
         "Robotanfall",
-        "Ukraina"
+        "Ukraina",
+        "Energi"
       ]
     },
     {
@@ -1394,8 +1441,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "uk",
-        "ukraina"
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1543,8 +1590,8 @@
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
         "usa",
-        "uk",
-        "ukraina"
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1616,9 +1663,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "uk",
         "ryssland",
         "ukraina",
+        "uk",
         "usa"
       ],
       "syfte": {
@@ -1655,8 +1702,8 @@
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
         "usa",
-        "uk",
-        "ukraina"
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1724,15 +1771,15 @@
       "timestamp": "2026-12-24T14:30:00+02:00",
       "title_sv": "Zelenskyys partiledare Arakhamia kan vara delägare i Ukrainas största Telegram-nätverk - utredning",
       "title_en": "Zelenskyy’s party leader Arakhamia may co-own Ukraine’s largest Telegram network — investigation",
-      "summary_sv": "Affärsmannen och före detta parlamentsledamoten Ihor Abramovych, Fraktionschefen Servant of the People Davyd Arakhamia, och säkerhetstjänsten i Ukraina brig. General Anton Kravchuk kan vara bland delägarna i Trukha Telegrams kanalnätverk, enligt en Ukrainska Pravda-undersökning.",
+      "summary_sv": "Affärsmannen och före detta parlamentsledamoten Ihor Abramovych, Fraktionens tjänare Davyd Arakhamia, och Ukrainas säkerhetstjänst brig. General Anton Kravchuk kan vara bland delägarna i Trukha Telegrams kanalnätverk, enligt en Ukrainska Pravda-utredning.",
       "summary_en": "Businessman and former MP Ihor Abramovych, Servant of the People faction head Davyd Arakhamia, and Security Service of Ukraine Brig. Gen. Anton Kravchuk may be among the co-owners of the Trukha Telegram channel network, according to an Ukrainska Pravda investigation.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
         "usa",
-        "uk",
-        "ukraina"
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1807,8 +1854,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "uk",
-        "ukraina"
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1843,11 +1890,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "usa",
-        "ukraina",
-        "uk",
         "ryssland",
-        "eu"
+        "uk",
+        "ukraina",
+        "eu",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1867,9 +1914,9 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Drönare",
         "Robotanfall",
         "Infrastruktur",
+        "Drönare",
         "Ukraina"
       ]
     },
@@ -2279,11 +2326,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "usa",
-        "ukraina",
-        "uk",
         "ryssland",
-        "eu"
+        "uk",
+        "ukraina",
+        "eu",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2356,9 +2403,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "usa",
         "ryssland",
-        "ukraina"
+        "ukraina",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2378,9 +2425,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Kyjiv",
         "Infrastruktur",
-        "Ukraina"
+        "Ukraina",
+        "Kyjiv"
       ]
     },
     {
@@ -2426,7 +2473,7 @@
       "id": "evt-2026-12-24-00515a",
       "date": "2026-12-24",
       "timestamp": "2026-12-24T12:52:12+00:00",
-      "title_sv": "Musks SpaceX säger att de begränsade satellithastigheterna i Ukraina på grund av drönarkrigföring",
+      "title_sv": "Musks SpaceX säger att de har begränsat satellithastigheterna i Ukraina på grund av drönarkrigföring",
       "title_en": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
       "summary_sv": "I ett uttalande motiverade företaget sitt beslut med att hävda att Ukraina hade ägnat sig åt \"omfattande\" otillåten drönaraktivitet.",
       "summary_en": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
@@ -2435,8 +2482,8 @@
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
         "usa",
-        "uk",
-        "ukraina"
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2666,9 +2713,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "usa",
         "ryssland",
-        "ukraina"
+        "ukraina",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2688,10 +2735,10 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Luftförsvar",
-        "Robotanfall",
         "Infrastruktur",
-        "Ukraina"
+        "Robotanfall",
+        "Ukraina",
+        "Luftförsvar"
       ]
     },
     {
@@ -2706,9 +2753,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "uk",
         "ryssland",
         "ukraina",
+        "uk",
         "usa"
       ],
       "syfte": {
@@ -2744,9 +2791,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "uk",
         "ryssland",
         "ukraina",
+        "uk",
         "usa"
       ],
       "syfte": {
@@ -2767,10 +2814,10 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Kyjiv",
-        "Drönare",
         "Infrastruktur",
-        "Ukraina"
+        "Drönare",
+        "Ukraina",
+        "Kyjiv"
       ]
     },
     {
@@ -3010,9 +3057,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "uk",
         "ryssland",
         "ukraina",
+        "uk",
         "usa"
       ],
       "syfte": {
@@ -3033,8 +3080,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Robotanfall",
         "Infrastruktur",
+        "Robotanfall",
         "Ukraina"
       ]
     },
@@ -3237,9 +3284,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "uk",
         "ryssland",
         "ukraina",
+        "uk",
         "usa"
       ],
       "syfte": {
@@ -3314,9 +3361,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "uk",
         "ryssland",
         "ukraina",
+        "uk",
         "usa"
       ],
       "syfte": {
@@ -3817,9 +3864,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "uk",
         "ryssland",
         "ukraina",
+        "uk",
         "usa"
       ],
       "syfte": {
@@ -3840,8 +3887,8 @@
       "kallkategori": "Militäranalytiker & författare",
       "arkiverad": false,
       "tags": [
-        "Luftförsvar",
-        "Ukraina"
+        "Ukraina",
+        "Luftförsvar"
       ]
     },
     {
@@ -4005,8 +4052,8 @@
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
         "usa",
-        "uk",
-        "ukraina"
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
