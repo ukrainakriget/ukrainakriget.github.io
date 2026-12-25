@@ -1,7 +1,47 @@
 {
-  "last_updated": "2026-12-25T11:32:17.434350+00:00",
-  "total_active_events": 96,
+  "last_updated": "2026-12-25T12:02:44.923046+00:00",
+  "total_active_events": 93,
   "events": [
+    {
+      "id": "evt-2026-12-25-2304a4",
+      "date": "2026-12-25",
+      "timestamp": "2026-12-25T13:37:00+02:00",
+      "title_sv": "Ryska framfart nära Kozacha Lopan kan öka hotet om FPV-drönsattacker mot Charkiv – militär",
+      "title_en": "Russian advance near Kozacha Lopan could increase threat of FPV drone strikes on Kharkiv – military",
+      "summary_sv": "De ryska styrkornas frammarsch söder om Ukrainas statsgräns kan förkorta avståndet från vilket de kan sätta in FPV-drönare och öka hotet mot Charkiv.",
+      "summary_en": "The advance of Russian forces south of Ukraine’s state border could shorten the distance from which they can deploy FPV drones and increase the threat to Kharkiv.",
+      "location_name": "Charkiv",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "ukrainas_granser",
+      "parter_intressenter": [
+        "ryssland",
+        "uk",
+        "usa",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4198846-russian-advance-near-kozacha-lopan-could-increase-threat-of-fpv-drone-strikes-on-kharkiv-military.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": false,
+      "tags": [
+        "Ukraina",
+        "Charkiv",
+        "Drönare"
+      ]
+    },
     {
       "id": "evt-2026-12-25-1dbf75",
       "date": "2026-12-25",
@@ -74,10 +114,10 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Kyjiv",
-        "Robotanfall",
         "Ukraina",
-        "Infrastruktur"
+        "Infrastruktur",
+        "Kyjiv",
+        "Robotanfall"
       ]
     },
     {
@@ -150,8 +190,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Kyjiv",
-        "Ukraina"
+        "Ukraina",
+        "Kyjiv"
       ]
     },
     {
@@ -266,9 +306,9 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
+        "Ukraina",
         "Energi",
-        "Kyjiv",
-        "Ukraina"
+        "Kyjiv"
       ]
     },
     {
@@ -342,8 +382,48 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Kyjiv",
-        "Ukraina"
+        "Ukraina",
+        "Kyjiv"
+      ]
+    },
+    {
+      "id": "evt-2026-12-25-72ec87",
+      "date": "2026-12-25",
+      "timestamp": "2026-12-25T11:58:39+00:00",
+      "title_sv": "Ryska attacker dödar två i Ukraina efter påståenden om brott mot vapenvilan under julen",
+      "title_en": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
+      "summary_sv": "Moskva och Kyjiv anklagar varandra för överträdelser, men det första av tre vapenstillestånd under semesterperioden som till stor del innehöll ryska attacker mot Ukraina har dödat två personer och skadat åtta till när Moskva och Kyjiv fortsätter att anklaga varandra för att ha brutit mot det första i en serie av 48-timmars vapenvilaavtal som...",
+      "summary_en": "Moscow and Kyiv accuse each other of breaches but first of three ceasefires over holiday period largely holding Russian attacks on Ukraine have killed two people and wounded eight more as Moscow and Kyiv continue to accuse each other of violating the first in a series of 48-hour ceasefire agreements planned for the Christmas and new year...",
+      "location_name": "Kyjiv",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "ryssland",
+      "parter_intressenter": [
+        "ryssland",
+        "uk",
+        "usa",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "The Guardian (Ukraine)",
+      "kallurl": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+      "kallkategori": "Internationellt nyhetsmedium",
+      "arkiverad": false,
+      "tags": [
+        "Ukraina",
+        "Infrastruktur",
+        "Kyjiv"
       ]
     },
     {
@@ -420,9 +500,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Drönare",
         "Ukraina",
-        "Civila mål"
+        "Civila mål",
+        "Drönare"
       ]
     },
     {
@@ -495,8 +575,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Kyjiv",
         "Ukraina",
+        "Kyjiv",
         "Civila mål"
       ]
     },
@@ -571,9 +651,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
+        "Ukraina",
         "Kyjiv",
-        "Drönare",
-        "Ukraina"
+        "Drönare"
       ]
     },
     {
@@ -611,9 +691,9 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Pokrovsk",
         "Ukraina",
-        "Infrastruktur"
+        "Infrastruktur",
+        "Pokrovsk"
       ]
     },
     {
@@ -651,10 +731,10 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Cherson",
         "Ukraina",
-        "Drönare",
-        "Civila mål"
+        "Cherson",
+        "Civila mål",
+        "Drönare"
       ]
     },
     {
@@ -692,9 +772,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Robotanfall",
         "Ukraina",
-        "Infrastruktur"
+        "Infrastruktur",
+        "Robotanfall"
       ]
     },
     {
@@ -768,10 +848,10 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Cherson",
         "Ukraina",
-        "Drönare",
-        "Infrastruktur"
+        "Infrastruktur",
+        "Cherson",
+        "Drönare"
       ]
     },
     {
@@ -809,8 +889,8 @@
       "kallkategori": "Militäranalytiker & författare",
       "arkiverad": false,
       "tags": [
-        "Drönare",
-        "Ukraina"
+        "Ukraina",
+        "Drönare"
       ]
     },
     {
@@ -922,10 +1002,10 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Cherson",
         "Ukraina",
-        "Drönare",
-        "Civila mål"
+        "Cherson",
+        "Civila mål",
+        "Drönare"
       ]
     },
     {
@@ -962,9 +1042,9 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
+        "Ukraina",
         "Kyjiv",
-        "Robotanfall",
-        "Ukraina"
+        "Robotanfall"
       ]
     },
     {
@@ -1002,10 +1082,10 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Kyjiv",
-        "Drönare",
         "Ukraina",
-        "Infrastruktur"
+        "Infrastruktur",
+        "Kyjiv",
+        "Drönare"
       ]
     },
     {
@@ -1207,8 +1287,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Kyjiv",
-        "Ukraina"
+        "Ukraina",
+        "Kyjiv"
       ]
     },
     {
@@ -1298,11 +1378,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "eu",
+        "usa",
         "uk",
         "ryssland",
-        "usa",
-        "ukraina"
+        "ukraina",
+        "eu"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1322,9 +1402,9 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Kyjiv",
         "Ukraina",
-        "Infrastruktur"
+        "Infrastruktur",
+        "Kyjiv"
       ]
     },
     {
@@ -1670,10 +1750,10 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Kyjiv",
-        "Robotanfall",
         "Ukraina",
-        "Civila mål"
+        "Kyjiv",
+        "Civila mål",
+        "Robotanfall"
       ]
     },
     {
@@ -1748,9 +1828,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Drönare",
         "Ukraina",
-        "Infrastruktur"
+        "Infrastruktur",
+        "Drönare"
       ]
     },
     {
@@ -2025,8 +2105,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Energi",
-        "Ukraina"
+        "Ukraina",
+        "Energi"
       ]
     },
     {
@@ -2596,10 +2676,10 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Energi",
-        "Drönare",
         "Ukraina",
-        "Robotanfall"
+        "Robotanfall",
+        "Energi",
+        "Drönare"
       ]
     },
     {
@@ -3099,11 +3179,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "eu",
+        "usa",
         "uk",
         "ryssland",
-        "usa",
-        "ukraina"
+        "ukraina",
+        "eu"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -3123,48 +3203,10 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Robotanfall",
-        "Drönare",
         "Ukraina",
-        "Infrastruktur"
-      ]
-    },
-    {
-      "id": "evt-2026-12-24-6c811c",
-      "date": "2026-12-24",
-      "timestamp": "2026-12-24T13:58:00+02:00",
-      "title_sv": "Ryssland lämnar tillbaka rester av 251 stupade ukrainare till Ukraina",
-      "title_en": "Russia returns remains of 251 fallen Ukrainians to Ukraine",
-      "summary_sv": "Som en del av de senaste repatrieringsinsatserna har 251 kroppar av de stupade återlämnats till Ukraina.",
-      "summary_en": "As part of the latest repatriation efforts, 251 bodies of the fallen have been returned to Ukraine.",
-      "location_name": "Ukraina (nationellt)",
-      "tidshorisont": "dagligen",
-      "geografiskt_omrade": "fria_ukraina",
-      "parter_intressenter": [
-        "ukraina",
-        "uk",
-        "ryssland",
-        "usa"
-      ],
-      "syfte": {
-        "kategori": "taktiskt_mal",
-        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
-        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
-      },
-      "egenskaper_anfallsmal": "militara_resurser",
-      "niva_vetskap_sannolikhet": {
-        "procent": 95,
-        "niva": "hog",
-        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
-        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
-      },
-      "effekt_maluppfyllnad": "delvis",
-      "kalla": "Ukrinform",
-      "kallurl": "https://www.ukrinform.net/rubric-society/4198561-russia-returns-remains-of-251-fallen-ukrainians-to-ukraine.html",
-      "kallkategori": "Statlig nyhetsbyrå",
-      "arkiverad": false,
-      "tags": [
-        "Ukraina"
+        "Infrastruktur",
+        "Robotanfall",
+        "Drönare"
       ]
     },
     {
@@ -3291,45 +3333,6 @@
       ]
     },
     {
-      "id": "evt-2026-12-24-9785a3",
-      "date": "2026-12-24",
-      "timestamp": "2026-12-24T13:48:00+02:00",
-      "title_sv": "Russia may use Christmas ceasefire to reinforce defenses near Zaporizjzja",
-      "title_en": "Russia may use Christmas ceasefire to reinforce defenses near Zaporizhzhia",
-      "summary_sv": "Russian forces may be using the Christmas ceasefire to establish crossings or reinforce fortifications in the Zaporizjzja sector, Petro Andriushchenko, head of the Center for the Study of Occupation, reported on Telegram on Dec. 24.",
-      "summary_en": "Russian forces may be using the Christmas ceasefire to establish crossings or reinforce fortifications in the Zaporizhzhia sector, Petro Andriushchenko, head of the Center for the Study of Occupation, reported on Telegram on Dec. 24.",
-      "location_name": "Zaporizjzja",
-      "tidshorisont": "dagligen",
-      "geografiskt_omrade": "fria_ukraina",
-      "parter_intressenter": [
-        "ukraina",
-        "ryssland",
-        "usa"
-      ],
-      "syfte": {
-        "kategori": "taktiskt_mal",
-        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
-        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
-      },
-      "egenskaper_anfallsmal": "civil_infrastruktur",
-      "niva_vetskap_sannolikhet": {
-        "procent": 95,
-        "niva": "hog",
-        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
-        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
-      },
-      "effekt_maluppfyllnad": "delvis",
-      "kalla": "The New Voice of Ukraine",
-      "kallurl": "https://english.nv.ua/russian-war/photos-show-odd-cargo-russians-are-moving-toward-zaporizhzhia-50670695.html",
-      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
-      "arkiverad": false,
-      "tags": [
-        "Zaporizjzja",
-        "Infrastruktur",
-        "Ukraina"
-      ]
-    },
-    {
       "id": "evt-2026-12-24-fb1542",
       "date": "2026-12-24",
       "timestamp": "2026-12-24T13:39:31+00:00",
@@ -3421,8 +3424,8 @@
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
         "ryssland",
-        "eu",
         "uk",
+        "eu",
         "ukraina"
       ],
       "syfte": {
@@ -3458,11 +3461,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "eu",
+        "usa",
         "uk",
         "ryssland",
-        "usa",
-        "ukraina"
+        "ukraina",
+        "eu"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -3519,9 +3522,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Kyjiv",
         "Ukraina",
-        "Infrastruktur"
+        "Infrastruktur",
+        "Kyjiv"
       ]
     },
     {
@@ -3558,8 +3561,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Drönare",
-        "Ukraina"
+        "Ukraina",
+        "Drönare"
       ]
     },
     {
@@ -3601,125 +3604,6 @@
         "Kyjiv",
         "Infrastruktur",
         "Ukraina"
-      ]
-    },
-    {
-      "id": "evt-2026-12-24-0612ba",
-      "date": "2026-12-24",
-      "timestamp": "2026-12-24T11:59:40+00:00",
-      "title_sv": "Rysslands karttäckning slår tillbaka: Yandex målar falska landskap över 232 militära platser, och dess eget arkiv ger bort 79 av dem, många för luftförsvar",
-      "title_en": "Russia’s map cover-up backfires: Yandex paints fake landscapes over 232 military sites, and its own archive gives away 79 of them, many for air defense",
-      "summary_sv": "I en rysk stad går järnvägsspår på Yandex rakt in i en målad skog där Google Maps visar en missillagringsplats.",
-      "summary_en": "In one Russian town, railway tracks on Yandex run straight into a painted forest where Google Maps shows a missile storage site.",
-      "location_name": "Ukraina (nationellt)",
-      "tidshorisont": "dagligen",
-      "geografiskt_omrade": "resten_av_varlden",
-      "parter_intressenter": [
-        "ryssland",
-        "usa",
-        "ukraina"
-      ],
-      "syfte": {
-        "kategori": "taktiskt_mal",
-        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
-        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
-      },
-      "egenskaper_anfallsmal": "civil_infrastruktur",
-      "niva_vetskap_sannolikhet": {
-        "procent": 95,
-        "niva": "hog",
-        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
-        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
-      },
-      "effekt_maluppfyllnad": "delvis",
-      "kalla": "Euromaidan Press",
-      "kallurl": "https://euromaidanpress.com/2026/12/24/russias-map-cover-up-backfires-yandex-paints-fake-landscapes-over-232-military-sites-and-its-own-archive-gives-away-79-of-them-many-for-air-defense/",
-      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
-      "arkiverad": false,
-      "tags": [
-        "Robotanfall",
-        "Ukraina",
-        "Luftförsvar",
-        "Infrastruktur"
-      ]
-    },
-    {
-      "id": "evt-2026-12-24-ce8d7e",
-      "date": "2026-12-24",
-      "timestamp": "2026-12-24T11:45:08+00:00",
-      "title_sv": "Läckta pappersarbete kopplar Rysslands bas i Armenien till Moskvas krig mot Ukraina, medan Armenien inte ser något behov av att vara värd för det",
-      "title_en": "Leaked paperwork links Russia’s base in Armenia to Moscow’s war on Ukraine, while Armenia sees no need to host it",
-      "summary_sv": "En order och ett personalregister, inhämtat av hackare och armeniska aktivister, namnger samma fem soldater.",
-      "summary_en": "An order and a personnel register, obtained by hackers and Armenian activists, name the same five soldiers.",
-      "location_name": "Ukraina (nationellt)",
-      "tidshorisont": "dagligen",
-      "geografiskt_omrade": "ryssland",
-      "parter_intressenter": [
-        "ryssland",
-        "uk",
-        "usa",
-        "ukraina"
-      ],
-      "syfte": {
-        "kategori": "taktiskt_mal",
-        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
-        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
-      },
-      "egenskaper_anfallsmal": "militara_resurser",
-      "niva_vetskap_sannolikhet": {
-        "procent": 95,
-        "niva": "hog",
-        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
-        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
-      },
-      "effekt_maluppfyllnad": "delvis",
-      "kalla": "Euromaidan Press",
-      "kallurl": "https://euromaidanpress.com/2026/12/24/leaked-paperwork-links-russias-base-in-armenia-to-moscows-war-on-ukraine-while-armenia-sees-no-need-to-host-it/",
-      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
-      "arkiverad": false,
-      "tags": [
-        "Ukraina"
-      ]
-    },
-    {
-      "id": "evt-2026-12-24-157a0c",
-      "date": "2026-12-24",
-      "timestamp": "2026-12-24T11:42:13+00:00",
-      "title_sv": "Rysk drönare skadar byggnad med kanadensisk ambassadörsbostad i Kyjiv. Tillkallad i Ottawa hävdar Rysslands sändebud att dess armé aldrig riktar sig mot diplomatiska platser",
-      "title_en": "Russian drone damages building with Canadian ambassador’s residence in Kyiv. Summoned in Ottawa, Russia’s envoy claims its army never targets diplomatic sites",
-      "summary_sv": "Moskva sa till utländska diplomater att lämna den ukrainska huvudstaden i oktober och säger nu att det är Ukrainas jobb att hålla dem säkra.",
-      "summary_en": "Moscow told foreign diplomats to leave the Ukrainian capital in October, and now says that keeping them safe is Ukraine's job.",
-      "location_name": "Kyjiv",
-      "tidshorisont": "dagligen",
-      "geografiskt_omrade": "ryssland",
-      "parter_intressenter": [
-        "ryssland",
-        "uk",
-        "usa",
-        "ukraina"
-      ],
-      "syfte": {
-        "kategori": "taktiskt_mal",
-        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
-        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
-      },
-      "egenskaper_anfallsmal": "civil_infrastruktur",
-      "niva_vetskap_sannolikhet": {
-        "procent": 95,
-        "niva": "hog",
-        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
-        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
-      },
-      "effekt_maluppfyllnad": "delvis",
-      "kalla": "Euromaidan Press",
-      "kallurl": "https://euromaidanpress.com/2026/12/24/russia-fires-more-than-80-missiles-at-ukraine-in-run-up-to-christmas-truce-on-southern-front-it-attacks-with-tanks/",
-      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
-      "arkiverad": false,
-      "tags": [
-        "Kyjiv",
-        "Drönare",
-        "Ukraina",
-        "Infrastruktur"
       ]
     }
   ],
