@@ -1,7 +1,43 @@
 {
-  "total_archived_events": 10678,
-  "last_archived_rotation": "2026-12-25T04:06:09.440363+00:00",
+  "total_archived_events": 10679,
+  "last_archived_rotation": "2026-12-25T04:35:48.759520+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-24-115043",
+      "date": "2026-12-24",
+      "timestamp": "2026-12-24T06:26:00+02:00",
+      "title_sv": "Ukrainas försvarsstyrkor lovar att iaktta vapenvila för jul och nyår",
+      "title_en": "Ukraine’s Defense Forces pledge to observe Christmas and New Year ceasefire",
+      "summary_sv": "Ukrainas försvarsstyrkor kommer att hålla fast vid vapenvilan under tre bestämda perioder under jul- och nyårshelgerna, varav den första kommer att börja klockan 23:01. den 23 december.",
+      "summary_en": "Ukraine’s Defense Forces will adhere to the ceasefire during three designated periods over the Christmas and New Year holidays, the first of which is set to begin at 11:01 p.m. on December 23.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "uk",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4198397-ukraines-defense-forces-pledge-to-observe-christmas-and-new-year-ceasefire.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-24-c8cf41",
       "date": "2026-12-24",
@@ -170,10 +206,10 @@
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
         "ukraina",
-        "ryssland",
         "uk",
-        "eu",
-        "usa"
+        "ryssland",
+        "usa",
+        "eu"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -193,11 +229,11 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Civila mål",
+        "Drönare",
         "Kyjiv",
-        "Robotanfall",
         "Ukraina",
-        "Drönare"
+        "Civila mål",
+        "Robotanfall"
       ]
     },
     {
@@ -597,10 +633,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
         "usa",
         "uk",
-        "ryssland"
+        "ryssland",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1417,10 +1453,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ukraina",
         "usa",
         "uk",
-        "ryssland"
+        "ryssland",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1440,11 +1476,11 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Kyjiv",
-        "Robotanfall",
-        "Ukraina",
         "Drönare",
-        "Energi"
+        "Energi",
+        "Kyjiv",
+        "Ukraina",
+        "Robotanfall"
       ]
     },
     {
@@ -1535,9 +1571,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
-        "ukraina",
         "usa",
-        "ryssland"
+        "ryssland",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
