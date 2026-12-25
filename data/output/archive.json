@@ -1,7 +1,46 @@
 {
-  "total_archived_events": 10736,
-  "last_archived_rotation": "2026-12-25T13:32:21.746056+00:00",
+  "total_archived_events": 10738,
+  "last_archived_rotation": "2026-12-25T13:42:53.439582+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-24-259431",
+      "date": "2026-12-24",
+      "timestamp": "2026-12-24T15:40:00+02:00",
+      "title_sv": "No major air attacks, but Russia continues to violate Christmas truce – Zelensky",
+      "title_en": "No major air attacks, but Russia continues to violate Christmas truce – Zelensky",
+      "summary_sv": "No Russian missile strikes, aerial bomb attacks or large-scale drone attacks have been recorded since the start of the day. However, there have been FPV drone strikes, artillery shelling, drone-dropped munitions and small arms fire.",
+      "summary_en": "No Russian missile strikes, aerial bomb attacks or large-scale drone attacks have been recorded since the start of the day. However, there have been FPV drone strikes, artillery shelling, drone-dropped munitions and small arms fire.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "ryssland",
+        "usa",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4198609-no-major-air-attacks-but-russia-continues-to-violate-christmas-truce-zelensky.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Robotanfall",
+        "Drönare",
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-24-84e2a1",
       "date": "2026-12-24",
@@ -343,6 +382,47 @@
       ]
     },
     {
+      "id": "evt-2026-12-24-fb1542",
+      "date": "2026-12-24",
+      "timestamp": "2026-12-24T13:39:31+00:00",
+      "title_sv": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
+      "title_en": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
+      "summary_sv": "President proposes extension of 48-hour truces as each side accuses the other of breaking the first one with drone and artillery attacks Ukraine-Russia ceasefire –",
+      "summary_en": "President proposes extension of 48-hour truces as each side accuses the other of breaking the first one with drone and artillery attacks Ukraine-Russia ceasefire –",
+      "location_name": "Kyjiv",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "ryssland",
+      "parter_intressenter": [
+        "uk",
+        "ukraina",
+        "ryssland",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "The Guardian (Ukraine)",
+      "kallurl": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+      "kallkategori": "Internationellt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Drönare",
+        "Ukraina",
+        "Kyjiv",
+        "Infrastruktur"
+      ]
+    },
+    {
       "id": "evt-2026-12-24-608a0c",
       "date": "2026-12-24",
       "timestamp": "2026-12-24T13:32:00+02:00",
@@ -461,18 +541,18 @@
       "id": "evt-2026-12-24-bcad6f",
       "date": "2026-12-24",
       "timestamp": "2026-12-24T13:22:27+00:00",
-      "title_sv": "Kreml avvisar uppmaningar om att förlänga ett 48-timmars vapenstillestånd i Ukraina",
+      "title_sv": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
       "title_en": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
-      "summary_sv": "Det följer uppmaningar från Ukrainas president Volodymyr Zelensky, med stöd av flera europeiska länder, om en längre vapenvila fram till ortodox jul i januari.",
+      "summary_sv": "It follows calls by Ukrainian President Volodymyr Zelensky, backed by several European countries, for a longer ceasefire lasting until Orthodox Christmas in January.",
       "summary_en": "It follows calls by Ukrainian President Volodymyr Zelensky, backed by several European countries, for a longer ceasefire lasting until Orthodox Christmas in January.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "eu",
         "uk",
+        "ryssland",
         "ukraina",
-        "ryssland"
+        "eu"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -499,19 +579,19 @@
       "id": "evt-2026-12-24-d94a24",
       "date": "2026-12-24",
       "timestamp": "2026-12-24T13:17:01+00:00",
-      "title_sv": "Ryssland beordrar sina militära spioner att träffa större mål i Europa, varnar västerländska tjänstemän",
+      "title_sv": "Russia orders its military spies to hit bigger targets in Europe, Western officials warn",
       "title_en": "Russia orders its military spies to hit bigger targets in Europe, Western officials warn",
-      "summary_sv": "Efter år av billig mordbrand av inhyrda amatörer vill Moskva nu att skickligare sabotörer ska gå efter vad som helst gör mest för att hålla Ukraina kvar i kampen.",
+      "summary_sv": "After years of cheap arson by hired amateurs, Moscow now wants abler saboteurs to go after whatever does most to keep Ukraine in the fight.",
       "summary_en": "After years of cheap arson by hired amateurs, Moscow now wants abler saboteurs to go after whatever does most to keep Ukraine in the fight.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
+        "uk",
+        "ryssland",
         "usa",
-        "eu",
-        "uk"
+        "eu"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -576,17 +656,17 @@
       "id": "evt-2026-12-24-bb1d58",
       "date": "2026-12-24",
       "timestamp": "2026-12-24T12:58:47+00:00",
-      "title_sv": "Ryssland bryter mot vapenvilan för julen, precis som det bröt alla 26 vapenvila som undertecknades från 2014 till 2020, enligt en experts räkning",
+      "title_sv": "Russia violates Christmas ceasefire, just as it broke all 26 truces signed from 2014 to 2020, by one expert’s count",
       "title_en": "Russia violates Christmas ceasefire, just as it broke all 26 truces signed from 2014 to 2020, by one expert’s count",
-      "summary_sv": "Ytterligare två semesteruppehåll kommer under de kommande veckorna, och Kyjiv vill slå samman dem alla till en.",
+      "summary_sv": "Two more holiday pauses are due in the coming weeks, and Kyiv wants to merge them all into one.",
       "summary_en": "Two more holiday pauses are due in the coming weeks, and Kyiv wants to merge them all into one.",
       "location_name": "Kyjiv",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
         "ryssland",
-        "usa"
+        "usa",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -606,9 +686,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
+        "Kyjiv",
         "Infrastruktur",
-        "Kyjiv"
+        "Ukraina"
       ]
     },
     {
@@ -654,17 +734,17 @@
       "id": "evt-2026-12-24-00515a",
       "date": "2026-12-24",
       "timestamp": "2026-12-24T12:52:12+00:00",
-      "title_sv": "Musks SpaceX säger att de har begränsat satellithastigheterna i Ukraina på grund av drönarkrigföring",
+      "title_sv": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
       "title_en": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-      "summary_sv": "I ett uttalande motiverade företaget sitt beslut med att hävda att Ukraina hade ägnat sig åt \"omfattande\" otillåten drönaraktivitet.",
+      "summary_sv": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
       "summary_en": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
         "uk",
-        "ukraina",
-        "usa"
+        "usa",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -684,8 +764,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Drönare"
+        "Drönare",
+        "Ukraina"
       ]
     },
     {
@@ -886,17 +966,17 @@
       "id": "evt-2026-12-24-0612ba",
       "date": "2026-12-24",
       "timestamp": "2026-12-24T11:59:40+00:00",
-      "title_sv": "Rysslands karttäckning slår tillbaka: Yandex målar falska landskap över 232 militära platser, och dess eget arkiv ger bort 79 av dem, många för luftförsvar",
+      "title_sv": "Russia’s map cover-up backfires: Yandex paints fake landscapes over 232 military sites, and its own archive gives away 79 of them, many for air defense",
       "title_en": "Russia’s map cover-up backfires: Yandex paints fake landscapes over 232 military sites, and its own archive gives away 79 of them, many for air defense",
-      "summary_sv": "I en rysk stad går järnvägsspår på Yandex rakt in i en målad skog där Google Maps visar en missillagringsplats.",
+      "summary_sv": "In one Russian town, railway tracks on Yandex run straight into a painted forest where Google Maps shows a missile storage site.",
       "summary_en": "In one Russian town, railway tracks on Yandex run straight into a painted forest where Google Maps shows a missile storage site.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
         "ryssland",
-        "usa"
+        "usa",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -916,28 +996,28 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Luftförsvar",
-        "Ukraina",
         "Infrastruktur",
-        "Robotanfall"
+        "Robotanfall",
+        "Luftförsvar",
+        "Ukraina"
       ]
     },
     {
       "id": "evt-2026-12-24-ce8d7e",
       "date": "2026-12-24",
       "timestamp": "2026-12-24T11:45:08+00:00",
-      "title_sv": "Läckta pappersarbete kopplar Rysslands bas i Armenien till Moskvas krig mot Ukraina, medan Armenien inte ser något behov av att vara värd för det",
+      "title_sv": "Leaked paperwork links Russia’s base in Armenia to Moscow’s war on Ukraine, while Armenia sees no need to host it",
       "title_en": "Leaked paperwork links Russia’s base in Armenia to Moscow’s war on Ukraine, while Armenia sees no need to host it",
-      "summary_sv": "En order och ett personalregister, inhämtat av hackare och armeniska aktivister, namnger samma fem soldater.",
+      "summary_sv": "An order and a personnel register, obtained by hackers and Armenian activists, name the same five soldiers.",
       "summary_en": "An order and a personnel register, obtained by hackers and Armenian activists, name the same five soldiers.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
         "uk",
-        "ukraina",
         "ryssland",
-        "usa"
+        "usa",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -964,18 +1044,18 @@
       "id": "evt-2026-12-24-157a0c",
       "date": "2026-12-24",
       "timestamp": "2026-12-24T11:42:13+00:00",
-      "title_sv": "Rysk drönare skadar byggnad med kanadensisk ambassadörsbostad i Kyjiv. Tillkallad i Ottawa hävdar Rysslands sändebud att dess armé aldrig riktar sig mot diplomatiska platser",
+      "title_sv": "Russian drone damages building with Canadian ambassador’s residence in Kyiv. Summoned in Ottawa, Russia’s envoy claims its army never targets diplomatic sites",
       "title_en": "Russian drone damages building with Canadian ambassador’s residence in Kyiv. Summoned in Ottawa, Russia’s envoy claims its army never targets diplomatic sites",
-      "summary_sv": "Moskva sa till utländska diplomater att lämna den ukrainska huvudstaden i oktober och säger nu att det är Ukrainas jobb att hålla dem säkra.",
+      "summary_sv": "Moscow told foreign diplomats to leave the Ukrainian capital in October, and now says that keeping them safe is Ukraine's job.",
       "summary_en": "Moscow told foreign diplomats to leave the Ukrainian capital in October, and now says that keeping them safe is Ukraine's job.",
       "location_name": "Kyjiv",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
         "uk",
-        "ukraina",
         "ryssland",
-        "usa"
+        "usa",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -995,10 +1075,10 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Drönare",
+        "Kyjiv",
         "Infrastruktur",
-        "Kyjiv"
+        "Drönare",
+        "Ukraina"
       ]
     },
     {
@@ -1968,9 +2048,9 @@
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
         "uk",
-        "eu",
         "usa",
-        "ukraina"
+        "ukraina",
+        "eu"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2224,17 +2304,17 @@
       "id": "evt-2026-12-24-85c58b",
       "date": "2026-12-24",
       "timestamp": "2026-12-24T05:02:56+00:00",
-      "title_sv": "SpaceX säger att det bromsade Starlink i Ukraina på grund av obehörig användning av drönare",
+      "title_sv": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
       "title_en": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-      "summary_sv": "Det handlar om skillnaden mellan Starlink, en kommersiell internettjänst, och Starshield, en militärtjänst Space X sa att de införde hastighetsbegränsningar för Ukrainas tillgång till Starlinks satellitinternet i oktober på grund av misstänkt obehörig användning av drönare.",
+      "summary_sv": "At issue is the distinction between Starlink, a commercial internet service, and Starshield, a military service Space X said it imposed speed ⁠limits on Ukraine’s access to Starlink ⁠satellite internet in October over suspected unauthorised drone use.The restrictions had sparked a dispute involving the Ukrainian president, ‌Volodymyr Zelenskyy,...",
       "summary_en": "At issue is the distinction between Starlink, a commercial internet service, and Starshield, a military service Space X said it imposed speed ⁠limits on Ukraine’s access to Starlink ⁠satellite internet in October over suspected unauthorised drone use.The restrictions had sparked a dispute involving the Ukrainian president, ‌Volodymyr Zelenskyy,...",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
         "uk",
-        "ukraina",
-        "usa"
+        "usa",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -2254,8 +2334,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Drönare"
+        "Drönare",
+        "Ukraina"
       ]
     },
     {
@@ -2379,19 +2459,19 @@
       "id": "evt-2026-12-24-93aa93",
       "date": "2026-12-24",
       "timestamp": "2026-12-24T02:24:07+00:00",
-      "title_sv": "Krigsbriefing i Ukraina: \"Klarvärda\" ryska attacker fördöms när vapenvilan träder i kraft",
+      "title_sv": "Ukraine war briefing: ‘Reprehensible’ Russian strikes condemned as Christmas truce takes effect",
       "title_en": "Ukraine war briefing: ‘Reprehensible’ Russian strikes condemned as Christmas truce takes effect",
-      "summary_sv": "Kanadas Mark Carney och Frankrikes Emmanuel Macron fördömer Rysslands störtflod före semestern som brutal och cynisk.",
+      "summary_sv": "Canada’s Mark Carney and France’s Emmanuel Macron denounce Russia’s pre-holiday barrage as brutal and cynical.",
       "summary_en": "Canada’s Mark Carney and France’s Emmanuel Macron denounce Russia’s pre-holiday barrage as brutal and cynical.",
       "location_name": "Kyjiv",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
+        "uk",
+        "ryssland",
         "usa",
-        "eu",
-        "uk"
+        "eu"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -2411,11 +2491,11 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Robotanfall",
         "Civila mål",
+        "Robotanfall",
         "Drönare",
-        "Kyjiv",
-        "Ukraina"
+        "Ukraina",
+        "Kyjiv"
       ]
     },
     {
