@@ -1,7 +1,43 @@
 {
-  "total_archived_events": 10779,
-  "last_archived_rotation": "2026-12-26T01:31:57.804258+00:00",
+  "total_archived_events": 10781,
+  "last_archived_rotation": "2026-12-26T02:02:43.017966+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-25-51831f",
+      "date": "2026-12-25",
+      "timestamp": "2026-12-25T03:38:00+02:00",
+      "title_sv": "Zelenska säger att ukrainska bokhyllor nu finns i 80 länder",
+      "title_en": "Zelenska says Ukrainian Bookshelves are now present in 80 countries",
+      "summary_sv": "Ukrainas första dam, Olena Zelenska, sammanfattade resultaten av viktiga kultur- och utbildningsdiplomatiinitiativ 2026.",
+      "summary_en": "The First Lady of Ukraine, Olena Zelenska, summarised the results of key cultural and educational diplomacy initiatives in 2026.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "uk",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-society/4198532-zelenska-says-ukrainian-bookshelves-are-now-present-in-80-countries.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-25-847c79",
       "date": "2026-12-25",
@@ -38,6 +74,57 @@
         "Kyjiv",
         "Ukraina"
       ]
+    },
+    {
+      "id": "evt-2026-12-25-c7eb15",
+      "date": "2026-12-25",
+      "timestamp": "2026-12-25T01:45:34+00:00",
+      "title_sv": "Krigsbriefing i Ukraina: Ryssland har inte fått \"inga andra\" förfrågningar om vapenvila, säger Putin, eftersom den första vapenvilan verkar hålla",
+      "title_en": "Ukraine war briefing: Russia has received ‘no other’ truce requests, Putin says, as first ceasefire appears to hold",
+      "summary_sv": "Soldater i Zaporizjzja-regionen välkomnar den tillfälliga vapenvilan men tvivlar på att den kommer att ge långsiktiga fördelar.",
+      "summary_en": "Soldiers in Zaporizhzhia region welcome the temporary truce but have doubts it will produce long term benefits.",
+      "location_name": "Kyjiv",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "ockuperade_ukraina",
+      "parter_intressenter": [
+        "usa",
+        "ukraina",
+        "uk",
+        "ryssland",
+        "eu"
+      ],
+      "syfte": {
+        "kategori": "strategiskt_mal",
+        "beskrivning_sv": "Strategiskt mål: Slå ut civil energiförsörjning och vinterberedskap.",
+        "beskrivning_en": "Strategic goal: Incapacitate civilian heating and electrical resilience ahead of winter."
+      },
+      "egenskaper_anfallsmal": "energiproduktion",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "bekraftad",
+        "motivering_sv": "Bekräftad av 2 samstämmiga rapporter från The Guardian (Ukraine) samt räddningstjänsten DSNS.",
+        "motivering_en": "Confirmed by 2 corroborating reports from The Guardian (Ukraine) and official emergency services."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "The Guardian (Ukraine)",
+      "kallurl": "https://www.theguardian.com/world/2026/dec/25/ukraine-war-briefing-russia-has-received-no-other-truce-requests-putin-says-as-first-ceasefire-appears-to-hold",
+      "kallkategori": "Internationellt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Drönare",
+        "Energi",
+        "Kyjiv",
+        "Robotanfall",
+        "Ukraina"
+      ],
+      "relaterade_kallor": [
+        {
+          "kalla": "The Guardian (Ukraine)",
+          "titel": "Krigsbriefing i Ukraina: Ryssland har inte fått \"inga andra\" förfrågningar om vapenvila, säger Putin, eftersom den första vapenvilan verkar hålla",
+          "url": "https://www.theguardian.com/world/2026/dec/25/ukraine-war-briefing-russia-has-received-no-other-truce-requests-putin-says-as-first-ceasefire-appears-to-hold"
+        }
+      ],
+      "cluster_count": 2
     },
     {
       "id": "evt-2026-12-25-195d10",
@@ -1047,9 +1134,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "usa",
+        "ukraina",
         "uk",
-        "ukraina"
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1197,10 +1284,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "usa",
-        "uk",
+        "ukraina",
         "ryssland",
-        "ukraina"
+        "uk",
+        "usa"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1220,10 +1307,10 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Robotanfall",
-        "Drönare",
         "Energi",
-        "Ukraina"
+        "Robotanfall",
+        "Ukraina",
+        "Drönare"
       ]
     },
     {
@@ -1274,8 +1361,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "uk",
-        "ukraina"
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1488,7 +1575,7 @@
       "id": "evt-2026-12-24-4873bd",
       "date": "2026-12-24",
       "timestamp": "2026-12-24T15:05:50+00:00",
-      "title_sv": "Vad innebär 2027 för slaget vid Donetsk oblast? Ukrainska experter namnger stad som kommer att visa vilken sida som håller ut längre",
+      "title_sv": "Vad innebär 2027 för slaget vid Donetsk Oblast? Ukrainska experter namnger stad som kommer att visa vilken sida som håller ut längre",
       "title_en": "What does 2027 hold for battle of Donetsk Oblast? Ukrainian experts name city that will show which side holds out longer",
       "summary_sv": "Ryssland kan fortfarande rekrytera \"kött\", men det kan inte längre använda det effektivt, enligt deras åsikter.",
       "summary_en": "Russia can still recruit \"meat,\" but it can no longer use it effectively, according to their opinions.",
@@ -1496,10 +1583,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "usa",
-        "uk",
+        "ukraina",
         "ryssland",
-        "ukraina"
+        "uk",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1687,8 +1774,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "uk",
-        "ukraina"
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1724,10 +1811,10 @@
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
         "ukraina",
-        "eu",
         "usa",
-        "ryssland",
-        "uk"
+        "uk",
+        "eu",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1749,8 +1836,8 @@
       "tags": [
         "Infrastruktur",
         "Robotanfall",
-        "Drönare",
-        "Ukraina"
+        "Ukraina",
+        "Drönare"
       ]
     },
     {
