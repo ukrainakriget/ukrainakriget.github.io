@@ -1,7 +1,45 @@
 {
-  "total_archived_events": 10791,
-  "last_archived_rotation": "2026-12-26T06:35:33.913990+00:00",
+  "total_archived_events": 10792,
+  "last_archived_rotation": "2026-12-26T07:05:41.467497+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-25-dfc1d3",
+      "date": "2026-12-25",
+      "timestamp": "2026-12-25T08:58:00+02:00",
+      "title_sv": "Ryssland förlorar 1 167 soldater och två luftförsvarssystem i krig mot Ukraina under 24 timmar",
+      "title_en": "Russia loses 1,167 troops and two air defence systems in war against Ukraine over 24 hours",
+      "summary_sv": "Även under den deklarerade vapenvilan har fienden inte upphört med sina angrepp och försöker avancera. Totala stridsförluster bland ryska trupper från 24 februari 2022 till 25 december 2026 har nått cirka 1 704 626 personal, varav 1 167 förlorades av fienden under de senaste 24 timmarna.",
+      "summary_en": "Even under the declared ceasefire, the enemy has not ceased its assaults and is attempting to advance. Total combat losses among Russian troops from 24 February 2022 to 25 December 2026 have reached approximately 1,704,626 personnel, 1,167 of whom were lost by the enemy in the last 24 hours.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "uk",
+        "ukraina",
+        "usa",
+        "ryssland"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4198752-russia-loses-1167-troops-and-two-air-defence-systems-in-war-against-ukraine-over-24-hours.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-25-6c016b",
       "date": "2026-12-25",
@@ -260,8 +298,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "uk",
-        "ukraina"
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -281,8 +319,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Kyjiv",
-        "Ukraina"
+        "Ukraina",
+        "Kyjiv"
       ]
     },
     {
@@ -372,11 +410,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "uk",
         "ukraina",
+        "usa",
         "eu",
         "ryssland",
-        "usa"
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -396,9 +434,9 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
+        "Ukraina",
         "Kyjiv",
-        "Infrastruktur",
-        "Ukraina"
+        "Infrastruktur"
       ]
     },
     {
@@ -501,11 +539,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "uk",
         "ukraina",
+        "usa",
         "eu",
         "ryssland",
-        "usa"
+        "uk"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
