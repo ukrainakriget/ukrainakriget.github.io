@@ -1,7 +1,83 @@
 {
-  "total_archived_events": 10801,
-  "last_archived_rotation": "2026-12-26T09:02:56.874633+00:00",
+  "total_archived_events": 10803,
+  "last_archived_rotation": "2026-12-26T09:32:33.482681+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-25-de81a6",
+      "date": "2026-12-25",
+      "timestamp": "2026-12-25T11:25:00+02:00",
+      "title_sv": "Ukraine reports 101 clashes at front during Christmas ceasefire, General Staff says",
+      "title_en": "Ukraine reports 101 clashes at front during Christmas ceasefire, General Staff says",
+      "summary_sv": "Russian forces continued ground assaults, launched 4,033 kamikaze drones and shelled Ukrainian positions and civilian settlements 665 times despite the Christmas ceasefire, with 101 combat engagements recorded over the previous 24 hours, Ukraine’s General Staff reported on Dec. 25.",
+      "summary_en": "Russian forces continued ground assaults, launched 4,033 kamikaze drones and shelled Ukrainian positions and civilian settlements 665 times despite the Christmas ceasefire, with 101 combat engagements recorded over the previous 24 hours, Ukraine’s General Staff reported on Dec. 25.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "uk",
+        "ryssland",
+        "usa",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "akta_syfte",
+        "beskrivning_sv": "Äkta syfte: Terrorisering och psykologisk utmattning av civilbefolkningen i urbana områden.",
+        "beskrivning_en": "Underlying purpose: Psychological attrition and terrorizing the civilian urban populace."
+      },
+      "egenskaper_anfallsmal": "helt_civila",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "The New Voice of Ukraine",
+      "kallurl": "https://english.nv.ua/russian-war/ukraine-russia-ceasefire-sees-over-100-clashes-and-mass-attacks-50670897.html",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Civila mål",
+        "Drönare",
+        "Ukraina"
+      ]
+    },
+    {
+      "id": "evt-2026-12-25-7102d0",
+      "date": "2026-12-25",
+      "timestamp": "2026-12-25T11:20:00+02:00",
+      "title_sv": "Mick Jagger wishes Ukrainians Merry Christmas: “We are all thinking of you”",
+      "title_en": "Mick Jagger wishes Ukrainians Merry Christmas: “We are all thinking of you”",
+      "summary_sv": "Mick Jagger, founder and frontman of the legendary band The Rolling Stones, has sent Christmas greetings to the people of Ukraine.",
+      "summary_en": "Mick Jagger, founder and frontman of the legendary band The Rolling Stones, has sent Christmas greetings to the people of Ukraine.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "uk",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-society/4198794-mick-jagger-wishes-ukrainians-merry-christmas-we-are-all-thinking-of-you.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-25-c6d303",
       "date": "2026-12-25",
@@ -384,9 +460,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Cherson",
-        "Civila mål",
         "Ukraina",
+        "Civila mål",
+        "Cherson",
         "Drönare"
       ]
     },
@@ -760,11 +836,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "uk",
         "ukraina",
+        "ryssland",
+        "uk",
         "usa",
-        "eu",
-        "ryssland"
+        "eu"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -889,11 +965,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "uk",
         "ukraina",
+        "ryssland",
+        "uk",
         "usa",
-        "eu",
-        "ryssland"
+        "eu"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -913,11 +989,11 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
         "Kyjiv",
+        "Ukraina",
         "Energi",
-        "Robotanfall",
-        "Drönare"
+        "Drönare",
+        "Robotanfall"
       ]
     },
     {
