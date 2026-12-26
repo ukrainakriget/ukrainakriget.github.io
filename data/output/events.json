@@ -1,7 +1,98 @@
 {
-  "last_updated": "2026-12-26T19:03:14.164181+00:00",
-  "total_active_events": 91,
+  "last_updated": "2026-12-26T19:32:35.593462+00:00",
+  "total_active_events": 88,
   "events": [
+    {
+      "id": "evt-2026-12-26-e41261",
+      "date": "2026-12-26",
+      "timestamp": "2026-12-26T21:23:42+02:00",
+      "title_sv": "Tre lastbilar fattas i brand, hus skadats i rysk attack mot Kyjiv-regionen",
+      "title_en": "Three trucks catch fire, house damaged in Russian attack on Kyiv region",
+      "summary_sv": "En rysk drönareattack mot Bucha-distriktet i Kyjiv-regionen utlöste bränder i tre lastbilar.",
+      "summary_en": "A Russian drone attack on Kyiv region’s Bucha district sparked fires in three trucks.",
+      "location_name": "Kyjiv",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ukraina",
+        "ryssland",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4199202-three-trucks-catch-fire-house-damaged-in-russian-attack-on-kyiv-region.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": false,
+      "tags": [
+        "Ukraina",
+        "Kyjiv",
+        "Drönare"
+      ]
+    },
+    {
+      "id": "evt-2026-12-26-a32bb3",
+      "date": "2026-12-26",
+      "timestamp": "2026-12-26T21:05:00+02:00",
+      "title_sv": "Påven nämner ukrainska barn i jultal",
+      "title_en": "Pope mentions Ukrainian children in Christmas address",
+      "summary_sv": "Under sin julvälsignelse bad påven Leo XIV för offren i Gaza, Sudan, Ukraina och konflikter runt om i världen, och krävde ett slut på \"mänsklighetens mörker\".",
+      "summary_en": "During his Christmas blessing, Pope Leo XIV prayed for the victims in Gaza, Sudan, Ukraine and conflicts around the world, calling for an end to the ‘darkness of humanity’.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ukraina",
+        "uk",
+        "ryssland",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 100,
+        "niva": "bekraftad",
+        "motivering_sv": "Bekräftad av 2 samstämmiga rapporter från The New Voice of Ukraine, Ukrinform samt räddningstjänsten DSNS.",
+        "motivering_en": "Confirmed by 2 corroborating reports from The New Voice of Ukraine, Ukrinform and official emergency services."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "The New Voice of Ukraine, Ukrinform",
+      "kallurl": "https://english.nv.ua/nation/pope-leo-xiv-mentions-ukraine-s-children-in-christmas-urbi-et-orbi-address-50671070.html",
+      "kallkategori": "Flera verifierade källor",
+      "arkiverad": false,
+      "tags": [
+        "Infrastruktur",
+        "Ukraina"
+      ],
+      "relaterade_kallor": [
+        {
+          "kalla": "The New Voice of Ukraine",
+          "titel": "Påven nämner ukrainska barn i jultal",
+          "url": "https://english.nv.ua/nation/pope-leo-xiv-mentions-ukraine-s-children-in-christmas-urbi-et-orbi-address-50671070.html"
+        },
+        {
+          "kalla": "Ukrinform",
+          "titel": "Påven nämner Ukraina i julmeddelandet",
+          "url": "https://www.ukrinform.net/rubric-polytics/4198943-pope-mentions-ukraine-in-christmas-message.html"
+        }
+      ],
+      "cluster_count": 2
+    },
     {
       "id": "evt-2026-12-26-2176a7",
       "date": "2026-12-26",
@@ -14,8 +105,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -36,16 +127,16 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Energi",
+        "Ukraina",
         "Dnipro",
-        "Ukraina"
+        "Energi"
       ]
     },
     {
       "id": "evt-2026-12-26-90cc3b",
       "date": "2026-12-26",
       "timestamp": "2026-12-26T20:09:00+02:00",
-      "title_sv": "Rysk flygattack skadar butik och kraftledningar, skadar en i Rivne-regionen",
+      "title_sv": "Ryska luftangrepp skadar butik och kraftledningar, skadar en i Rivne-regionen",
       "title_en": "Russian air attack damages store and power lines, injures one in Rivne region",
       "summary_sv": "En person skadades och ett bostadshus, en butik och kraftledningar skadades i en rysk flygattack mot Rivne-regionen den 26 december.",
       "summary_en": "One person was injured, and a residential building, a store, and power lines were damaged in a Russian air attack on the Rivne region on December 26.",
@@ -53,8 +144,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -75,8 +166,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Civila mål",
-        "Ukraina"
+        "Ukraina",
+        "Civila mål"
       ]
     },
     {
@@ -91,8 +182,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -113,8 +204,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
-        "Ukraina"
+        "Ukraina",
+        "Infrastruktur"
       ]
     },
     {
@@ -129,8 +220,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -151,9 +242,9 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Civila mål",
         "Ukraina",
-        "Kyjiv"
+        "Kyjiv",
+        "Civila mål"
       ]
     },
     {
@@ -168,9 +259,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
-        "uk",
         "ukraina",
+        "uk",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -191,8 +282,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Dnipro",
-        "Ukraina"
+        "Ukraina",
+        "Dnipro"
       ]
     },
     {
@@ -207,11 +298,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ryssland",
-        "uk",
-        "eu",
         "ukraina",
-        "usa"
+        "usa",
+        "eu",
+        "uk",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -231,10 +322,10 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Luftförsvar",
-        "Energi",
         "Ukraina",
-        "Drönare"
+        "Luftförsvar",
+        "Drönare",
+        "Energi"
       ]
     },
     {
@@ -243,14 +334,14 @@
       "timestamp": "2026-12-26T19:00:00+02:00",
       "title_sv": "Polska stridsflyg avlyssnar ryska spaningsflygplan över Östersjön",
       "title_en": "Polish fighter jets intercept Russian reconnaissance aircraft over Baltic Sea",
-      "summary_sv": "Polska stridsflygplan snappade upp ett ryskt Il-20 spaningsflygplan över internationellt vatten i Östersjön. Flygplanet flög utan att dess identifieringssystem var påslaget eller en färdplan.",
+      "summary_sv": "Polska stridsflyg stoppade ett ryskt Il-20 spaningsflygplan över internationellt vatten i Östersjön. Flygplanet flög utan att dess identifieringssystem var påslaget eller en färdplan.",
       "summary_en": "Polish fighter jets intercepted a Russian Il-20 reconnaissance aircraft over international waters in the Baltic Sea. The aircraft was flying without its identification system switched on or a flight plan.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -286,9 +377,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
-        "uk",
         "ukraina",
+        "uk",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -309,8 +400,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Energi",
-        "Ukraina"
+        "Ukraina",
+        "Energi"
       ]
     },
     {
@@ -361,9 +452,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
-        "uk",
         "ukraina",
+        "uk",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -384,8 +475,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Robotanfall",
-        "Ukraina"
+        "Ukraina",
+        "Robotanfall"
       ]
     },
     {
@@ -394,15 +485,15 @@
       "timestamp": "2026-12-26T18:11:00+02:00",
       "title_sv": "Ryssland förbereder en ny massmissilattack under de sista dagarna av 2026, säger Zelenskyy",
       "title_en": "Russia preparing new mass missile strike in final days of 2026, Zelenskyy says",
-      "summary_sv": "Ryssland förbereder en ny massmissilattack under de sista dagarna av 2026, sade Ukrainas president Volodymyr Zelenskyy den 26 december med hänvisning till försvarsunderrättelsetjänsten.",
+      "summary_sv": "Ryssland förbereder en ny massrobotattack under de sista dagarna av 2026, sade Ukrainas president Volodymyr Zelenskyy den 26 december med hänvisning till försvarsunderrättelsetjänsten.",
       "summary_en": "Russia is preparing a new mass missile strike in the final days of 2026, Ukrainian President Volodymyr Zelenskyy said on Dec. 26, citing Defense Intelligence.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
-        "uk",
         "ukraina",
+        "uk",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -423,8 +514,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Robotanfall",
-        "Ukraina"
+        "Ukraina",
+        "Robotanfall"
       ]
     },
     {
@@ -439,9 +530,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
-        "uk",
         "ukraina",
+        "uk",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -462,8 +553,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Energi",
-        "Ukraina"
+        "Ukraina",
+        "Energi"
       ]
     },
     {
@@ -478,8 +569,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -500,8 +591,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Dnipro",
-        "Ukraina"
+        "Ukraina",
+        "Dnipro"
       ]
     },
     {
@@ -516,8 +607,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -554,9 +645,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
-        "uk",
         "ukraina",
+        "uk",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -593,8 +684,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "uk",
         "ukraina",
+        "uk",
         "usa"
       ],
       "syfte": {
@@ -631,9 +722,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ryssland",
-        "eu",
         "ukraina",
+        "eu",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -654,10 +745,10 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Robotanfall",
-        "Infrastruktur",
         "Ukraina",
-        "Polen"
+        "Robotanfall",
+        "Polen",
+        "Infrastruktur"
       ]
     },
     {
@@ -667,14 +758,14 @@
       "title_sv": "Timmar efter vapenvilan: Dödliga attacker i Ukraina",
       "title_en": "Hours after the ceasefire: Deadly attacks in Ukraine",
       "summary_sv": "Kort efter att julens vapenvila löpt ut ljöd explosionerna över Ukraina. Minst två personer har dödats och flera skadats. – Underrättelsetjänsten säger att Ryssland förbereder en ny stor attack, uppger president Zelenskyj på X.",
-      "summary_en": "Shortly after the Christmas truce expired, explosions rang out over Ukraine. At least two people have been killed and several injured. - The intelligence service says that Russia is preparing a new major attack, says President Zelenskyi on X.",
+      "summary_en": "Shortly after the Christmas truce expired, explosions rang out across Ukraine. At least two people have been killed and several injured. - The intelligence service says that Russia is preparing a new major attack, says President Zelenskyi on X.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ryssland",
+        "ukraina",
         "uk",
-        "ukraina"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -703,14 +794,14 @@
       "timestamp": "2026-12-26T16:45:00+02:00",
       "title_sv": "Den ryska staden Perm rapporterar att drönareangrepp hördes när sprängningar hördes och flygplatsen stängdes",
       "title_en": "Russian city of Perm reports drone attack as blasts heard and airport closed",
-      "summary_sv": "Den ryska staden Perm rapporterade en massdrönsattack den 26 december, enligt ASTRA och Exilenova+.",
+      "summary_sv": "Den ryska staden Perm rapporterade om en massattack med drönare den 26 december, enligt ASTRA och Exilenova+.",
       "summary_en": "The Russian city of Perm reported a mass drone attack on Dec. 26, according to ASTRA and Exilenova+.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -731,8 +822,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
         "Ukraina",
+        "Infrastruktur",
         "Drönare"
       ]
     },
@@ -748,8 +839,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "uk",
         "ukraina",
+        "uk",
         "usa"
       ],
       "syfte": {
@@ -786,8 +877,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -808,8 +899,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
         "Ukraina",
+        "Infrastruktur",
         "Drönare"
       ]
     },
@@ -865,8 +956,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -887,10 +978,10 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Robotanfall",
-        "Infrastruktur",
         "Ukraina",
-        "Kyjiv"
+        "Robotanfall",
+        "Kyjiv",
+        "Infrastruktur"
       ]
     },
     {
@@ -944,8 +1035,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -966,9 +1057,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
         "Ukraina",
-        "Zaporizjzja"
+        "Zaporizjzja",
+        "Infrastruktur"
       ]
     },
     {
@@ -1013,15 +1104,15 @@
       "timestamp": "2026-12-26T14:45:00+02:00",
       "title_sv": "Nato saknar fartyg och utrustning för att spåra den ryska flottan i Arktis",
       "title_en": "NATO lacks ships and equipment to track Russian fleet in Arctic",
-      "summary_sv": "Nato saknar tillräckligt med fartyg och teknisk utrustning för att fullt ut övervaka Rysslands militära aktivitet i Arktis, Nordatlanten och Nordeuropa, rapporterade Le Monde den 25 december.",
+      "summary_sv": "Nato saknar tillräckligt med fartyg och teknisk utrustning för att fullt ut övervaka Rysslands militära aktivitet i Arktis, Nordatlanten och norra Europa, rapporterade Le Monde den 25 december.",
       "summary_en": "NATO lacks enough ships and technical equipment to fully monitor Russia's military activity in the Arctic, the North Atlantic, and Northern Europe, Le Monde reported on Dec. 25.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ryssland",
-        "eu",
         "ukraina",
+        "eu",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -1042,8 +1133,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
-        "Ukraina"
+        "Ukraina",
+        "Infrastruktur"
       ]
     },
     {
@@ -1058,9 +1149,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ryssland",
-        "uk",
         "ukraina",
+        "uk",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -1081,10 +1172,10 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Robotanfall",
-        "Infrastruktur",
         "Ukraina",
-        "Kyjiv"
+        "Robotanfall",
+        "Kyjiv",
+        "Infrastruktur"
       ]
     },
     {
@@ -1138,9 +1229,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
-        "uk",
         "ukraina",
+        "uk",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -1161,8 +1252,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Robotanfall",
-        "Ukraina"
+        "Ukraina",
+        "Robotanfall"
       ]
     },
     {
@@ -1171,15 +1262,15 @@
       "timestamp": "2026-12-26T13:59:00+02:00",
       "title_sv": "Ryssland bröt första steget av vapenvilan 7 383 gånger, säger generalstaben",
       "title_en": "Russia violated first stage of ceasefire 7,383 times, General Staff says",
-      "summary_sv": "Ryska styrkor bröt mot det första steget av den 48 timmar långa vapenvilan, som avslutades klockan 23:01. den 25 december, 7 383 gånger, rapporterade generalstaben för de väpnade styrkorna i Ukraina.",
+      "summary_sv": "Ryska styrkor bröt mot det första steget av den 48 timmar långa vapenvilan, som slutade klockan 23:01. den 25 december, 7 383 gånger, rapporterade generalstaben för de väpnade styrkorna i Ukraina.",
       "summary_en": "Russian forces violated the first stage of the 48-hour ceasefire, which ended at 11:01 p.m. on Dec. 25, 7,383 times, the General Staff of the Armed Forces of Ukraine reported.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
-        "uk",
         "ukraina",
+        "uk",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -1200,8 +1291,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
-        "Ukraina"
+        "Ukraina",
+        "Infrastruktur"
       ]
     },
     {
@@ -1294,9 +1385,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ryssland",
-        "eu",
         "ukraina",
+        "eu",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -1372,8 +1463,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -1394,9 +1485,9 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
         "Ukraina",
-        "Kyjiv"
+        "Kyjiv",
+        "Infrastruktur"
       ]
     },
     {
@@ -1482,14 +1573,14 @@
       "timestamp": "2026-12-26T12:25:00+02:00",
       "title_sv": "Ryska militära flygplan kränkte finskt luftrum, uppger försvarsministeriet",
       "title_en": "Russian military aircraft violated Finnish airspace, Defense Ministry says",
-      "summary_sv": "Ett ryskt militärflygplan kränkte det finska luftrummet nära Finska viken, nära Borgå kust, den 25 december, uppger landets försvarsministerium.",
+      "summary_sv": "Ett ryskt militärflygplan kränkte finskt luftrum nära Finska viken, nära Borgå kust, den 25 december, uppger landets försvarsministerium.",
       "summary_en": "A Russian military aircraft violated Finnish airspace near the Gulf of Finland, close to the coast of Porvoo, on Dec. 25, the country’s Defense Ministry said.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -1687,9 +1778,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
-        "uk",
         "ukraina",
+        "uk",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -1710,8 +1801,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
         "Ukraina",
+        "Infrastruktur",
         "Drönare"
       ]
     },
@@ -1786,8 +1877,8 @@
       "arkiverad": false,
       "tags": [
         "Ukraina",
-        "Drönare",
-        "Cherson"
+        "Cherson",
+        "Drönare"
       ]
     },
     {
@@ -1919,8 +2010,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -1941,8 +2032,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Civila mål",
-        "Ukraina"
+        "Ukraina",
+        "Civila mål"
       ]
     },
     {
@@ -2231,9 +2322,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
+        "ukraina",
         "uk",
-        "ukraina"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2253,10 +2344,10 @@
       "kallkategori": "Militäranalytiker & författare",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
         "Ukraina",
-        "Drönare",
-        "Kyjiv"
+        "Kyjiv",
+        "Infrastruktur",
+        "Drönare"
       ]
     },
     {
@@ -2607,42 +2698,6 @@
       ]
     },
     {
-      "id": "evt-2026-12-26-95ee63",
-      "date": "2026-12-26",
-      "timestamp": "2026-12-26T04:30:00+02:00",
-      "title_sv": "Påven nämner Ukraina i julmeddelandet",
-      "title_en": "Pope mentions Ukraine in Christmas message",
-      "summary_sv": "Under sin julvälsignelse bad påven Leo XIV för offren i Gaza, Sudan, Ukraina och konflikter runt om i världen, och krävde ett slut på \"mänsklighetens mörker\".",
-      "summary_en": "During his Christmas blessing, Pope Leo XIV prayed for the victims in Gaza, Sudan, Ukraine and conflicts around the world, calling for an end to the ‘darkness of humanity’.",
-      "location_name": "Ukraina (nationellt)",
-      "tidshorisont": "dagligen",
-      "geografiskt_omrade": "resten_av_varlden",
-      "parter_intressenter": [
-        "uk",
-        "ukraina"
-      ],
-      "syfte": {
-        "kategori": "taktiskt_mal",
-        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
-        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
-      },
-      "egenskaper_anfallsmal": "militara_resurser",
-      "niva_vetskap_sannolikhet": {
-        "procent": 95,
-        "niva": "hog",
-        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
-        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
-      },
-      "effekt_maluppfyllnad": "delvis",
-      "kalla": "Ukrinform",
-      "kallurl": "https://www.ukrinform.net/rubric-polytics/4198943-pope-mentions-ukraine-in-christmas-message.html",
-      "kallkategori": "Statlig nyhetsbyrå",
-      "arkiverad": false,
-      "tags": [
-        "Ukraina"
-      ]
-    },
-    {
       "id": "evt-2026-12-26-f091cd",
       "date": "2026-12-26",
       "timestamp": "2026-12-26T03:37:00+02:00",
@@ -2686,17 +2741,17 @@
       "timestamp": "2026-12-26T03:14:49+00:00",
       "title_sv": "Ukraina krigsbriefing: Finland rapporterar ny misstänkt rysk kränkning av dess luftrum",
       "title_en": "Ukraine war briefing: Finland reports new suspected Russian violation of its airspace",
-      "summary_sv": "Ryskt militärplan sett över Finska viken, säger Helsingfors, timmar efter att det rapporterats att föremålet som det störtade tidigare troligen var en rysk missil.",
+      "summary_sv": "Ryskt militärplan sett över Finska viken, säger Helsingfors, timmar efter att det rapporterades att föremålet som det störtade tidigare troligen var en rysk missil.",
       "summary_en": "Russian military plane seen over Gulf of Finland, Helsinki says, hours after reporting object it downed earlier was probably Russian missile.",
       "location_name": "Kyjiv",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ryssland",
-        "uk",
-        "eu",
         "ukraina",
-        "usa"
+        "usa",
+        "eu",
+        "uk",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "operationellt_mal",
@@ -2716,8 +2771,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Robotanfall",
         "Ukraina",
+        "Robotanfall",
         "Kyjiv"
       ]
     },
@@ -3074,9 +3129,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
-        "uk",
         "ukraina",
+        "uk",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -3097,9 +3152,9 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": false,
       "tags": [
+        "Ukraina",
         "Robotanfall",
-        "Infrastruktur",
-        "Ukraina"
+        "Infrastruktur"
       ]
     },
     {
@@ -3308,11 +3363,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ryssland",
-        "uk",
-        "eu",
         "ukraina",
-        "usa"
+        "usa",
+        "eu",
+        "uk",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -3332,8 +3387,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
-        "Ukraina"
+        "Ukraina",
+        "Infrastruktur"
       ]
     },
     {
@@ -3367,162 +3422,6 @@
       "kalla": "Ukrinform",
       "kallurl": "https://www.ukrinform.net/rubric-society/4198983-christmas-in-antarctica-ukrainian-polar-researchers-keep-home-traditions-alive.html",
       "kallkategori": "Statlig nyhetsbyrå",
-      "arkiverad": false,
-      "tags": [
-        "Ukraina"
-      ]
-    },
-    {
-      "id": "evt-2026-12-25-4b7581",
-      "date": "2026-12-25",
-      "timestamp": "2026-12-25T21:29:00+02:00",
-      "title_sv": "Russia routes car traffic through Crimean Bridge rail span, satellite image shows",
-      "title_en": "Russia routes car traffic through Crimean Bridge rail span, satellite image shows",
-      "summary_sv": "Russia rerouted vehicle traffic across the Crimean Bridge, damaged in strikes by Ukraine’s Defense Forces, by dismantling one of its railway tracks.",
-      "summary_en": "Russia rerouted vehicle traffic across the Crimean Bridge, damaged in strikes by Ukraine’s Defense Forces, by dismantling one of its railway tracks.",
-      "location_name": "Krym",
-      "tidshorisont": "dagligen",
-      "geografiskt_omrade": "ockuperade_ukraina",
-      "parter_intressenter": [
-        "ryssland",
-        "uk",
-        "usa",
-        "ukraina"
-      ],
-      "syfte": {
-        "kategori": "taktiskt_mal",
-        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
-        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
-      },
-      "egenskaper_anfallsmal": "civil_infrastruktur",
-      "niva_vetskap_sannolikhet": {
-        "procent": 95,
-        "niva": "hog",
-        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
-        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
-      },
-      "effekt_maluppfyllnad": "delvis",
-      "kalla": "The New Voice of Ukraine",
-      "kallurl": "https://english.nv.ua/nation/russia-reroutes-vehicle-traffic-onto-crimean-bridge-rail-span-after-ukrainian-strikes-50670957.html",
-      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
-      "arkiverad": false,
-      "tags": [
-        "Ukraina",
-        "Infrastruktur",
-        "Krym"
-      ]
-    },
-    {
-      "id": "evt-2026-12-25-baceae",
-      "date": "2026-12-25",
-      "timestamp": "2026-12-25T21:15:00+02:00",
-      "title_sv": "Russian forces attack civilian car in Zaporizjzja region on Christmas, one killed, two injured",
-      "title_en": "Russian forces attack civilian car in Zaporizhzhia region on Christmas, one killed, two injured",
-      "summary_sv": "Russian forces attacked a civilian car with drones in the village of Tavriiske, Zaporizjzja region. One person was killed and two others were injured.",
-      "summary_en": "Russian forces attacked a civilian car with drones in the village of Tavriiske, Zaporizhzhia region. One person was killed and two others were injured.",
-      "location_name": "Zaporizjzja",
-      "tidshorisont": "dagligen",
-      "geografiskt_omrade": "fria_ukraina",
-      "parter_intressenter": [
-        "ukraina",
-        "ryssland",
-        "usa"
-      ],
-      "syfte": {
-        "kategori": "akta_syfte",
-        "beskrivning_sv": "Äkta syfte: Terrorisering och psykologisk utmattning av civilbefolkningen i urbana områden.",
-        "beskrivning_en": "Underlying purpose: Psychological attrition and terrorizing the civilian urban populace."
-      },
-      "egenskaper_anfallsmal": "helt_civila",
-      "niva_vetskap_sannolikhet": {
-        "procent": 95,
-        "niva": "hog",
-        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
-        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
-      },
-      "effekt_maluppfyllnad": "fullbordad",
-      "kalla": "Ukrinform",
-      "kallurl": "https://www.ukrinform.net/rubric-ato/4198975-russian-forces-attack-civilian-car-in-zaporizhzhia-region-on-christmas-one-killed-two-injured.html",
-      "kallkategori": "Statlig nyhetsbyrå",
-      "arkiverad": false,
-      "tags": [
-        "Drönare",
-        "Ukraina",
-        "Civila mål",
-        "Zaporizjzja"
-      ]
-    },
-    {
-      "id": "evt-2026-12-25-ffcff4",
-      "date": "2026-12-25",
-      "timestamp": "2026-12-25T19:06:20+00:00",
-      "title_sv": "Rysslands press före vapenvilan kostade det 70 fordon. De var lockbetet för en sällsynt rysk vinst",
-      "title_en": "Russia’s pre-truce push cost it 70 vehicles. They were the decoy for a rare Russian win",
-      "summary_sv": "När en vapenvila för julen stod framme, samlade ryssarna fordon och trupper för en desperat attack. Det kan ha fungerat.",
-      "summary_en": "As a Christmas ceasefire loomed, the Russians massed vehicles and troops for a desperate assault. It may have worked.",
-      "location_name": "Ukraina (nationellt)",
-      "tidshorisont": "dagligen",
-      "geografiskt_omrade": "fria_ukraina",
-      "parter_intressenter": [
-        "ryssland",
-        "ukraina",
-        "usa"
-      ],
-      "syfte": {
-        "kategori": "taktiskt_mal",
-        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
-        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
-      },
-      "egenskaper_anfallsmal": "militara_resurser",
-      "niva_vetskap_sannolikhet": {
-        "procent": 95,
-        "niva": "hog",
-        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
-        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
-      },
-      "effekt_maluppfyllnad": "delvis",
-      "kalla": "Euromaidan Press",
-      "kallurl": "https://euromaidanpress.com/2026/12/25/orikhiv-assault/",
-      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
-      "arkiverad": false,
-      "tags": [
-        "Ukraina"
-      ]
-    },
-    {
-      "id": "evt-2026-12-25-17c544",
-      "date": "2026-12-25",
-      "timestamp": "2026-12-25T19:05:00+00:00",
-      "title_sv": "\"Varför skulle det vara Ryssland?\" Trump frågar om Serbiens dödliga växtsprängningar. Preliminär amerikansk underrättelsetjänst pekar mot Moskva",
-      "title_en": "“Why would it be Russia?” Trump asks about Serbia’s deadly plant blasts. Preliminary US intelligence points to Moscow",
-      "summary_sv": "I september kallade Moskva europeiska fabriker för att beväpna Ukraina potentiella mål. Washington har erbjudit Serbien FBI:s hjälp att hitta orsaken.",
-      "summary_en": "In September, Moscow called European factories arming Ukraine potential targets. Washington has offered Serbia the FBI's help to find the cause.",
-      "location_name": "Ukraina (nationellt)",
-      "tidshorisont": "dagligen",
-      "geografiskt_omrade": "ryssland",
-      "parter_intressenter": [
-        "ryssland",
-        "uk",
-        "eu",
-        "ukraina",
-        "usa"
-      ],
-      "syfte": {
-        "kategori": "taktiskt_mal",
-        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
-        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
-      },
-      "egenskaper_anfallsmal": "militara_resurser",
-      "niva_vetskap_sannolikhet": {
-        "procent": 95,
-        "niva": "hog",
-        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
-        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
-      },
-      "effekt_maluppfyllnad": "delvis",
-      "kalla": "Euromaidan Press",
-      "kallurl": "https://euromaidanpress.com/2026/12/25/why-would-it-be-russia-trump-asks-about-serbias-deadly-plant-blasts-preliminary-us-intelligence-points-to-moscow/",
-      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
         "Ukraina"
