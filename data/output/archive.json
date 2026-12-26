@@ -1,7 +1,56 @@
 {
-  "total_archived_events": 10787,
-  "last_archived_rotation": "2026-12-26T05:05:43.465017+00:00",
+  "total_archived_events": 10788,
+  "last_archived_rotation": "2026-12-26T05:35:05.804428+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-25-d70e22",
+      "date": "2026-12-25",
+      "timestamp": "2026-12-25T07:33:00+02:00",
+      "title_sv": "Kyjiv sätter upp resilienscenter i områden som lämnats utan uppvärmning på grund av skador på infrastrukturen",
+      "title_en": "Kyiv sets up resilience centres in areas left without heating by infrastructure damage",
+      "summary_sv": "Resilienscentra håller på att upprättas i flera distrikt i Kyjiv där det, efter fiendens attacker och skador på kritisk infrastruktur, inte finns någon värmeförsörjning.",
+      "summary_en": "Resilience centres are being set up in several districts of Kyiv where, following enemy attacks and damage to critical infrastructure, there is no heating supply.",
+      "location_name": "Kyjiv",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "bekraftad",
+        "motivering_sv": "Bekräftad av 2 samstämmiga rapporter från Ukrinform samt räddningstjänsten DSNS.",
+        "motivering_en": "Confirmed by 2 corroborating reports from Ukrinform and official emergency services."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-defense/4198736-kyiv-sets-up-resilience-centres-in-areas-left-without-heating-by-infrastructure-damage.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Kyjiv",
+        "Ukraina"
+      ],
+      "relaterade_kallor": [
+        {
+          "kalla": "Ukrinform",
+          "titel": "Kyjiv sätter upp resilienscenter i områden som lämnats utan uppvärmning på grund av skador på infrastrukturen",
+          "url": "https://www.ukrinform.net/rubric-defense/4198736-kyiv-sets-up-resilience-centres-in-areas-left-without-heating-by-infrastructure-damage.html"
+        },
+        {
+          "kalla": "Ukrinform",
+          "titel": "Kyjiv sätter upp resilienscenter i områden som lämnats utan uppvärmning på grund av skador på infrastrukturen",
+          "url": "https://www.ukrinform.net/rubric-society/4198736-kyiv-sets-up-resilience-centres-in-areas-left-without-heating-by-infrastructure-damage.html"
+        }
+      ],
+      "cluster_count": 2
+    },
     {
       "id": "evt-2026-12-25-7500a1",
       "date": "2026-12-25",
@@ -93,8 +142,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -205,9 +254,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ryssland",
         "usa",
         "uk",
+        "ryssland",
         "eu",
         "ukraina"
       ],
@@ -229,8 +278,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Infrastruktur",
         "Ukraina",
+        "Infrastruktur",
         "Kyjiv"
       ]
     },
@@ -334,9 +383,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "ryssland",
         "usa",
         "uk",
+        "ryssland",
         "eu",
         "ukraina"
       ],
@@ -358,11 +407,11 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Kyjiv",
-        "Drönare",
         "Ukraina",
-        "Energi",
-        "Robotanfall"
+        "Kyjiv",
+        "Robotanfall",
+        "Drönare",
+        "Energi"
       ]
     },
     {
