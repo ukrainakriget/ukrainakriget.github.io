@@ -1,7 +1,84 @@
 {
-  "total_archived_events": 10902,
-  "last_archived_rotation": "2026-12-27T10:35:32.085983+00:00",
+  "total_archived_events": 10904,
+  "last_archived_rotation": "2026-12-27T11:05:35.026257+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-26-db7d46",
+      "date": "2026-12-26",
+      "timestamp": "2026-12-26T13:00:00+02:00",
+      "title_sv": "Ryska styrkor attackerar Sloviansk med flygbomber, dödar en och skadar en annan",
+      "title_en": "Russian forces strike Sloviansk with aerial bombs, killing one and injuring another",
+      "summary_sv": "Ryska styrkor släppte flygbomber på Sloviansk i Donetsk-regionen på fredagsmorgonen, slog ett flerfamiljshus och dödade en person. En kvinna skadades också.",
+      "summary_en": "Russian forces dropped aerial bombs on Sloviansk in the Donetsk region on Friday morning, striking an apartment block and killing one person. A woman was also injured.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "ockuperade_ukraina",
+      "parter_intressenter": [
+        "ukraina",
+        "ryssland",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "akta_syfte",
+        "beskrivning_sv": "Äkta syfte: Terrorisering och psykologisk utmattning av civilbefolkningen i urbana områden.",
+        "beskrivning_en": "Underlying purpose: Psychological attrition and terrorizing the civilian urban populace."
+      },
+      "egenskaper_anfallsmal": "helt_civila",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4199109-russian-forces-strike-sloviansk-with-aerial-bombs-killing-one-and-injuring-another.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina",
+        "Civila mål"
+      ]
+    },
+    {
+      "id": "evt-2026-12-26-5e634c",
+      "date": "2026-12-26",
+      "timestamp": "2026-12-26T12:41:00+02:00",
+      "title_sv": "En dödad, fem skadades i rysk attack mot flerfamiljshus i Zaporizjzja",
+      "title_en": "One killed, five injured in Russian strike on apartment block in Zaporizhzhia",
+      "summary_sv": "En person dödades och fem andra skadades i en rysk attack mot ett bostadshus i Zaporizhzhias Khortytskyi-distrikt.",
+      "summary_en": "One person was killed and five others injured in a Russian strike on an apartment building in Zaporizhzhia’s Khortytskyi district.",
+      "location_name": "Zaporizjzja",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ryssland",
+        "ukraina",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "akta_syfte",
+        "beskrivning_sv": "Äkta syfte: Terrorisering och psykologisk utmattning av civilbefolkningen i urbana områden.",
+        "beskrivning_en": "Underlying purpose: Psychological attrition and terrorizing the civilian urban populace."
+      },
+      "egenskaper_anfallsmal": "helt_civila",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4199104-one-killed-five-injured-in-russian-strike-on-apartment-block-in-zaporizhzhia.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Civila mål",
+        "Ukraina",
+        "Zaporizjzja"
+      ]
+    },
     {
       "id": "evt-2026-12-26-c1dd35",
       "date": "2026-12-26",
@@ -1132,10 +1209,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ryssland",
-        "usa",
-        "ukraina",
         "eu",
+        "ukraina",
+        "usa",
+        "ryssland",
         "uk"
       ],
       "syfte": {
