@@ -1,7 +1,86 @@
 {
-  "total_archived_events": 10883,
-  "last_archived_rotation": "2026-12-27T07:03:36.640777+00:00",
+  "total_archived_events": 10885,
+  "last_archived_rotation": "2026-12-27T07:32:10.384082+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-26-7ffbe7",
+      "date": "2026-12-26",
+      "timestamp": "2026-12-26T09:21:00+02:00",
+      "title_sv": "Rysk nattattack skadar energiinfrastrukturen i Ternopil-regionen",
+      "title_en": "Russian nighttime attack damages energy infrastructure in Ternopil region",
+      "summary_sv": "Ryska styrkor attackerade Ternopil-regionen över natten och skadade en energiinfrastrukturanläggning.",
+      "summary_en": "Russian forces attacked the Ternopil region overnight, damaging an energy infrastructure facility.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ryssland",
+        "ukraina",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "strategiskt_mal",
+        "beskrivning_sv": "Strategiskt mål: Slå ut civil energiförsörjning och vinterberedskap.",
+        "beskrivning_en": "Strategic goal: Incapacitate civilian heating and electrical resilience ahead of winter."
+      },
+      "egenskaper_anfallsmal": "energiproduktion",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4199036-russian-nighttime-attack-damages-energy-infrastructure-in-ternopil-region.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Energi",
+        "Ukraina"
+      ]
+    },
+    {
+      "id": "evt-2026-12-26-5a342d",
+      "date": "2026-12-26",
+      "timestamp": "2026-12-26T09:10:00+02:00",
+      "title_sv": "Ryssland attackerar Kyjiv med ballistiska missiler efter att vapenvilan upphört, vilket lämnar delar av staden utan vatten",
+      "title_en": "Russia attacks Kyiv with ballistic missiles after truce ends, leaving parts of city without water",
+      "summary_sv": "Ukrainas flygvapen varnade för hotet om användning av ballistiska vapen på kvällen den 25 december. Missiler attackerade Kyjiv och skadade en infrastrukturanläggning. Ett femvånings bostadshus skadades i distriktet Desnianskyi och vattentillförseln stängdes av på Kyjivs vänstra strand och en del av Kyjivs högra strand.",
+      "summary_en": "Ukraine’s Air Force warned of the threat of ballistic weapons use on the evening of Dec. 25. Missiles attacked Kyiv, damaging an infrastructure facility. A five-story residential building was damaged in the Desnianskyi district, and water supplies were cut off on the left bank and part of the right bank of Kyiv.",
+      "location_name": "Kyjiv",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "uk",
+        "ukraina",
+        "ryssland",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "akta_syfte",
+        "beskrivning_sv": "Äkta syfte: Terrorisering och psykologisk utmattning av civilbefolkningen i urbana områden.",
+        "beskrivning_en": "Underlying purpose: Psychological attrition and terrorizing the civilian urban populace."
+      },
+      "egenskaper_anfallsmal": "helt_civila",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "The New Voice of Ukraine",
+      "kallurl": "https://english.nv.ua/nation/ukraine-russia-truce-ends-kyiv-hit-in-first-attack-after-ceasefire-50671036.html",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina",
+        "Kyjiv",
+        "Robotanfall",
+        "Civila mål"
+      ]
+    },
     {
       "id": "evt-2026-12-26-262aae",
       "date": "2026-12-26",
@@ -393,17 +472,17 @@
       "timestamp": "2026-12-26T03:14:49+00:00",
       "title_sv": "Ukraina krigsbriefing: Finland rapporterar ny misstänkt rysk kränkning av dess luftrum",
       "title_en": "Ukraine war briefing: Finland reports new suspected Russian violation of its airspace",
-      "summary_sv": "Ryskt militärplan sett över Finska viken, säger Helsingfors, timmar efter att det rapporterats att föremålet som det störtade tidigare troligen var en rysk missil.",
+      "summary_sv": "Ryskt militärplan sett över Finska viken, säger Helsingfors, timmar efter att det rapporterades att föremålet som det störtade tidigare troligen var en rysk missil.",
       "summary_en": "Russian military plane seen over Gulf of Finland, Helsinki says, hours after reporting object it downed earlier was probably Russian missile.",
       "location_name": "Kyjiv",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "uk",
         "eu",
-        "ukraina",
+        "usa",
+        "uk",
         "ryssland",
-        "usa"
+        "ukraina"
       ],
       "syfte": {
         "kategori": "operationellt_mal",
@@ -423,9 +502,9 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Kyjiv",
         "Robotanfall",
-        "Ukraina"
+        "Ukraina",
+        "Kyjiv"
       ]
     },
     {
@@ -775,16 +854,16 @@
       "timestamp": "2026-12-25T22:54:57+00:00",
       "title_sv": "Nato ska stärka försvaret efter misstänkt rysk missil nedskjuten över Finland",
       "title_en": "Nato to bolster defences after suspected Russian missile shot down over Finland",
-      "summary_sv": "Alliansens generalsekreterare säger att de kommer att \"fortsätta att stärka\" säkerheten längs den östra flanken efter intrånget som Nato har sagt att det kommer att fortsätta att stärka sitt östra försvar efter att Finland rapporterade att en kränkning av luftrummet för två dagar sedan sannolikt ‌ha ‌en ‌en rysk kryssningsmissil med framgång...",
+      "summary_sv": "Alliansens generalsekreterare säger att de kommer att \"fortsätta att stärka\" säkerheten längs den östra flanken efter intrånget som Nato har sagt att det kommer att fortsätta att stärka sitt östra försvar efter att Finland rapporterade att en kränkning av luftrummet för två dagar sedan sannolikt ‌ha ‌en ‌en rysk ‌kryssningsmissil ‌med en säker...",
       "summary_en": "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursion Nato has said it will continue ⁠to ​strengthen its eastern defences after Finland reported that an airspace violation ⁠two days ago was likely ​to ‌have been ‌a Russian cruise missile.“While ‌Finland’s air force safely and successfully...",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
         "uk",
-        "ryssland",
+        "usa",
         "ukraina",
-        "usa"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -805,8 +884,8 @@
       "arkiverad": true,
       "tags": [
         "Infrastruktur",
-        "Robotanfall",
-        "Ukraina"
+        "Ukraina",
+        "Robotanfall"
       ]
     },
     {
@@ -1015,11 +1094,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "uk",
         "eu",
-        "ukraina",
+        "usa",
+        "uk",
         "ryssland",
-        "usa"
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
