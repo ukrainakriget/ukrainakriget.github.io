@@ -1,7 +1,85 @@
 {
-  "total_archived_events": 10878,
-  "last_archived_rotation": "2026-12-27T05:32:11.403605+00:00",
+  "total_archived_events": 10880,
+  "last_archived_rotation": "2026-12-27T06:02:25.979993+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-26-f56c3d",
+      "date": "2026-12-26",
+      "timestamp": "2026-12-26T08:00:00+02:00",
+      "title_sv": "Rysk flygattack skadar bostadsområdet i Vinnytsia",
+      "title_en": "Russian air attack damages residential area in Vinnytsia",
+      "summary_sv": "Ett bostadsområde i ett av Vinnytsias kvarter har skadats i en rysk flygattack.",
+      "summary_en": "A residential area in one of Vinnytsia's neighborhoods has been damaged in a Russian air attack.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ukraina",
+        "usa",
+        "ryssland"
+      ],
+      "syfte": {
+        "kategori": "akta_syfte",
+        "beskrivning_sv": "Äkta syfte: Terrorisering och psykologisk utmattning av civilbefolkningen i urbana områden.",
+        "beskrivning_en": "Underlying purpose: Psychological attrition and terrorizing the civilian urban populace."
+      },
+      "egenskaper_anfallsmal": "helt_civila",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4199024-russian-air-attack-damages-residential-area-in-vinnytsia.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina",
+        "Civila mål"
+      ]
+    },
+    {
+      "id": "evt-2026-12-26-c35d4b",
+      "date": "2026-12-26",
+      "timestamp": "2026-12-26T07:39:00+02:00",
+      "title_sv": "Frankrike lovar att öka trycket på Ryssland, stöd till Ukraina efter incidenten i Finland",
+      "title_en": "France vows to step up pressure on Russia, support for Ukraine following incident in Finland",
+      "summary_sv": "Frankrike har fördömt kränkningen av finskt luftrum av en rysk missil den 23 december och meddelat sin avsikt att öka stödet till Ukraina och öka trycket på Kreml för att beröva det de resurser som behövs för att fortsätta kriget.",
+      "summary_en": "France has condemned the violation of Finnish airspace by a Russian missile on December 23 and announced its intention to increase support for Ukraine and step up pressure on the Kremlin to deprive it of the resources needed to continue the war.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "eu_ees",
+      "parter_intressenter": [
+        "usa",
+        "ryssland",
+        "uk",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-polytics/4199021-france-vows-to-step-up-pressure-on-russia-support-for-ukraine-following-incident-in-finland.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina",
+        "Robotanfall",
+        "Infrastruktur"
+      ]
+    },
     {
       "id": "evt-2026-12-26-bfbf27",
       "date": "2026-12-26",
@@ -206,11 +284,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "uk",
-        "ukraina",
-        "ryssland",
         "eu",
-        "usa"
+        "uk",
+        "ryssland",
+        "usa",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "operationellt_mal",
@@ -230,9 +308,9 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
+        "Robotanfall",
         "Kyjiv",
-        "Ukraina",
-        "Robotanfall"
+        "Ukraina"
       ]
     },
     {
@@ -588,10 +666,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
+        "ryssland",
         "uk",
         "usa",
-        "ryssland"
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -611,9 +689,9 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
         "Robotanfall",
-        "Infrastruktur"
+        "Infrastruktur",
+        "Ukraina"
       ]
     },
     {
@@ -822,11 +900,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "uk",
-        "ukraina",
-        "ryssland",
         "eu",
-        "usa"
+        "uk",
+        "ryssland",
+        "usa",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -846,8 +924,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Infrastruktur"
+        "Infrastruktur",
+        "Ukraina"
       ]
     },
     {
@@ -1283,9 +1361,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
+        "ryssland",
         "usa",
-        "ryssland"
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1320,11 +1398,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "uk",
-        "ukraina",
-        "ryssland",
         "eu",
-        "usa"
+        "uk",
+        "ryssland",
+        "usa",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
