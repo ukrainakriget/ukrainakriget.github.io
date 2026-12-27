@@ -1,7 +1,84 @@
 {
-  "total_archived_events": 10889,
-  "last_archived_rotation": "2026-12-27T08:02:53.806119+00:00",
+  "total_archived_events": 10891,
+  "last_archived_rotation": "2026-12-27T08:32:30.345926+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-26-c8be0e",
+      "date": "2026-12-26",
+      "timestamp": "2026-12-26T10:31:00+02:00",
+      "title_sv": "Ryssland attackerar Ternopil och oblast och skadar bostadsbyggnader och energianläggningar",
+      "title_en": "Russia strikes Ternopil and oblast, damaging apartment building and energy site",
+      "summary_sv": "Ryska styrkor attackerade Ternopil stad och oblast den 26 december. Attacken skadade ett bostadshus och en energiinfrastrukturanläggning, enligt Ternopils borgmästare Serhiy Nadal.",
+      "summary_en": "Russian forces attacked Ternopil city and oblast on Dec. 26. The strike damaged an apartment building and an energy infrastructure facility, according to Ternopil Mayor Serhiy Nadal.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ryssland",
+        "usa",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "akta_syfte",
+        "beskrivning_sv": "Äkta syfte: Terrorisering och psykologisk utmattning av civilbefolkningen i urbana områden.",
+        "beskrivning_en": "Underlying purpose: Psychological attrition and terrorizing the civilian urban populace."
+      },
+      "egenskaper_anfallsmal": "helt_civila",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "The New Voice of Ukraine",
+      "kallurl": "https://english.nv.ua/nation/ternopil-attack-damages-apartment-building-energy-site-50671042.html",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Civila mål",
+        "Ukraina"
+      ]
+    },
+    {
+      "id": "evt-2026-12-26-a0dea4",
+      "date": "2026-12-26",
+      "timestamp": "2026-12-26T10:19:00+02:00",
+      "title_sv": "Russian forces attack civilian infrastructure in Odesa region",
+      "title_en": "Russian forces attack civilian infrastructure in Odesa region",
+      "summary_sv": "Russian forces struck civilian infrastructure in the Odesa region, setting a private house in Bilhorod-Dnistrovskyi on fire.",
+      "summary_en": "Russian forces struck civilian infrastructure in the Odesa region, setting a private house in Bilhorod-Dnistrovskyi on fire.",
+      "location_name": "Odesa",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ukraina",
+        "ryssland",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "akta_syfte",
+        "beskrivning_sv": "Äkta syfte: Terrorisering och psykologisk utmattning av civilbefolkningen i urbana områden.",
+        "beskrivning_en": "Underlying purpose: Psychological attrition and terrorizing the civilian urban populace."
+      },
+      "egenskaper_anfallsmal": "helt_civila",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4199048-russian-forces-attack-civilian-infrastructure-in-odesa-region.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Odesa",
+        "Ukraina",
+        "Civila mål"
+      ]
+    },
     {
       "id": "evt-2026-12-26-967356",
       "date": "2026-12-26",
@@ -628,17 +705,17 @@
       "timestamp": "2026-12-26T03:14:49+00:00",
       "title_sv": "Ukraina krigsbriefing: Finland rapporterar ny misstänkt rysk kränkning av dess luftrum",
       "title_en": "Ukraine war briefing: Finland reports new suspected Russian violation of its airspace",
-      "summary_sv": "Ryskt militärplan sett över Finska viken, säger Helsingfors, timmar efter att det rapporterats att föremålet som det störtade tidigare troligen var en rysk missil.",
+      "summary_sv": "Ryskt militärplan sett över Finska viken, säger Helsingfors, timmar efter att det rapporterats att föremålet som det nedskjutits tidigare troligen var en rysk missil.",
       "summary_en": "Russian military plane seen over Gulf of Finland, Helsinki says, hours after reporting object it downed earlier was probably Russian missile.",
       "location_name": "Kyjiv",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "usa",
         "ukraina",
-        "ryssland",
         "eu",
-        "uk"
+        "uk",
+        "usa",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "operationellt_mal",
@@ -659,8 +736,8 @@
       "arkiverad": true,
       "tags": [
         "Robotanfall",
-        "Ukraina",
-        "Kyjiv"
+        "Kyjiv",
+        "Ukraina"
       ]
     },
     {
@@ -1016,10 +1093,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "uk",
-        "ryssland",
+        "ukraina",
         "usa",
-        "ukraina"
+        "uk",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1250,11 +1327,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "usa",
         "ukraina",
-        "ryssland",
         "eu",
-        "uk"
+        "uk",
+        "usa",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
