@@ -1,7 +1,44 @@
 {
-  "last_updated": "2026-12-27T06:32:36.521368+00:00",
-  "total_active_events": 89,
+  "last_updated": "2026-12-27T06:36:24.184655+00:00",
+  "total_active_events": 90,
   "events": [
+    {
+      "id": "evt-2026-12-27-21a34f",
+      "date": "2026-12-27",
+      "timestamp": "2026-12-27T08:33:00+02:00",
+      "title_sv": "Schema för strömavbrott kommer att gälla i de flesta ukrainska regioner på söndag",
+      "title_en": "Power outage schedules to be in effect in most Ukrainian regions on Sunday",
+      "summary_sv": "Tidsscheman för strömavbrott kommer att gälla dygnet runt för alla kategorier av konsumenter i de flesta regioner i Ukraina söndagen den 27 december.",
+      "summary_en": "Hourly power outage schedules will be in effect around the clock for all categories of consumers in most regions of Ukraine on Sunday, December 27.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "uk",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "strategiskt_mal",
+        "beskrivning_sv": "Strategiskt mål: Slå ut civil energiförsörjning och vinterberedskap.",
+        "beskrivning_en": "Strategic goal: Incapacitate civilian heating and electrical resilience ahead of winter."
+      },
+      "egenskaper_anfallsmal": "energiproduktion",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-economy/4199233-power-outage-schedules-to-be-in-effect-in-most-ukrainian-regions-on-sunday.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": false,
+      "tags": [
+        "Energi",
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-27-a5fe9e",
       "date": "2026-12-27",
@@ -14,10 +51,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
+        "uk",
         "ukraina",
-        "usa",
-        "uk"
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -88,8 +125,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -110,8 +147,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Zaporizjzja",
         "Energi",
+        "Zaporizjzja",
         "Ukraina"
       ]
     },
@@ -156,7 +193,7 @@
       "id": "evt-2026-12-27-af96b0",
       "date": "2026-12-27",
       "timestamp": "2026-12-27T06:00:43+00:00",
-      "title_sv": "\"Det finns ingenting kvar\": en ukrainsk kvinnas flykt från den ryskockuperade Oleshky",
+      "title_sv": "\"Det finns inget kvar\": en ukrainsk kvinnas flykt från den ryskockuperade Oleshky",
       "title_en": "‘There is nothing left’: a Ukrainian woman’s escape from Russian-occupied Oleshky",
       "summary_sv": "Nadiia Nehra avslöjar att ryska soldater klädde sig till kvinnor för att undvika drönare och beskriver hennes dramatiska evakuering Under de första månaderna av ockupationen minns Nadiia Nehra de ryska soldaterna som anlände till hennes stad Oleshky som artiga. De skulle köa i snabbköpet.",
       "summary_en": "Nadiia Nehra reveals that Russian soldiers dressed as women to evade drones and describes her dramatic evacuation During the early months of occupation, Nadiia Nehra remembers the Russian soldiers who arrived in her town of Oleshky as polite. They would queue up in the supermarket.",
@@ -164,10 +201,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "eu",
         "ukraina",
         "usa",
         "uk",
+        "eu",
         "ryssland"
       ],
       "syfte": {
@@ -188,16 +225,16 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": false,
       "tags": [
+        "Robotanfall",
         "Drönare",
-        "Ukraina",
-        "Robotanfall"
+        "Ukraina"
       ]
     },
     {
       "id": "evt-2026-12-27-95c653",
       "date": "2026-12-27",
       "timestamp": "2026-12-27T06:00:43+00:00",
-      "title_sv": "Dödläge, förnekelse och förnekande krig: hur internationell rätt undergrävdes 2026",
+      "title_sv": "Dödläge, förnekande och förnekande krig: hur internationell rätt undergrävdes 2026",
       "title_en": "Deadlock, denial and disowning war: how international law was undermined in 2026",
       "summary_sv": "Väpnade konflikter uppstod runt om i världen, en ny kärnvapenkapplöpning rustades upp och USA gick med i Israels krig mot Iran. Detta var året vi såg det kaos som uppstår när de som fått ansvar för att upprätthålla internationell rätt istället beslutar sig för att kasta bort den halvt framtvingade koden för värderingar och självbehärskning.",
       "summary_en": "Armed conflicts rose around the world, a new nuclear arms race geared up, and the US joined Israel’s war on Iran This was the year we watched the chaos that ensues when those given responsibility to uphold international law decide instead to jettison that half-enforced code of values and self-restraint.",
@@ -242,10 +279,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
-        "ryssland",
+        "uk",
         "ukraina",
-        "usa",
-        "uk"
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -280,8 +317,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -352,10 +389,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ryssland",
+        "uk",
         "ukraina",
-        "usa",
-        "uk"
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -375,9 +412,9 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
+        "Robotanfall",
         "Infrastruktur",
-        "Ukraina",
-        "Robotanfall"
+        "Ukraina"
       ]
     },
     {
@@ -392,10 +429,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "eu",
         "ukraina",
         "usa",
         "uk",
+        "eu",
         "ryssland"
       ],
       "syfte": {
@@ -417,10 +454,10 @@
       "arkiverad": false,
       "tags": [
         "Kyjiv",
+        "Civila mål",
         "Ukraina",
         "Robotanfall",
-        "Drönare",
-        "Civila mål"
+        "Drönare"
       ]
     },
     {
@@ -435,8 +472,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -472,10 +509,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
+        "uk",
         "ukraina",
-        "usa",
-        "uk"
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -495,9 +532,9 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
+        "Cherson",
         "Drönare",
-        "Ukraina",
-        "Cherson"
+        "Ukraina"
       ]
     },
     {
@@ -512,8 +549,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -550,8 +587,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -578,7 +615,7 @@
       "id": "evt-2026-12-27-e33ac4",
       "date": "2026-12-27",
       "timestamp": "2026-12-27T00:09:21+00:00",
-      "title_sv": "Rysk missil som Finland sköt ned skickades sannolikt med avsikt, tror analytiker. Efter uppskjutningen vände den och styrde rakt mot ammunitionsförråd",
+      "title_sv": "Rysk missil som Finland sköt ned skickades sannolikt med avsikt, tror analytiker. Efter lanseringen vände den och styrde rakt mot ammunitionsförråd",
       "title_en": "Russian missile that Finland shot down was likely sent on purpose, analysts believe. After launch, it turned and headed straight for ammunition depots",
       "summary_sv": "Stridsflyg stoppade den cirka 30 km, eller tre och en halv minuters flygning, kort från dess troliga mål.",
       "summary_en": "Fighter jets stopped it about 30 km, or three and a half minutes of flight, short of the its likely target.",
@@ -586,8 +623,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -608,8 +645,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Robotanfall"
+        "Robotanfall",
+        "Ukraina"
       ]
     },
     {
@@ -661,8 +698,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -697,10 +734,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "eu",
         "ukraina",
         "usa",
         "uk",
+        "eu",
         "ryssland"
       ],
       "syfte": {
@@ -721,8 +758,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Robotanfall"
+        "Robotanfall",
+        "Ukraina"
       ]
     },
     {
@@ -737,9 +774,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ryssland",
         "eu",
         "ukraina",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -761,8 +798,8 @@
       "arkiverad": false,
       "tags": [
         "Polen",
-        "Ukraina",
-        "Robotanfall"
+        "Robotanfall",
+        "Ukraina"
       ]
     },
     {
@@ -777,9 +814,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ryssland",
         "eu",
         "ukraina",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -800,8 +837,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Drönare",
         "Polen",
+        "Drönare",
         "Ukraina"
       ]
     },
@@ -817,10 +854,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
+        "uk",
         "ukraina",
-        "usa",
-        "uk"
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -840,10 +877,10 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
+        "Robotanfall",
         "Infrastruktur",
         "Luftförsvar",
-        "Ukraina",
-        "Robotanfall"
+        "Ukraina"
       ]
     },
     {
@@ -858,8 +895,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -880,8 +917,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Drönare",
         "Kyjiv",
+        "Drönare",
         "Ukraina"
       ]
     },
@@ -897,10 +934,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
+        "uk",
         "ukraina",
-        "usa",
-        "uk"
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -936,10 +973,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
+        "uk",
         "ukraina",
-        "usa",
-        "uk"
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -975,8 +1012,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ryssland",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -996,8 +1033,8 @@
       "kallkategori": "Svensk Public Service",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Robotanfall"
+        "Robotanfall",
+        "Ukraina"
       ]
     },
     {
@@ -1089,8 +1126,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -1158,7 +1195,7 @@
       "id": "evt-2026-12-26-309ae2",
       "date": "2026-12-26",
       "timestamp": "2026-12-26T19:51:11+00:00",
-      "title_sv": "\"Get Lost\": hemlig nätverkskörning hjälper 4 000 ryska soldater att desertera kriget mot Ukraina",
+      "title_sv": "\"Get Lost\": hemligt nätverkslopp hjälper 4 000 ryska soldater att desertera kriget mot Ukraina",
       "title_en": "“Get Lost”: secret network run helps 4,000 Russian soldiers desert war against Ukraine",
       "summary_sv": "Några av dem som ber om att få fly är officerare.",
       "summary_en": "Some of those asking to flee are officers.",
@@ -1166,10 +1203,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
+        "uk",
         "ukraina",
-        "usa",
-        "uk"
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1322,10 +1359,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
+        "uk",
         "ukraina",
-        "usa",
-        "uk"
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1436,10 +1473,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
+        "uk",
         "ukraina",
-        "usa",
-        "uk"
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1459,8 +1496,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Robotanfall"
+        "Robotanfall",
+        "Ukraina"
       ]
     },
     {
@@ -1552,8 +1589,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -1667,9 +1704,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
+        "uk",
         "ukraina",
-        "usa",
-        "uk"
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1746,8 +1783,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -1768,8 +1805,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Robotanfall"
+        "Robotanfall",
+        "Ukraina"
       ]
     },
     {
@@ -1821,8 +1858,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -1843,8 +1880,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Drönare",
         "Infrastruktur",
+        "Drönare",
         "Ukraina"
       ]
     },
@@ -1969,16 +2006,16 @@
       "id": "evt-2026-12-26-e810fd",
       "date": "2026-12-26",
       "timestamp": "2026-12-26T15:58:00+02:00",
-      "title_sv": "Rysk missilattack mot Kyjiv lämnar fyra stadsdelar utan vatten; Klitschko visar förstörd infrastrukturplats",
+      "title_sv": "Rysk missilattack mot Kyjiv lämnar fyra stadsdelar utan vatten; Klitschko visar havererad infrastrukturplats",
       "title_en": "Russian missile strike on Kyiv leaves four city districts without water; Klitschko shows wrecked infrastructure site",
-      "summary_sv": "Fyra Kyjiv-distrikt lämnades utan vatten, och fyra till hade minskat vattentrycket efter en rysk missilattack natten till den 26 december, rapporterade borgmästare Vitaliy Klitschko, som publicerade video från en skadad kritisk infrastrukturplats i huvudstaden.",
+      "summary_sv": "Fyra Kyjiv-distrikt lämnades utan vatten, och fyra till hade minskat vattentrycket efter en rysk missilattack över natten till den 26 december, rapporterade borgmästare Vitaliy Klitschko, som publicerade video från en skadad kritisk infrastruktur i huvudstaden.",
       "summary_en": "Four Kyiv districts were left without water, and four more had reduced water pressure after a Russian missile attack overnight into Dec. 26, Mayor Vitaliy Klitschko reported, publishing video from a damaged critical infrastructure site in the capital.",
       "location_name": "Kyjiv",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -1999,10 +2036,10 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
+        "Robotanfall",
         "Kyjiv",
-        "Ukraina",
-        "Robotanfall"
+        "Infrastruktur",
+        "Ukraina"
       ]
     },
     {
@@ -2056,8 +2093,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -2078,8 +2115,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Zaporizjzja",
         "Infrastruktur",
+        "Zaporizjzja",
         "Ukraina"
       ]
     },
@@ -2131,9 +2168,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ryssland",
         "eu",
         "ukraina",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -2170,10 +2207,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ryssland",
+        "uk",
         "ukraina",
-        "usa",
-        "uk"
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2193,10 +2230,10 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
+        "Robotanfall",
         "Kyjiv",
-        "Ukraina",
-        "Robotanfall"
+        "Infrastruktur",
+        "Ukraina"
       ]
     },
     {
@@ -2250,10 +2287,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
+        "uk",
         "ukraina",
-        "usa",
-        "uk"
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2273,8 +2310,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Robotanfall"
+        "Robotanfall",
+        "Ukraina"
       ]
     },
     {
@@ -2283,16 +2320,16 @@
       "timestamp": "2026-12-26T13:59:00+02:00",
       "title_sv": "Ryssland bröt första steget av vapenvilan 7 383 gånger, säger generalstaben",
       "title_en": "Russia violated first stage of ceasefire 7,383 times, General Staff says",
-      "summary_sv": "Ryska styrkor bröt mot det första steget av den 48 timmar långa vapenvilan, som slutade klockan 23:01. den 25 december, 7 383 gånger, rapporterade generalstaben för de väpnade styrkorna i Ukraina.",
+      "summary_sv": "Ryska styrkor bröt mot det första steget av den 48 timmar långa vapenvilan, som avslutades klockan 23:01. den 25 december, 7 383 gånger, rapporterade generalstaben för de väpnade styrkorna i Ukraina.",
       "summary_en": "Russian forces violated the first stage of the 48-hour ceasefire, which ended at 11:01 p.m. on Dec. 25, 7,383 times, the General Staff of the Armed Forces of Ukraine reported.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
+        "uk",
         "ukraina",
-        "usa",
-        "uk"
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2406,9 +2443,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ryssland",
         "eu",
         "ukraina",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -2484,8 +2521,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -2506,8 +2543,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
         "Kyjiv",
+        "Infrastruktur",
         "Ukraina"
       ]
     },
@@ -2594,14 +2631,14 @@
       "timestamp": "2026-12-26T12:25:00+02:00",
       "title_sv": "Ryska militära flygplan kränkte finskt luftrum, uppger försvarsministeriet",
       "title_en": "Russian military aircraft violated Finnish airspace, Defense Ministry says",
-      "summary_sv": "Ett ryskt militärflygplan kränkte finskt luftrum nära Finska viken, nära Borgå kust, den 25 december, uppger landets försvarsministerium.",
+      "summary_sv": "Ett ryskt militärflygplan kränkte det finska luftrummet nära Finska viken, nära Borgå kust, den 25 december, uppger landets försvarsministerium.",
       "summary_en": "A Russian military aircraft violated Finnish airspace near the Gulf of Finland, close to the coast of Porvoo, on Dec. 25, the country’s Defense Ministry said.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
         "ukraina",
+        "ryssland",
         "usa"
       ],
       "syfte": {
@@ -2799,10 +2836,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
+        "uk",
         "ukraina",
-        "usa",
-        "uk"
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2822,8 +2859,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Drönare",
         "Infrastruktur",
+        "Drönare",
         "Ukraina"
       ]
     },
