@@ -1,7 +1,48 @@
 {
-  "total_archived_events": 11033,
-  "last_archived_rotation": "2026-12-28T18:05:53.675303+00:00",
+  "total_archived_events": 11035,
+  "last_archived_rotation": "2026-12-28T18:35:31.275954+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-27-33f243",
+      "date": "2026-12-27",
+      "timestamp": "2026-12-27T20:19:00+02:00",
+      "title_sv": "Rysk drönarattack mot Kremenchuk dödar en, skadar 29",
+      "title_en": "Russian drone attack on Kremenchuk kills one, injures 29",
+      "summary_sv": "Antalet skadade i en rysk drönareattack mot Kremenchuk, Poltava-regionen, har stigit till 29, inklusive ett barn. Åtta av de skadade har förts till sjukhus.",
+      "summary_en": "The number of people injured in a Russian drone attack on Kremenchuk, Poltava region, has risen to 29, including a child. Eight of the injured have been hospitalized.",
+      "location_name": "Poltava",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ryssland",
+        "ukraina",
+        "usa",
+        "uk"
+      ],
+      "syfte": {
+        "kategori": "akta_syfte",
+        "beskrivning_sv": "Äkta syfte: Terrorisering och psykologisk utmattning av civilbefolkningen i urbana områden.",
+        "beskrivning_en": "Underlying purpose: Psychological attrition and terrorizing the civilian urban populace."
+      },
+      "egenskaper_anfallsmal": "helt_civila",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4199416-russian-drone-attack-on-kremenchuk-kills-one-injures-29.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Poltava",
+        "Civila mål",
+        "Drönare",
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-27-3db135",
       "date": "2026-12-27",
@@ -308,6 +349,46 @@
       "tags": [
         "Ukraina",
         "Kyjiv"
+      ]
+    },
+    {
+      "id": "evt-2026-12-27-4cdcdf",
+      "date": "2026-12-27",
+      "timestamp": "2026-12-27T18:26:12+00:00",
+      "title_sv": "Den ukrainska operatören Mark vs rysk kamikaze drönare, kamera till kamera: backa, svänga, backa och drönaren sprängs precis framför hans robot",
+      "title_en": "Ukrainian operator Mark vs Russian kamikaze drone, camera to camera: reverse, swerve, reverse, and drone blows up right in front of his robot",
+      "summary_sv": "Ryssland jagar Ukrainas markrobotar med drönare.",
+      "summary_en": "Russia hunts Ukraine's ground robots with drones.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "ryssland",
+        "usa",
+        "uk",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Euromaidan Press",
+      "kallurl": "https://euromaidanpress.com/2026/12/27/ukrainian-operator-mark-vs-russian-kamikaze-drone-camera-to-camera-reverse-swerve-reverse-and-drone-blows-up-right-in-front-of-his-robot/",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Drönare",
+        "Robotanfall",
+        "Ukraina"
       ]
     },
     {
@@ -1483,11 +1564,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "usa",
         "ryssland",
-        "ukraina",
         "uk",
-        "eu"
+        "usa",
+        "eu",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1507,8 +1588,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Kyjiv",
-        "Ukraina"
+        "Ukraina",
+        "Kyjiv"
       ]
     },
     {
@@ -2197,9 +2278,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
+        "uk",
         "ukraina",
-        "uk"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
