@@ -1,7 +1,46 @@
 {
-  "total_archived_events": 10965,
-  "last_archived_rotation": "2026-12-28T05:05:56.601400+00:00",
+  "total_archived_events": 10966,
+  "last_archived_rotation": "2026-12-28T05:32:37.765446+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-27-cc3155",
+      "date": "2026-12-27",
+      "timestamp": "2026-12-27T07:23:00+02:00",
+      "title_sv": "Russian attack leaves over 50,000 households without power in Zaporizjzja region",
+      "title_en": "Russian attack leaves over 50,000 households without power in Zaporizhzhia region",
+      "summary_sv": "A Russian attack has caused a major power outage in the Zaporizjzja region, leaving more than 50,000 households without electricity.",
+      "summary_en": "A Russian attack has caused a major power outage in the Zaporizhzhia region, leaving more than 50,000 households without electricity.",
+      "location_name": "Zaporizjzja",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ryssland",
+        "ukraina",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "strategiskt_mal",
+        "beskrivning_sv": "Strategiskt mål: Slå ut civil energiförsörjning och vinterberedskap.",
+        "beskrivning_en": "Strategic goal: Incapacitate civilian heating and electrical resilience ahead of winter."
+      },
+      "egenskaper_anfallsmal": "energiproduktion",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4199226-russian-attack-leaves-over-50000-households-without-power-in-zaporizhzhia-region.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Energi",
+        "Zaporizjzja",
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-27-727c9b",
       "date": "2026-12-27",
@@ -193,19 +232,19 @@
       "id": "evt-2026-12-27-9b46d9",
       "date": "2026-12-27",
       "timestamp": "2026-12-27T02:51:11+00:00",
-      "title_sv": "Ukraine war briefing: Zelenskyy warns Russia planning ‘massive’ attacks before next ceasefire",
+      "title_sv": "Krigsbriefing i Ukraina: Zelenskyy varnar Ryssland för att planera \"massiva\" attacker innan nästa vapenvila",
       "title_en": "Ukraine war briefing: Zelenskyy warns Russia planning ‘massive’ attacks before next ceasefire",
-      "summary_sv": "President calls on Ukrainians to be vigilant after strikes on Kyiv and says some of the missiles used were from North Korea.",
+      "summary_sv": "Presidenten uppmanar ukrainare att vara vaksamma efter attackerna mot Kyjiv och säger att några av de missiler som användes var från Nordkorea.",
       "summary_en": "President calls on Ukrainians to be vigilant after strikes on Kyiv and says some of the missiles used were from North Korea.",
       "location_name": "Kyjiv",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
+        "eu",
         "ukraina",
         "ryssland",
-        "uk",
-        "eu",
-        "usa"
+        "usa",
+        "uk"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -225,11 +264,11 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
+        "Drönare",
         "Civila mål",
-        "Ukraina",
-        "Kyjiv",
         "Robotanfall",
-        "Drönare"
+        "Kyjiv",
+        "Ukraina"
       ]
     },
     {
