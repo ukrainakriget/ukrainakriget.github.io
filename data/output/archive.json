@@ -1,7 +1,47 @@
 {
-  "total_archived_events": 10994,
-  "last_archived_rotation": "2026-12-28T11:33:08.552684+00:00",
+  "total_archived_events": 10996,
+  "last_archived_rotation": "2026-12-28T12:03:49.022827+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-27-533c56",
+      "date": "2026-12-27",
+      "timestamp": "2026-12-27T13:44:00+02:00",
+      "title_sv": "Russia launches 87 missiles, more than 1,750 drones and nearly 1,000 guided bombs at Ukraine in a week – Zelensky",
+      "title_en": "Russia launches 87 missiles, more than 1,750 drones and nearly 1,000 guided bombs at Ukraine in a week – Zelensky",
+      "summary_sv": "Russian forces launched 87 missiles, more than 1,750 attack drones and nearly 1,000 guided glide bombs against Ukraine over the past week.",
+      "summary_en": "Russian forces launched 87 missiles, more than 1,750 attack drones and nearly 1,000 guided glide bombs against Ukraine over the past week.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "ukraina",
+        "uk",
+        "usa",
+        "ryssland"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4199316-russia-launches-87-missiles-more-than-1750-drones-and-nearly-1000-guided-bombs-at-ukraine-in-a-week-zelensky.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Robotanfall",
+        "Ukraina",
+        "Drönare"
+      ]
+    },
     {
       "id": "evt-2026-12-27-563571",
       "date": "2026-12-27",
@@ -160,6 +200,46 @@
         "Odesa",
         "Civila mål",
         "Drönare"
+      ]
+    },
+    {
+      "id": "evt-2026-12-27-af76ff",
+      "date": "2026-12-27",
+      "timestamp": "2026-12-27T11:58:22+00:00",
+      "title_sv": "Ukraine reportedly aims its homemade ballistic missile at a Russian factory that helps build Iskanders and Kinzhals",
+      "title_en": "Ukraine reportedly aims its homemade ballistic missile at a Russian factory that helps build Iskanders and Kinzhals",
+      "summary_sv": "Ukraine is short of air defense interceptors, which leaves the supply chain behind Russia's missiles as one of the few places to stop them.",
+      "summary_en": "Ukraine is short of air defense interceptors, which leaves the supply chain behind Russia's missiles as one of the few places to stop them.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "usa",
+        "ukraina",
+        "uk",
+        "ryssland"
+      ],
+      "syfte": {
+        "kategori": "operationellt_mal",
+        "beskrivning_sv": "Operationellt mål: Slå ut motståndarens drivmedels- och ammunitionsreserver.",
+        "beskrivning_en": "Operational goal: Sever adversary fuel stockpiles and munition supply chains."
+      },
+      "egenskaper_anfallsmal": "krigsmaterielproduktion",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Euromaidan Press",
+      "kallurl": "https://euromaidanpress.com/2026/12/27/ukraine-reportedly-aims-its-homemade-ballistic-missile-at-a-russian-factory-that-helps-build-iskanders-and-kinzhals/",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Luftförsvar",
+        "Ukraina",
+        "Robotanfall"
       ]
     },
     {
@@ -875,17 +955,17 @@
       "id": "evt-2026-12-27-e61079",
       "date": "2026-12-27",
       "timestamp": "2026-12-27T08:35:14+00:00",
-      "title_sv": "Weekend Update #217: The Ceasefire of Lies",
+      "title_sv": "Helguppdatering #217: Lögnernas vapenvila",
       "title_en": "Weekend Update #217: The Ceasefire of Lies",
-      "summary_sv": "Plus: Are Trump and Musk pulling out the stops for Putin? Operation Vivaldi Update",
+      "summary_sv": "Plus: Tar Trump och Musk stopp för Putin? Operation Vivaldi Update",
       "summary_en": "Plus: Are Trump and Musk pulling out the stops for Putin? Operation Vivaldi Update",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
         "usa",
-        "ukraina"
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1107,11 +1187,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ukraina",
-        "ryssland",
         "eu",
-        "uk",
-        "usa"
+        "ryssland",
+        "usa",
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1131,16 +1211,16 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Drönare",
         "Robotanfall",
-        "Ukraina"
+        "Ukraina",
+        "Drönare"
       ]
     },
     {
       "id": "evt-2026-12-27-95c653",
       "date": "2026-12-27",
       "timestamp": "2026-12-27T06:00:43+00:00",
-      "title_sv": "Dödläge, förnekelse och förnekande krig: hur internationell rätt undergrävdes 2026",
+      "title_sv": "Dödläge, förnekande och förnekande krig: hur internationell rätt undergrävdes 2026",
       "title_en": "Deadlock, denial and disowning war: how international law was undermined in 2026",
       "summary_sv": "Väpnade konflikter uppstod runt om i världen, en ny kärnvapenkapplöpning rustades upp och USA gick med i Israels krig mot Iran. Detta var året vi såg det kaos som uppstår när de som fått ansvar för att upprätthålla internationell rätt istället beslutar sig för att kasta bort den halvt framtvingade koden för värderingar och självbehärskning.",
       "summary_en": "Armed conflicts rose around the world, a new nuclear arms race geared up, and the US joined Israel’s war on Iran This was the year we watched the chaos that ensues when those given responsibility to uphold international law decide instead to jettison that half-enforced code of values and self-restraint.",
@@ -1148,8 +1228,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
-        "usa"
+        "usa",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1169,8 +1249,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Energi",
-        "Ukraina"
+        "Ukraina",
+        "Energi"
       ]
     },
     {
@@ -1335,11 +1415,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ukraina",
-        "ryssland",
         "eu",
-        "uk",
-        "usa"
+        "ryssland",
+        "usa",
+        "ukraina",
+        "uk"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -1359,11 +1439,11 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Drönare",
-        "Robotanfall",
+        "Ukraina",
         "Civila mål",
+        "Robotanfall",
         "Kyjiv",
-        "Ukraina"
+        "Drönare"
       ]
     },
     {
