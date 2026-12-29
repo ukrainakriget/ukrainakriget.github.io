@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-29T00:33:18.992633+00:00",
-  "total_active_events": 125,
+  "last_updated": "2026-12-29T01:03:15.236979+00:00",
+  "total_active_events": 127,
   "events": [
+    {
+      "id": "evt-2026-12-29-c08ec2",
+      "date": "2026-12-29",
+      "timestamp": "2026-12-29T02:22:00+02:00",
+      "title_sv": "Ryska tankfartyg med skuggflotta dröjer nära kritisk undervattenskabel utanför Storbritanniens kust – The Telegraph",
+      "title_en": "Russian shadow fleet tankers linger near critical undersea cable off UK coast – The Telegraph",
+      "summary_sv": "Ryska tankfartyg för skuggflotta dröjer nära kritisk undervattenskabel utanför Storbritanniens kust – The Telegraph Två ryska skuggfartygsfartyg har släntrat i flera dagar nära en undervattenskommunikationskabel som anses vara kritisk för Storbritanniens nationella säkerhet.",
+      "summary_en": "Russian shadow fleet tankers linger near critical undersea cable off UK coast – The Telegraph Two Russian shadow fleet tankers have been loitering for several days near an undersea communications cable considered critical to the United Kingdom's national security.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "uk",
+        "usa",
+        "ukraina",
+        "ryssland"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-economy/4199575-russian-shadow-fleet-tankers-linger-near-critical-undersea-cable-off-uk-coast-the-telegraph.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": false,
+      "tags": [
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-29-f199ca",
       "date": "2026-12-29",
@@ -14,8 +52,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -39,6 +77,49 @@
       ]
     },
     {
+      "id": "evt-2026-12-29-dd38f1",
+      "date": "2026-12-29",
+      "timestamp": "2026-12-29T01:01:16+00:00",
+      "title_sv": "Krigsbriefing i Ukraina: Putin erkänner att rysk missil kom in i Finland i en \"oavsiktlig incident\"",
+      "title_en": "Ukraine war briefing: Putin admits Russian missile entered Finland in ‘unintentional incident’",
+      "summary_sv": "Rysslands president säger att missilen korsade Finland på grund av \"tekniskt fel\"; Ukraina attackerar rysk luftvärnsanläggning och drönarhamn.",
+      "summary_en": "Russian president says missile crossed Finland due to ‘technical malfunction’; Ukraine strikes Russian anti-aircraft facility and drone port.",
+      "location_name": "Kyjiv",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "ockuperade_ukraina",
+      "parter_intressenter": [
+        "ukraina",
+        "eu",
+        "ryssland",
+        "uk",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "strategiskt_mal",
+        "beskrivning_sv": "Strategiskt mål: Slå ut civil energiförsörjning och vinterberedskap.",
+        "beskrivning_en": "Strategic goal: Incapacitate civilian heating and electrical resilience ahead of winter."
+      },
+      "egenskaper_anfallsmal": "energiproduktion",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "The Guardian (Ukraine)",
+      "kallurl": "https://www.theguardian.com/world/2026/dec/29/ukraine-war-briefing-putin-apology-cruise-missile-finland",
+      "kallkategori": "Internationellt nyhetsmedium",
+      "arkiverad": false,
+      "tags": [
+        "Drönare",
+        "Kyjiv",
+        "Robotanfall",
+        "Ukraina",
+        "Energi"
+      ]
+    },
+    {
       "id": "evt-2026-12-29-b44204",
       "date": "2026-12-29",
       "timestamp": "2026-12-29T00:37:00+02:00",
@@ -50,9 +131,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
+        "usa",
         "ukraina",
-        "usa"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -82,15 +163,15 @@
       "timestamp": "2026-12-28T23:33:00+02:00",
       "title_sv": "Ryssland attackerar Vinnytsia och skadar järnvägsinfrastruktur och civila affärslokaler",
       "title_en": "Russia attacks Vinnytsia, damaging railway infrastructure and civilian business premises",
-      "summary_sv": "En serie explosioner skakade Vinnytsia och skadade järnvägsinfrastrukturen och ett civilt företags lokaler, sade borgmästare Serhii Morhunov.",
+      "summary_sv": "En serie explosioner skakade Vinnytsia och skadade järnvägsinfrastrukturen och lokalerna för ett civilt företag, sade borgmästare Serhii Morhunov.",
       "summary_en": "A series of explosions rocked Vinnytsia, damaging railway infrastructure and the premises of a civilian enterprise, Mayor Serhii Morhunov said.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
+        "usa",
         "ukraina",
-        "usa"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -120,17 +201,17 @@
       "timestamp": "2026-12-28T23:25:59+00:00",
       "title_sv": "USA träffar Havanna i sin mest direkta attack mot Kuba sedan 1961, och Ryssland, Kina och Brasilien ställer upp mot det. Moskva kallar det \"oprovocerad aggression\"",
       "title_en": "US hits Havana in its most direct attack on Cuba since 1961, and Russia, China, and Brazil line up against it. Moscow calls it “unprovoked aggression”",
-      "summary_sv": "Ryssland fördömer attacken mot Kuba medan kubanska rekryter kämpar i dess krig mot Ukraina.",
+      "summary_sv": "Ryssland fördömer attacken mot Kuba medan kubanska rekryter kämpar i sitt krig mot Ukraina.",
       "summary_en": "Russia condemns the attack against Cuba while Cuban recruits fight in its war on Ukraine.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "usa",
-        "ryssland",
+        "kina",
         "ukraina",
+        "ryssland",
         "uk",
-        "kina"
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -165,9 +246,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
+        "usa",
         "ukraina",
-        "usa"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -187,8 +268,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Pokrovsk"
+        "Pokrovsk",
+        "Ukraina"
       ]
     },
     {
@@ -203,9 +284,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
+        "usa",
         "ukraina",
-        "usa"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -225,9 +306,9 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
         "Sumy",
-        "Drönare"
+        "Drönare",
+        "Ukraina"
       ]
     },
     {
@@ -242,10 +323,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ukraina",
-        "eu",
         "uk",
-        "usa"
+        "usa",
+        "ukraina",
+        "eu"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -265,15 +346,15 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Robotanfall"
+        "Robotanfall",
+        "Ukraina"
       ]
     },
     {
       "id": "evt-2026-12-28-897174",
       "date": "2026-12-28",
       "timestamp": "2026-12-28T22:08:00+02:00",
-      "title_sv": "Trump-Putin-uppgörelse om Kuba och de baltiska staterna osannolik – analytiker",
+      "title_sv": "Trump-Putin-uppgörelse om Kuba och de baltiska staterna osannolikt – analytiker",
       "title_en": "Trump-Putin deal on Cuba and Baltic States unlikely – analyst",
       "summary_sv": "En tyst överenskommelse mellan USA:s president Donald Trump och Vladimir Putin för att skapa inflytandesfärer – där Washington får fria händer i Kuba och Moskva i de baltiska staterna – är osannolikt, eftersom det skulle kräva långvarig planering och samordning, medan Trump tenderar att gynna kortsiktiga transaktionsavtal.",
       "summary_en": "A tacit deal between U.S. President Donald Trump and Vladimir Putin to carve up spheres of influence – with Washington given a free hand in Cuba and Moscow in the Baltic states – is unlikely, as it would require lengthy planning and coordination, whereas Trump tends to favor short-term, transactional agreements.",
@@ -281,9 +362,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ryssland",
+        "usa",
         "ukraina",
-        "usa"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -318,10 +399,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
-        "ukraina",
         "uk",
-        "usa"
+        "usa",
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -342,9 +423,9 @@
       "arkiverad": false,
       "tags": [
         "Energi",
+        "Robotanfall",
         "Kyjiv",
-        "Ukraina",
-        "Robotanfall"
+        "Ukraina"
       ]
     },
     {
@@ -359,10 +440,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "ryssland",
-        "ukraina",
         "uk",
-        "usa"
+        "usa",
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -398,8 +479,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -472,10 +553,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
-        "ukraina",
         "uk",
-        "usa"
+        "usa",
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -496,8 +577,8 @@
       "arkiverad": false,
       "tags": [
         "Infrastruktur",
-        "Ukraina",
-        "Drönare"
+        "Drönare",
+        "Ukraina"
       ]
     },
     {
@@ -512,8 +593,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -533,9 +614,9 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
         "Robotanfall",
-        "Luftförsvar"
+        "Luftförsvar",
+        "Ukraina"
       ]
     },
     {
@@ -544,15 +625,15 @@
       "timestamp": "2026-12-28T20:59:00+02:00",
       "title_sv": "Ryska attacker dödar två, skadar fem i Dnipropetrovsk-regionen",
       "title_en": "Russian attacks kill two, injure five in Dnipropetrovsk region",
-      "summary_sv": "Ryska styrkor attackerade Dnipropetrovsk-regionen med artilleri, drönare, flygbomber och FPV-drönare och dödade två personer och skadade fem andra.",
+      "summary_sv": "Ryska styrkor attackerade Dnipropetrovsk-regionen med artilleri, drönare, flygbomber och FPV-drönare, dödade två personer och skadade fem andra.",
       "summary_en": "Russian forces attacked the Dnipropetrovsk region with artillery, drones, aerial bombs and FPV drones, killing two people and injuring five others.",
       "location_name": "Dnipro",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
+        "usa",
         "ukraina",
-        "usa"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -572,9 +653,9 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
+        "Drönare",
         "Dnipro",
-        "Ukraina",
-        "Drönare"
+        "Ukraina"
       ]
     },
     {
@@ -589,10 +670,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "ryssland",
-        "ukraina",
         "uk",
-        "usa"
+        "usa",
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -612,16 +693,16 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
+        "Drönare",
         "Charkiv",
-        "Ukraina",
-        "Drönare"
+        "Ukraina"
       ]
     },
     {
       "id": "evt-2026-12-28-5adf02",
       "date": "2026-12-28",
       "timestamp": "2026-12-28T20:20:00+02:00",
-      "title_sv": "Ryssland använder vapenvila vid jul för att med tvång avlägsna över 30 ukrainare från Kinburn Spit",
+      "title_sv": "Ryssland använder vapenvila för jul för att tvångsföra bort över 30 ukrainare från Kinburn Spit",
       "title_en": "Russia uses Christmas ceasefire to forcibly remove over 30 Ukrainians from Kinburn Spit",
       "summary_sv": "Ryska styrkor har med tvång avlägsnat mer än 30 ukrainska medborgare från den tillfälligt ockuperade Kinburn Spit.",
       "summary_en": "Russian forces have forcibly removed more than 30 Ukrainian citizens from the temporarily occupied Kinburn Spit.",
@@ -629,10 +710,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
-        "ukraina",
         "uk",
-        "usa"
+        "usa",
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -741,10 +822,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "ryssland",
-        "ukraina",
         "uk",
-        "usa"
+        "usa",
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -774,16 +855,16 @@
       "timestamp": "2026-12-28T19:24:05+00:00",
       "title_sv": "Ryssland träffar Zaporizjzja varje dag från 23 km bort. Ukraina svarar med 25 mm kanon på fjärrstyrt torn, monterat på fordon",
       "title_en": "Russia hits Zaporizhzhia every day from 23 km away. Ukraine answers with 25-mm cannon on remote-controlled turret, mounted on vehicle",
-      "summary_sv": "Försvarsminister Yevhenii Khmara lovar robotflygvärnskanoner, störsändare och jetinterceptorer för Zaporizhzhias luftförsvar.",
+      "summary_sv": "Försvarsminister Yevhenii Khmara utlovar luftvärnskanoner, störsändare och jetinterceptorer för Zaporizhzhias luftvärn.",
       "summary_en": "Defense Minister Yevhenii Khmara promises robotic anti-aircraft guns, jammers and jet interceptors for Zaporizhzhia's air defenses.",
       "location_name": "Zaporizjzja",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
-        "ukraina",
         "uk",
-        "usa"
+        "usa",
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -803,10 +884,10 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Zaporizjzja",
-        "Ukraina",
         "Robotanfall",
-        "Luftförsvar"
+        "Zaporizjzja",
+        "Luftförsvar",
+        "Ukraina"
       ]
     },
     {
@@ -859,10 +940,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "ryssland",
-        "ukraina",
         "uk",
-        "usa"
+        "usa",
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -974,11 +1055,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "usa",
-        "ryssland",
+        "kina",
         "ukraina",
+        "ryssland",
         "uk",
-        "kina"
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -998,8 +1079,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Drönare"
+        "Drönare",
+        "Ukraina"
       ]
     },
     {
@@ -1014,10 +1095,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
-        "ukraina",
         "uk",
-        "usa"
+        "usa",
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1090,10 +1171,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ryssland",
-        "ukraina",
         "eu",
-        "usa"
+        "usa",
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1113,9 +1194,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
+        "Drönare",
         "Robotanfall",
-        "Ukraina",
-        "Drönare"
+        "Ukraina"
       ]
     },
     {
@@ -1130,10 +1211,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ryssland",
-        "ukraina",
         "eu",
-        "usa"
+        "usa",
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1153,9 +1234,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
+        "Polen",
         "Robotanfall",
-        "Polen"
+        "Ukraina"
       ]
     },
     {
@@ -1207,10 +1288,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
-        "ukraina",
         "uk",
-        "usa"
+        "usa",
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1238,7 +1319,7 @@
       "id": "evt-2026-12-28-1d1cdc",
       "date": "2026-12-28",
       "timestamp": "2026-12-28T17:39:00+02:00",
-      "title_sv": "Ukraina uppmanar till globala åtgärder för att motverka hotet om en ny rysk attack mot infrastrukturen",
+      "title_sv": "Ukraina uppmanar till globala åtgärder för att motverka hotet om en ny rysk attack mot infrastruktur",
       "title_en": "Ukraine urges global action to counter threat of a new Russian attack on infrastructure",
       "summary_sv": "Ukraina varnar utländska diplomater och internationella organisationer om att Ryssland förbereder en ny storskalig attack som kan involvera mer än 70 missiler och hundratals drönare, och uppmanar internationella partners att kalla ryska ambassadörer och kräva ett slut på Moskvas attacker, sade Ukrainas utrikesminister Andrii Sybiha den 28 december.",
       "summary_en": "Ukraine is alerting foreign diplomats and international organizations that Russia is preparing a new large-scale attack that could involve more than 70 missiles and hundreds of drones, and is urging international partners to summon Russian ambassadors and demand an end to Moscow’s attacks, Ukrainian Foreign Minister Andrii Sybiha said on Dec. 28.",
@@ -1246,10 +1327,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ryssland",
-        "ukraina",
         "uk",
-        "usa"
+        "usa",
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1269,9 +1350,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
+        "Drönare",
         "Robotanfall",
-        "Ukraina",
-        "Drönare"
+        "Ukraina"
       ]
     },
     {
@@ -1286,10 +1367,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ryssland",
-        "ukraina",
         "uk",
-        "usa"
+        "usa",
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1309,10 +1390,10 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Zaporizjzja",
+        "Drönare",
         "Robotanfall",
-        "Ukraina",
-        "Drönare"
+        "Zaporizjzja",
+        "Ukraina"
       ]
     },
     {
@@ -1395,16 +1476,16 @@
       "timestamp": "2026-12-28T17:03:00+02:00",
       "title_sv": "Kina och Indien står för 80 % av Rysslands sjöburna oljeexport eftersom diversifieringsansträngningarna misslyckas",
       "title_en": "China and India account for 80% of Russia’s seaborne oil exports as diversification efforts fail",
-      "summary_sv": "Kina och Indien stod för cirka 80 % av Rysslands sjöburna oljeexport 2026, eftersom Moskvas ansträngningar att diversifiera sin kundbas inte gav något mer än sporadiska leveranser till nya marknader, rapporterade The Moscow Times den 28 december.",
+      "summary_sv": "Kina och Indien stod för cirka 80 % av Rysslands sjöburna oljeexport 2026, eftersom Moskvas ansträngningar att diversifiera sin kundbas inte gav mer än sporadiska leveranser till nya marknader, rapporterade The Moscow Times den 28 december.",
       "summary_en": "China and India accounted for about 80% of Russia’s seaborne oil exports in 2026, as Moscow’s efforts to diversify its customer base yielded little more than sporadic shipments to new markets, The Moscow Times reported on Dec. 28.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ryssland",
-        "ukraina",
         "kina",
-        "usa"
+        "usa",
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1478,8 +1559,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1506,7 +1587,7 @@
       "id": "evt-2026-12-28-5dc3f0",
       "date": "2026-12-28",
       "timestamp": "2026-12-28T16:10:33+00:00",
-      "title_sv": "USA:s attacker på Kuba kan vara en gåva till Ryssland och Kina, säger statsvetare. Ukrainas intresse, hävdar han, är att detta krig tar slut snabbt",
+      "title_sv": "USA:s attacker på Kuba kan vara en gåva till Ryssland och Kina, säger statsvetare. Ukrainas intresse, hävdar han, är att detta krig ska ta slut snabbt",
       "title_en": "US strikes on Cuba could be gift to Russia and China, political scientist says. Ukraine’s interest, he argues, is for this war to end fast",
       "summary_sv": "Kina vinner eftersom varje amerikanskt jetplan över Havanna är ett mindre fokuserat på Taiwan.",
       "summary_en": "China wins as every US jet over Havana is one less focused on Taiwan.",
@@ -1514,11 +1595,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "usa",
-        "ryssland",
+        "kina",
         "ukraina",
+        "ryssland",
         "uk",
-        "kina"
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1592,10 +1673,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
-        "ukraina",
         "uk",
-        "usa"
+        "usa",
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1630,9 +1711,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
+        "usa",
         "ukraina",
-        "usa"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1660,7 +1741,7 @@
       "id": "evt-2026-12-28-a141bc",
       "date": "2026-12-28",
       "timestamp": "2026-12-28T15:44:00+02:00",
-      "title_sv": "Stridens ö: Från Grisbuktens invasion och kärnvapenmissiler till attacker mot Havanna - vad du ska veta om spänningarna mellan USA och Kuba",
+      "title_sv": "Stridens ö: Från invasion av Grisbukten och kärnvapenmissiler till attacker mot Havanna - vad du ska veta om spänningarna mellan USA och Kuba",
       "title_en": "Island of contention: From the Bay of Pigs invasion and nuclear missiles to strikes on Havana — what to know about U.S.-Cuba tensions",
       "summary_sv": "USA inledde attacker mot Kuba den 28 december 2026, vilket markerade den allvarligaste direkta konfrontationen mellan de två länderna sedan USA:s invasion i Grisbukten 1961. Den operationen var ett misslyckat försök att störta den kommunistiska regim som har styrt ön sedan 1950-talet.",
       "summary_en": "The United States launched strikes on Cuba on Dec. 28, 2026, marking the most serious direct confrontation between the two countries since the U.S. invasion at the Bay of Pigs in 1961. That operation was a failed attempt to overthrow the communist regime that has ruled the island since the 1950s.",
@@ -1668,8 +1749,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
-        "usa"
+        "usa",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1690,8 +1771,8 @@
       "arkiverad": false,
       "tags": [
         "Infrastruktur",
-        "Ukraina",
-        "Robotanfall"
+        "Robotanfall",
+        "Ukraina"
       ]
     },
     {
@@ -1706,10 +1787,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
-        "ukraina",
         "uk",
-        "usa"
+        "usa",
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1745,11 +1826,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "eu",
-        "usa",
-        "ryssland",
         "ukraina",
-        "uk"
+        "eu",
+        "ryssland",
+        "uk",
+        "usa"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1823,9 +1904,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
         "uk",
-        "usa"
+        "usa",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1852,7 +1933,7 @@
       "id": "evt-2026-12-28-f5c062",
       "date": "2026-12-28",
       "timestamp": "2026-12-28T15:06:00+02:00",
-      "title_sv": "Ukraina fastställer nya regler för medicinsk styrelse för soldater som befrias från fångenskap",
+      "title_sv": "Ukraina fastställer nya medicinska styrelseregler för soldater som befrias från fångenskap",
       "title_en": "Ukraine sets new medical board rules for soldiers freed from captivity",
       "summary_sv": "Ukrainas ministerkabinett har ändrat reglerna för granskning av militärmedicinska nämnder för tjänstemedlemmar som överlevt fångenskap och tortyr, sade Ukrainas premiärminister Sergii Koretskyi den 28 december.",
       "summary_en": "Ukraine's Cabinet of Ministers has changed the rules for military medical board reviews for service members who survived captivity and torture, Ukrainian Prime Minister Sergii Koretskyi said on Dec. 28.",
@@ -1860,8 +1941,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1896,9 +1977,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
+        "usa",
         "ukraina",
-        "usa"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1933,10 +2014,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
-        "ukraina",
         "uk",
-        "usa"
+        "usa",
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2665,10 +2746,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "ryssland",
-        "ukraina",
         "uk",
-        "usa"
+        "usa",
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2688,9 +2769,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
+        "Drönare",
         "Krym",
-        "Ukraina",
-        "Drönare"
+        "Ukraina"
       ]
     },
     {
@@ -2742,11 +2823,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "eu",
-        "usa",
-        "ryssland",
         "ukraina",
-        "uk"
+        "eu",
+        "ryssland",
+        "uk",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -3315,10 +3396,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ryssland",
-        "ukraina",
         "eu",
-        "usa"
+        "usa",
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -3338,9 +3419,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
+        "Polen",
         "Drönare",
-        "Polen"
+        "Ukraina"
       ]
     },
     {
@@ -3389,13 +3470,13 @@
       "title_sv": "USA har attackerat Kuba – detta har hänt",
       "title_en": "The US has attacked Cuba - this has happened",
       "summary_sv": "USA har attackerat Kubas huvudstad Havanna. Enligt president Donald Trump rör det sig om en precisionsattack med syfte att slå ut offensiva drönare och robotar. Detta vet vi om händelsen.",
-      "summary_en": "The US has attacked the Cuban capital, Havana. According to President Donald Trump, it is a precision attack aimed at knocking out offensive drones and robots. This is what we know about the incident.",
+      "summary_en": "The US has attacked the Cuban capital, Havana. According to President Donald Trump, it is a precision attack aimed at knocking out offensive drones and robots. This is what we know about the event.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
-        "usa"
+        "usa",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -3415,9 +3496,9 @@
       "kallkategori": "Svensk Public Service",
       "arkiverad": false,
       "tags": [
+        "Drönare",
         "Robotanfall",
-        "Ukraina",
-        "Drönare"
+        "Ukraina"
       ]
     },
     {
@@ -4247,9 +4328,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
+        "uk",
         "ukraina",
-        "uk"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "operationellt_mal",
@@ -4269,9 +4350,9 @@
       "kallkategori": "Militäranalytiker & författare",
       "arkiverad": false,
       "tags": [
+        "Drönare",
         "Robotanfall",
-        "Ukraina",
-        "Drönare"
+        "Ukraina"
       ]
     },
     {
@@ -4682,10 +4763,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ukraina",
-        "eu",
         "uk",
-        "usa"
+        "usa",
+        "ukraina",
+        "eu"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -4794,11 +4875,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "eu",
-        "usa",
-        "ryssland",
         "ukraina",
-        "uk"
+        "eu",
+        "ryssland",
+        "uk",
+        "usa"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -4818,11 +4899,11 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
         "Drönare",
-        "Charkiv",
         "Civila mål",
-        "Robotanfall"
+        "Robotanfall",
+        "Ukraina",
+        "Charkiv"
       ]
     }
   ],
