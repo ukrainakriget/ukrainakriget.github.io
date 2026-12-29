@@ -1,7 +1,55 @@
 {
-  "total_archived_events": 11056,
-  "last_archived_rotation": "2026-12-29T04:58:43.060952+00:00",
+  "total_archived_events": 11058,
+  "last_archived_rotation": "2026-12-29T05:02:51.918411+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-28-64ed92",
+      "date": "2026-12-28",
+      "timestamp": "2026-12-28T07:02:00+02:00",
+      "title_sv": "Droneattack skadar byggnader i Kyjivs Dniprovskyi-distrikt",
+      "title_en": "Drone attack damages buildings in Kyiv’s Dniprovskyi district",
+      "summary_sv": "En icke-bostadsbyggnad har skadats efter en flygattack av ryska styrkor i Dniprovskyi-distriktet i huvudstaden.",
+      "summary_en": "A non-residential building has been damaged following an air strike by Russian forces in the Dniprovskyi district of the capital.",
+      "location_name": "Kyjiv",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ukraina",
+        "usa",
+        "ryssland"
+      ],
+      "syfte": {
+        "kategori": "akta_syfte",
+        "beskrivning_sv": "Äkta syfte: Terrorisering och psykologisk utmattning av civilbefolkningen i urbana områden.",
+        "beskrivning_en": "Underlying purpose: Psychological attrition and terrorizing the civilian urban populace."
+      },
+      "egenskaper_anfallsmal": "helt_civila",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "bekraftad",
+        "motivering_sv": "Bekräftad av 2 samstämmiga rapporter från Ukrinform samt räddningstjänsten DSNS.",
+        "motivering_en": "Confirmed by 2 corroborating reports from Ukrinform and official emergency services."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4199446-drone-attack-damages-buildings-in-kyivs-dnipro-district.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Civila mål",
+        "Drönare",
+        "Kyjiv",
+        "Ukraina"
+      ],
+      "relaterade_kallor": [
+        {
+          "kalla": "Ukrinform",
+          "titel": "Droneattack skadar byggnader i Kyjivs Dniprovsky-distrikt",
+          "url": "https://www.ukrinform.net/rubric-ato/4199446-drone-attack-damages-buildings-in-kyivs-dnipro-district.html"
+        }
+      ],
+      "cluster_count": 2
+    },
     {
       "id": "evt-2026-12-28-47c0c9",
       "date": "2026-12-28",
@@ -74,6 +122,44 @@
       "kalla": "Ukrinform",
       "kallurl": "https://www.ukrinform.net/rubric-economy/4199404-uk-prime-minister-vows-to-step-up-efforts-to-unlock-frozen-russian-assets-for-ukraine.html",
       "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina"
+      ]
+    },
+    {
+      "id": "evt-2026-12-28-274ade",
+      "date": "2026-12-28",
+      "timestamp": "2026-12-28T05:00:11+00:00",
+      "title_sv": "Fotografierna som definierade 2026 – och berättelserna bakom dem",
+      "title_en": "The photographs that defined 2026 – and the stories behind them",
+      "summary_sv": "Eftersom nedfallet från Epstein-filerna ledde till arresteringar rasade bränder genom Europa och konflikterna i Gaza och Ukraina fortsatte. Ändå fanns det glädje och förundran att finna.",
+      "summary_en": "As the fallout from the Epstein files led to arrests, fires raged through Europe and the conflicts in Gaza and Ukraine continued. Still, there was joy and wonder to be found.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "eu_ees",
+      "parter_intressenter": [
+        "usa",
+        "uk",
+        "eu",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "The Guardian (Ukraine)",
+      "kallurl": "https://www.theguardian.com/lifeandstyle/2026/dec/28/photographs-defined-2026-stories-behind-them",
+      "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
         "Ukraina"
@@ -203,10 +289,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "eu",
-        "ukraina",
         "usa",
         "uk",
+        "ukraina",
+        "eu",
         "ryssland"
       ],
       "syfte": {
@@ -227,10 +313,10 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
+        "Drönare",
         "Robotanfall",
         "Charkiv",
         "Civila mål",
-        "Drönare",
         "Ukraina"
       ]
     },
@@ -392,10 +478,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
         "usa",
+        "ryssland",
         "uk",
-        "ryssland"
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
