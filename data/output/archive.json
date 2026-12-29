@@ -1,7 +1,83 @@
 {
-  "total_archived_events": 11148,
-  "last_archived_rotation": "2026-12-29T16:34:04.353207+00:00",
+  "total_archived_events": 11150,
+  "last_archived_rotation": "2026-12-29T17:02:56.685432+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-28-33fd54",
+      "date": "2026-12-28",
+      "timestamp": "2026-12-28T18:58:00+02:00",
+      "title_sv": "Four people killed in Russian strike on Charkiv region",
+      "title_en": "Four people killed in Russian strike on Kharkiv region",
+      "summary_sv": "Four people were killed in a Russian strike on the town of Barvinkove in the Charkiv region on December 28.",
+      "summary_en": "Four people were killed in a Russian strike on the town of Barvinkove in the Kharkiv region on December 28.",
+      "location_name": "Charkiv",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ukraina",
+        "usa",
+        "ryssland"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4199679-four-people-killed-in-russian-strike-on-kharkiv-region.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Charkiv",
+        "Ukraina"
+      ]
+    },
+    {
+      "id": "evt-2026-12-28-1c63f3",
+      "date": "2026-12-28",
+      "timestamp": "2026-12-28T18:40:00+02:00",
+      "title_sv": "Kyiv and region unable to quickly restore power supply due to extensive damage – Ukrenergo",
+      "title_en": "Kyiv and region unable to quickly restore power supply due to extensive damage – Ukrenergo",
+      "summary_sv": "Energy workers are operating in an enhanced mode to restore stable electricity supply in Kyiv and the Kyiv region.",
+      "summary_en": "Energy workers are operating in an enhanced mode to restore stable electricity supply in Kyiv and the Kyiv region.",
+      "location_name": "Kyjiv",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "uk",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "strategiskt_mal",
+        "beskrivning_sv": "Strategiskt mål: Slå ut civil energiförsörjning och vinterberedskap.",
+        "beskrivning_en": "Strategic goal: Incapacitate civilian heating and electrical resilience ahead of winter."
+      },
+      "egenskaper_anfallsmal": "energiproduktion",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-economy/4199676-kyiv-and-region-unable-to-quickly-restore-power-supply-due-to-extensive-damage-ukrenergo.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina",
+        "Energi",
+        "Kyjiv"
+      ]
+    },
     {
       "id": "evt-2026-12-28-a88164",
       "date": "2026-12-28",
@@ -702,9 +778,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ukraina",
+        "ryssland",
         "usa",
-        "ryssland"
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -3163,9 +3239,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
+        "ryssland",
         "ukraina",
-        "uk",
-        "ryssland"
+        "uk"
       ],
       "syfte": {
         "kategori": "operationellt_mal",
@@ -3185,8 +3261,8 @@
       "kallkategori": "Militäranalytiker & författare",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
         "Robotanfall",
+        "Ukraina",
         "Drönare"
       ]
     },
