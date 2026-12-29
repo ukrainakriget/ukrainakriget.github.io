@@ -1,7 +1,48 @@
 {
-  "total_archived_events": 11166,
-  "last_archived_rotation": "2026-12-29T19:32:51.923150+00:00",
+  "total_archived_events": 11167,
+  "last_archived_rotation": "2026-12-29T20:02:46.084741+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-28-498d70",
+      "date": "2026-12-28",
+      "timestamp": "2026-12-28T21:33:00+02:00",
+      "title_sv": "Ukrainas försvarsministerium analyserar hur Ryssland utnyttjade julens vapenvila",
+      "title_en": "Ukraine’s Defense Ministry analyzes how Russia exploited Christmas ceasefire",
+      "summary_sv": "Ryssland tillbringade tio dagar med att lagra missiler inför vapenvilan som tillkännagavs på kvällen den 23 december, för att förbereda en massiv attack mot Ukrainas energiinfrastruktur, Kyjivs vattenförsörjning, broar över floden Dnipro och dammen i Kyjivs vattenkraftverk.",
+      "summary_en": "Russia spent ten days stockpiling missiles ahead of the ceasefire announced on the evening of December 23, preparing a massive attack on Ukraine’s energy infrastructure, Kyiv’s water supply, bridges across the Dnipro River, and the dam of the Kyiv Hydroelectric Power Plant.",
+      "location_name": "Kyjiv",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "ukraina",
+        "usa",
+        "ryssland",
+        "uk"
+      ],
+      "syfte": {
+        "kategori": "strategiskt_mal",
+        "beskrivning_sv": "Strategiskt mål: Slå ut civil energiförsörjning och vinterberedskap.",
+        "beskrivning_en": "Strategic goal: Incapacitate civilian heating and electrical resilience ahead of winter."
+      },
+      "egenskaper_anfallsmal": "energiproduktion",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4199738-ukraines-defense-ministry-analyzes-how-russia-exploited-christmas-ceasefire.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Kyjiv",
+        "Robotanfall",
+        "Energi",
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-28-37fe12",
       "date": "2026-12-28",
@@ -1401,9 +1442,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
+        "ryssland",
         "ukraina",
-        "usa",
-        "ryssland"
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
