@@ -1,7 +1,45 @@
 {
-  "total_archived_events": 11139,
-  "last_archived_rotation": "2026-12-29T15:06:39.533535+00:00",
+  "total_archived_events": 11141,
+  "last_archived_rotation": "2026-12-29T15:36:04.803989+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-28-efe47d",
+      "date": "2026-12-28",
+      "timestamp": "2026-12-28T17:32:00+02:00",
+      "title_sv": "General Staff confirms strike on Smolensk aircraft factory producing missiles used to attack Ukraine",
+      "title_en": "General Staff confirms strike on Smolensk aircraft factory producing missiles used to attack Ukraine",
+      "summary_sv": "On the night of 28 December, the Ukrainian Defence Forces struck the Smolensk Aviation Plant, which manufactures missiles – including the Kh-59 and Kh-101 – used in attacks on Ukraine.",
+      "summary_en": "On the night of 28 December, the Ukrainian Defence Forces struck the Smolensk Aviation Plant, which manufactures missiles – including the Kh-59 and Kh-101 – used in attacks on Ukraine.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "uk",
+        "usa",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "operationellt_mal",
+        "beskrivning_sv": "Operationellt mål: Slå ut motståndarens drivmedels- och ammunitionsreserver.",
+        "beskrivning_en": "Operational goal: Sever adversary fuel stockpiles and munition supply chains."
+      },
+      "egenskaper_anfallsmal": "krigsmaterielproduktion",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4199653-general-staff-confirms-strike-on-smolensk-aircraft-factory-producing-missiles-used-to-attack-ukraine.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Robotanfall",
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-28-2fa7f7",
       "date": "2026-12-28",
@@ -380,6 +418,43 @@
       "arkiverad": true,
       "tags": [
         "Infrastruktur",
+        "Ukraina"
+      ]
+    },
+    {
+      "id": "evt-2026-12-28-f7a2cb",
+      "date": "2026-12-28",
+      "timestamp": "2026-12-28T15:26:43+00:00",
+      "title_sv": "What Russia thinks of US strikes on Cuba",
+      "title_en": "What Russia thinks of US strikes on Cuba",
+      "summary_sv": "BBC's Steve Rosenberg breaks down Moscow's response to US strikes on Cuba, which President Trump has described as a \"precision strike\".",
+      "summary_en": "BBC's Steve Rosenberg breaks down Moscow's response to US strikes on Cuba, which President Trump has described as a \"precision strike\".",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "ryssland",
+      "parter_intressenter": [
+        "ryssland",
+        "usa",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "BBC News (Europe)",
+      "kallurl": "https://www.bbc.co.uk/news/videos/c6744epz0vk0o?at_medium=RSS&at_campaign=rss",
+      "kallkategori": "Internationellt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
         "Ukraina"
       ]
     },
@@ -2819,9 +2894,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
+        "ryssland",
         "uk",
-        "ukraina",
-        "ryssland"
+        "ukraina"
       ],
       "syfte": {
         "kategori": "operationellt_mal",
@@ -2842,8 +2917,8 @@
       "arkiverad": true,
       "tags": [
         "Ukraina",
-        "Robotanfall",
-        "Drönare"
+        "Drönare",
+        "Robotanfall"
       ]
     },
     {
@@ -3254,10 +3329,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "usa",
         "eu",
-        "ukraina",
-        "uk"
+        "usa",
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
