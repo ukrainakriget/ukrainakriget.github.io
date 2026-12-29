@@ -1,7 +1,46 @@
 {
-  "total_archived_events": 11054,
-  "last_archived_rotation": "2026-12-29T03:32:32.278082+00:00",
+  "total_archived_events": 11055,
+  "last_archived_rotation": "2026-12-29T04:02:42.406024+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-28-f518ec",
+      "date": "2026-12-28",
+      "timestamp": "2026-12-28T05:36:00+02:00",
+      "title_sv": "UK Prime Minister vows to step up efforts to unlock frozen Russian assets for Ukraine",
+      "title_en": "UK Prime Minister vows to step up efforts to unlock frozen Russian assets for Ukraine",
+      "summary_sv": "UK Prime Minister Andy Burnham has pledged to intensify efforts to secure European backing for giving Ukraine access to £223 billion worth of frozen Russian assets.",
+      "summary_en": "UK Prime Minister Andy Burnham has pledged to intensify efforts to secure European backing for giving Ukraine access to £223 billion worth of frozen Russian assets.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "eu_ees",
+      "parter_intressenter": [
+        "usa",
+        "ryssland",
+        "eu",
+        "ukraina",
+        "uk"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-economy/4199404-uk-prime-minister-vows-to-step-up-efforts-to-unlock-frozen-russian-assets-for-ukraine.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-28-04ae54",
       "date": "2026-12-28",
@@ -126,11 +165,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "ukraina",
+        "ryssland",
+        "usa",
         "uk",
         "eu",
-        "ryssland",
-        "usa"
+        "ukraina"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -150,11 +189,11 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Drönare",
         "Civila mål",
-        "Ukraina",
         "Robotanfall",
-        "Charkiv"
+        "Drönare",
+        "Charkiv",
+        "Ukraina"
       ]
     },
     {
@@ -315,9 +354,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
+        "ryssland",
         "ukraina",
         "uk",
-        "ryssland",
         "usa"
       ],
       "syfte": {
