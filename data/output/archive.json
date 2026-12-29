@@ -1,7 +1,47 @@
 {
-  "total_archived_events": 11158,
-  "last_archived_rotation": "2026-12-29T18:32:47.549983+00:00",
+  "total_archived_events": 11160,
+  "last_archived_rotation": "2026-12-29T18:48:58.548577+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-28-282862",
+      "date": "2026-12-28",
+      "timestamp": "2026-12-28T20:40:00+02:00",
+      "title_sv": "Ukraine strikes Russian Pantsir-S2 system near Adler, drone hub in Donetsk",
+      "title_en": "Ukraine strikes Russian Pantsir-S2 system near Adler, drone hub in Donetsk",
+      "summary_sv": "Ukraine's Defense Forces struck several key Russian military targets overnight on December 28 in Russia's Krasnodar Krai and in temporarily occupied parts of the Donetsk and Charkiv regions.",
+      "summary_en": "Ukraine's Defense Forces struck several key Russian military targets overnight on December 28 in Russia's Krasnodar Krai and in temporarily occupied parts of the Donetsk and Kharkiv regions.",
+      "location_name": "Charkiv",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "ockuperade_ukraina",
+      "parter_intressenter": [
+        "uk",
+        "ryssland",
+        "usa",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4199704-ukraine-strikes-russian-pantsirs2-system-near-adler-drone-hub-in-donetsk.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina",
+        "Charkiv",
+        "Drönare"
+      ]
+    },
     {
       "id": "evt-2026-12-28-5adf02",
       "date": "2026-12-28",
@@ -265,6 +305,46 @@
         "Ukraina",
         "Energi",
         "Kyjiv"
+      ]
+    },
+    {
+      "id": "evt-2026-12-28-542f6a",
+      "date": "2026-12-28",
+      "timestamp": "2026-12-28T18:39:09+00:00",
+      "title_sv": "Ryssland ställer in ungefär fem typer av störsändare mot Starlink på Ukrainas drönare, säger presidentens tekniska rådgivare \"Flash\". Den första var helt kinesisktillverkad",
+      "title_en": "Russia fields about five types of jammers against Starlink on Ukraine’s drones, president tech adviser “Flash” says. First was entirely Chinese-made",
+      "summary_sv": "Senare \"inhemska\" versioner körs fortfarande på en kinesisk förstärkare som förbränner 600 watt för att släcka 100.",
+      "summary_en": "Later \"domestic\" versions still run on a Chinese amplifier that burns 600 watts to put out 100.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "usa",
+        "ryssland",
+        "ukraina",
+        "kina",
+        "uk"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Euromaidan Press",
+      "kallurl": "https://euromaidanpress.com/2026/12/28/russia-fields-about-five-types-of-jammers-against-starlink-on-ukraines-drones-president-tech-adviser-flash-says-first-was-entirely-chinese-made/",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina",
+        "Drönare"
       ]
     },
     {
@@ -3549,8 +3629,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "uk",
         "ryssland",
+        "uk",
         "ukraina"
       ],
       "syfte": {
