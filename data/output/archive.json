@@ -1,7 +1,46 @@
 {
-  "total_archived_events": 11216,
-  "last_archived_rotation": "2026-12-30T09:55:49.720742+00:00",
+  "total_archived_events": 11217,
+  "last_archived_rotation": "2026-12-30T10:03:31.557755+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-29-fc7522",
+      "date": "2026-12-29",
+      "timestamp": "2026-12-29T11:57:00+02:00",
+      "title_sv": "ID check turns violent in Kyiv as AWOL soldier stabs draft officer in face, back, and chest",
+      "title_en": "ID check turns violent in Kyiv as AWOL soldier stabs draft officer in face, back, and chest",
+      "summary_sv": "Kyiv police detained a 26-year-old AWOL soldier suspected of stabbing a 38-year-old recruitment officer in the Obolonskyi district during a military ID check, Ukraine's National Police reported on Dec. 29.",
+      "summary_en": "Kyiv police detained a 26-year-old AWOL soldier suspected of stabbing a 38-year-old recruitment officer in the Obolonskyi district during a military ID check, Ukraine's National Police reported on Dec. 29.",
+      "location_name": "Kyjiv",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "uk",
+        "ukraina",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "The New Voice of Ukraine",
+      "kallurl": "https://english.nv.ua/nation/kyiv-recruitment-office-employee-stabbed-during-document-check-50671672.html",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina",
+        "Infrastruktur",
+        "Kyjiv"
+      ]
+    },
     {
       "id": "evt-2026-12-29-9f02cc",
       "date": "2026-12-29",
@@ -824,9 +863,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
+        "ukraina",
         "uk",
-        "ryssland",
-        "ukraina"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -846,9 +885,9 @@
       "kallkategori": "Militäranalytiker & författare",
       "arkiverad": true,
       "tags": [
-        "Kyjiv",
+        "Infrastruktur",
         "Ukraina",
-        "Infrastruktur"
+        "Kyjiv"
       ]
     },
     {
@@ -1246,9 +1285,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "uk",
         "usa",
         "ukraina",
+        "uk",
         "ryssland"
       ],
       "syfte": {
@@ -1459,17 +1498,17 @@
       "timestamp": "2026-12-29T01:01:16+00:00",
       "title_sv": "Krigsbriefing i Ukraina: Putin erkänner att rysk missil kom in i Finland i en \"oavsiktlig incident\"",
       "title_en": "Ukraine war briefing: Putin admits Russian missile entered Finland in ‘unintentional incident’",
-      "summary_sv": "Den ryske presidenten säger att missilen korsade Finland på grund av \"tekniskt fel\"; Ukraina attackerar rysk luftvärnsanläggning och drönarhamn.",
+      "summary_sv": "Rysslands president säger att missilen korsade Finland på grund av \"tekniskt fel\"; Ukraina attackerar rysk luftvärnsanläggning och drönarhamn.",
       "summary_en": "Russian president says missile crossed Finland due to ‘technical malfunction’; Ukraine strikes Russian anti-aircraft facility and drone port.",
       "location_name": "Kyjiv",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "usa",
         "uk",
+        "eu",
         "ryssland",
         "ukraina",
-        "eu"
+        "usa"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1489,8 +1528,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Energi",
         "Ukraina",
+        "Energi",
         "Robotanfall",
         "Drönare",
         "Kyjiv"
