@@ -1,7 +1,46 @@
 {
-  "total_archived_events": 11184,
-  "last_archived_rotation": "2026-12-30T04:35:49.189188+00:00",
+  "total_archived_events": 11185,
+  "last_archived_rotation": "2026-12-30T05:06:05.050176+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-29-664815",
+      "date": "2026-12-29",
+      "timestamp": "2026-12-29T06:50:00+02:00",
+      "title_sv": "Ukrainas drönare orsakade över 400 000 ryska offer 2026",
+      "title_en": "Ukraine’s drones inflict over 400,000 Russian casualties in 2026",
+      "summary_sv": "Ukrainas försvarsstyrkor har dödat eller skadat mer än 401 000 rysk militär personal som använder drönare sedan början av 2026.",
+      "summary_en": "Ukraine’s Defense Forces have killed or wounded more than 401,000 Russian military personnel using drones since the start of 2026.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "ukraina",
+        "usa",
+        "uk",
+        "ryssland"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4199783-ukraines-drones-inflict-over-400000-russian-casualties-in-2026.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Drönare",
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-29-69537c",
       "date": "2026-12-29",
@@ -231,11 +270,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "usa",
-        "ukraina",
         "eu",
-        "uk",
-        "ryssland"
+        "ukraina",
+        "usa",
+        "ryssland",
+        "uk"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -256,10 +295,10 @@
       "arkiverad": true,
       "tags": [
         "Drönare",
+        "Ukraina",
         "Energi",
-        "Kyjiv",
         "Robotanfall",
-        "Ukraina"
+        "Kyjiv"
       ]
     },
     {
@@ -891,9 +930,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "usa",
+        "ryssland",
         "ukraina",
-        "ryssland"
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -913,8 +952,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Robotanfall"
+        "Robotanfall",
+        "Ukraina"
       ]
     },
     {
