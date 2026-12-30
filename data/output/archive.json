@@ -1,7 +1,123 @@
 {
-  "total_archived_events": 11217,
-  "last_archived_rotation": "2026-12-30T10:03:31.557755+00:00",
+  "total_archived_events": 11220,
+  "last_archived_rotation": "2026-12-30T10:33:01.866656+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-29-15c1d4",
+      "date": "2026-12-29",
+      "timestamp": "2026-12-29T12:32:00+02:00",
+      "title_sv": "Attack på Zaporizjzja-fabriken skadar sju, dödar två",
+      "title_en": "Strike on Zaporizhzhia factory injures seven, kills two",
+      "summary_sv": "Antalet personer som skadats till följd av den ryska attacken mot Dniprovskyi-distriktet i Zaporizjzja har stigit till sju, med två dödsfall redan bekräftade.",
+      "summary_en": "The number of people injured as a result of the Russian strike on the Dniprovskyi district of Zaporizhzhia has risen to seven, with two deaths already confirmed.",
+      "location_name": "Zaporizjzja",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ukraina",
+        "usa",
+        "ryssland"
+      ],
+      "syfte": {
+        "kategori": "operationellt_mal",
+        "beskrivning_sv": "Operationellt mål: Slå ut motståndarens drivmedels- och ammunitionsreserver.",
+        "beskrivning_en": "Operational goal: Sever adversary fuel stockpiles and munition supply chains."
+      },
+      "egenskaper_anfallsmal": "krigsmaterielproduktion",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4199896-strike-on-zaporizhzhia-factory-injures-seven-kills-two.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina",
+        "Zaporizjzja"
+      ]
+    },
+    {
+      "id": "evt-2026-12-29-ab11c6",
+      "date": "2026-12-29",
+      "timestamp": "2026-12-29T12:23:00+02:00",
+      "title_sv": "Russia attacks three Zaporizjzja districts, damaging dormitory and killing civilians",
+      "title_en": "Russia attacks three Zaporizhzhia districts, damaging dormitory and killing civilians",
+      "summary_sv": "Russian forces struck three districts of Zaporizjzja on Dec. 29. People were killed and injured, said acting regional military governor Mykhailo Semikin.",
+      "summary_en": "Russian forces struck three districts of Zaporizhzhia on Dec. 29. People were killed and injured, said acting regional military governor Mykhailo Semikin.",
+      "location_name": "Zaporizjzja",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ryssland",
+        "ukraina",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "akta_syfte",
+        "beskrivning_sv": "Äkta syfte: Terrorisering och psykologisk utmattning av civilbefolkningen i urbana områden.",
+        "beskrivning_en": "Underlying purpose: Psychological attrition and terrorizing the civilian urban populace."
+      },
+      "egenskaper_anfallsmal": "helt_civila",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "The New Voice of Ukraine",
+      "kallurl": "https://english.nv.ua/nation/russian-attack-on-zaporizhzhia-kills-woman-two-men-and-wounds-several-more-50671683.html",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Zaporizjzja",
+        "Ukraina",
+        "Civila mål"
+      ]
+    },
+    {
+      "id": "evt-2026-12-29-953eb2",
+      "date": "2026-12-29",
+      "timestamp": "2026-12-29T12:06:00+02:00",
+      "title_sv": "Russia’s war against Ukraine could freeze by summer 2027 if Kyiv gains the upper hand — expert",
+      "title_en": "Russia’s war against Ukraine could freeze by summer 2027 if Kyiv gains the upper hand — expert",
+      "summary_sv": "Experts assessed for NV the prospects of an end to active hostilities in Ukraine over the coming year.",
+      "summary_en": "Experts assessed for NV the prospects of an end to active hostilities in Ukraine over the coming year.",
+      "location_name": "Kyjiv",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "uk",
+        "ryssland",
+        "ukraina",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "The New Voice of Ukraine",
+      "kallurl": "https://english.nv.ua/nation/ukraine-war-could-freeze-in-summer-2027-after-a-spring-counteroffensive-expert-predicts-50671673.html",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina",
+        "Kyjiv"
+      ]
+    },
     {
       "id": "evt-2026-12-29-fc7522",
       "date": "2026-12-29",
@@ -886,8 +1002,8 @@
       "arkiverad": true,
       "tags": [
         "Infrastruktur",
-        "Ukraina",
-        "Kyjiv"
+        "Kyjiv",
+        "Ukraina"
       ]
     },
     {
@@ -1504,11 +1620,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "uk",
-        "eu",
         "ryssland",
-        "ukraina",
-        "usa"
+        "eu",
+        "uk",
+        "usa",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1530,9 +1646,9 @@
       "tags": [
         "Ukraina",
         "Energi",
-        "Robotanfall",
+        "Kyjiv",
         "Drönare",
-        "Kyjiv"
+        "Robotanfall"
       ]
     },
     {
