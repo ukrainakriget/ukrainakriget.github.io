@@ -1,7 +1,45 @@
 {
-  "total_archived_events": 11308,
-  "last_archived_rotation": "2026-12-31T04:36:02.675855+00:00",
+  "total_archived_events": 11310,
+  "last_archived_rotation": "2026-12-31T05:05:57.979709+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-30-116d3b",
+      "date": "2026-12-30",
+      "timestamp": "2026-12-30T07:00:00+02:00",
+      "title_sv": "Klitschko rapporterar skador på raketangrepp i två Kyjiv-distrikt",
+      "title_en": "Klitschko reports rocket strike damage in two Kyiv districts",
+      "summary_sv": "Effekterna av en fientlig missilattack har rapporterats i distrikten Dnipro och Darnytsia i huvudstaden.",
+      "summary_en": "The effects of an enemy missile attack have been reported in the Dnipro and Darnytsia districts of the capital.",
+      "location_name": "Kyjiv",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4200146-klitschko-reports-rocket-strike-damage-in-two-kyiv-districts.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Infrastruktur",
+        "Ukraina",
+        "Kyjiv",
+        "Robotanfall"
+      ]
+    },
     {
       "id": "evt-2026-12-30-c7c955",
       "date": "2026-12-30",
@@ -72,6 +110,44 @@
       "kalla": "Ukrinform",
       "kallurl": "https://www.ukrinform.net/rubric-ato/4200107-madyar-says-putin-has-not-abandoned-plan-for-land-corridor-to-transnistria.html",
       "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina"
+      ]
+    },
+    {
+      "id": "evt-2026-12-30-496421",
+      "date": "2026-12-30",
+      "timestamp": "2026-12-30T05:00:12+00:00",
+      "title_sv": "‘I didn’t want to join a war’: claims of trafficking as Russian military enlists record numbers of foreign fighters",
+      "title_en": "‘I didn’t want to join a war’: claims of trafficking as Russian military enlists record numbers of foreign fighters",
+      "summary_sv": "With more than 16,000 non-Russians recruited to fight in Ukraine this year, especially from Asia and Latin America, many recruits say they were tricked into signing up As Russia’s war against Ukraine nears the end of its fifth year, an increasing number of foreign fighters from Asia, Africa and the Americas are being enlisted to plug gaps left...",
+      "summary_en": "With more than 16,000 non-Russians recruited to fight in Ukraine this year, especially from Asia and Latin America, many recruits say they were tricked into signing up As Russia’s war against Ukraine nears the end of its fifth year, an increasing number of foreign fighters from Asia, Africa and the Americas are being enlisted to plug gaps left...",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "usa",
+        "ukraina",
+        "uk",
+        "ryssland"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "The Guardian (Ukraine)",
+      "kallurl": "https://www.theguardian.com/world/2026/dec/30/russia-war-ukraine-military-foreign-fighters-recuitment-trafficking",
+      "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
         "Ukraina"
@@ -290,10 +366,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
         "usa",
         "ukraina",
-        "uk"
+        "uk",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -313,8 +389,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Kyjiv"
+        "Kyjiv",
+        "Ukraina"
       ]
     },
     {
@@ -552,10 +628,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
         "usa",
         "ukraina",
-        "uk"
+        "uk",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -575,8 +651,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Infrastruktur"
+        "Infrastruktur",
+        "Ukraina"
       ]
     },
     {
