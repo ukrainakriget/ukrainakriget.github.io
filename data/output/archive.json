@@ -1,7 +1,83 @@
 {
-  "total_archived_events": 11423,
-  "last_archived_rotation": "2026-12-31T18:04:16.663409+00:00",
+  "total_archived_events": 11425,
+  "last_archived_rotation": "2026-12-31T18:33:02.241155+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-30-42ac55",
+      "date": "2026-12-30",
+      "timestamp": "2026-12-30T20:25:00+02:00",
+      "title_sv": "Ukrainas konsulat uppmanar tysk polis att utreda skändning av Stepan Banderas grav",
+      "title_en": "Ukraine’s consulate urges German police to investigate desecration of Stepan Bandera’s grave",
+      "summary_sv": "Den ukrainske nationalistledaren Stepan Banderas grav skändades i München, Tyskland, vilket fick Ukrainas generalkonsulat att uppmana polisen att identifiera och åtala de ansvariga, rapporterade konsulatet den 29 december.",
+      "summary_en": "The grave of Ukrainian nationalist leader Stepan Bandera was desecrated in Munich, Germany, prompting Ukraine’s consulate general to call on police to identify and prosecute those responsible, the consulate reported on Dec. 29.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "eu_ees",
+      "parter_intressenter": [
+        "ukraina",
+        "uk"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "The New Voice of Ukraine",
+      "kallurl": "https://english.nv.ua/nation/stepan-bandera-s-grave-desecrated-in-munich-germany-50672177.html",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Infrastruktur",
+        "Ukraina"
+      ]
+    },
+    {
+      "id": "evt-2026-12-30-1d8099",
+      "date": "2026-12-30",
+      "timestamp": "2026-12-30T20:18:00+02:00",
+      "title_sv": "Utbredda strömavbrott drabbade Kyjiv och omgivande områden",
+      "title_en": "Widespread blackouts hit Kyiv and surrounding areas",
+      "summary_sv": "Sju distrikt i Kyjiv är fortfarande utan elektricitet på grund av nödavbrott orsakade av ryska attacker, medan flera omgivande områden också har lämnats utan ström.",
+      "summary_en": "Seven districts of Kyiv remain without electricity due to emergency outages caused by Russian attacks, while several surrounding areas have also been left without power.",
+      "location_name": "Kyjiv",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "ryssland",
+        "ukraina",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "strategiskt_mal",
+        "beskrivning_sv": "Strategiskt mål: Slå ut civil energiförsörjning och vinterberedskap.",
+        "beskrivning_en": "Strategic goal: Incapacitate civilian heating and electrical resilience ahead of winter."
+      },
+      "egenskaper_anfallsmal": "energiproduktion",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-economy/4200428-widespread-blackouts-hit-kyiv-and-surrounding-areas.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina",
+        "Energi",
+        "Kyjiv"
+      ]
+    },
     {
       "id": "evt-2026-12-30-71c05f",
       "date": "2026-12-30",
@@ -1832,9 +1908,9 @@
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
         "ukraina",
-        "uk",
+        "ryssland",
         "usa",
-        "ryssland"
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1854,17 +1930,17 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Krym",
+        "Ukraina",
         "Drönare",
         "Infrastruktur",
-        "Ukraina"
+        "Krym"
       ]
     },
     {
       "id": "evt-2026-12-30-ca3e35",
       "date": "2026-12-30",
       "timestamp": "2026-12-30T13:33:43+00:00",
-      "title_sv": "Ryssland sysslar med Ukrainas ståljättar och blockerar Odesas hamnar. Den ekonomiska nedgången 2026 kommer sannolikt att bli djupare än prognosen i oktober, säger tankesmedjan Kyjiv",
+      "title_sv": "Ryssland ställer Ukrainas ståljättar på tomgång och blockerar Odesas hamnar. Den ekonomiska nedgången 2026 kommer sannolikt att bli djupare än prognosen i oktober, säger tankesmedjan Kyjiv",
       "title_en": "Russia idles Ukraine’s steel giants and blockades Odesa’s ports. 2026 economic slump will likely be deeper than forecast in October, Kyiv think tank says",
       "summary_sv": "Odesas hamnar flyttade 261 000 ton last under första halvan av december, mot 3 miljoner ett år tidigare, efter att ryska attacker drev bort fartyg.",
       "summary_en": "Odesa's ports moved 261,000 tons of cargo in the first half of December, against 3 million a year earlier, after Russian attacks drove ships away.",
@@ -1873,9 +1949,9 @@
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
         "ukraina",
-        "uk",
+        "ryssland",
         "usa",
-        "ryssland"
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1895,9 +1971,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
+        "Ukraina",
         "Kyjiv",
-        "Infrastruktur",
-        "Ukraina"
+        "Infrastruktur"
       ]
     },
     {
@@ -2264,11 +2340,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
-        "ryssland",
         "uk",
+        "eu",
         "usa",
         "ukraina",
-        "eu"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2288,10 +2364,10 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Polen",
+        "Ukraina",
         "Robotanfall",
-        "Luftförsvar",
-        "Ukraina"
+        "Polen",
+        "Luftförsvar"
       ]
     },
     {
@@ -2348,9 +2424,9 @@
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
         "ukraina",
-        "uk",
+        "ryssland",
         "usa",
-        "ryssland"
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2370,8 +2446,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Infrastruktur",
-        "Ukraina"
+        "Ukraina",
+        "Infrastruktur"
       ]
     },
     {
@@ -2739,9 +2815,9 @@
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
         "ukraina",
-        "uk",
+        "ryssland",
         "usa",
-        "ryssland"
+        "uk"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -2761,8 +2837,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Civila mål",
-        "Ukraina"
+        "Ukraina",
+        "Civila mål"
       ]
     },
     {
@@ -2854,10 +2930,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ukraina",
         "kina",
-        "usa",
-        "ryssland"
+        "ukraina",
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2877,8 +2953,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Kyjiv",
-        "Ukraina"
+        "Ukraina",
+        "Kyjiv"
       ]
     },
     {
@@ -3088,9 +3164,9 @@
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
         "ukraina",
-        "uk",
+        "ryssland",
         "usa",
-        "ryssland"
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -3110,10 +3186,10 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Krym",
+        "Ukraina",
         "Drönare",
         "Infrastruktur",
-        "Ukraina"
+        "Krym"
       ]
     },
     {
@@ -3195,17 +3271,17 @@
       "timestamp": "2026-12-30T11:01:49+00:00",
       "title_sv": "EU förbjuder helt rysk flytande gas från den 1 januari. Moskvas flaggskepp Arctic-fabrik förlorar marknad som tog cirka 80 % av sin last i år",
       "title_en": "EU fully bans Russian liquefied gas from 1 January. Moscow’s flagship Arctic plant loses market that took about 80% of its cargo this year",
-      "summary_sv": "Moskva hävdar att det har nya köpare, men Asien är en längre resa, och ett förbud i Storbritannien som utökas samma dag begränsar brittiska försäkringar för dessa resor.",
+      "summary_sv": "Moskva hävdar att de har nya köpare, men Asien är en längre resa, och ett förbud i Storbritannien som utökas samma dag begränsar brittiska försäkringar för dessa resor.",
       "summary_en": "Moscow claims it has new buyers, but Asia is a longer voyage, and a UK ban widening the same day restricts British insurance for those trips.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ryssland",
         "uk",
+        "eu",
         "usa",
         "ukraina",
-        "eu"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -4046,9 +4122,9 @@
       "id": "evt-2026-12-30-c65450",
       "date": "2026-12-30",
       "timestamp": "2026-12-30T09:00:16+00:00",
-      "title_sv": "Revellers, guerillas, bathers and a bobsleigh: the Guardian’s best photographs of 2026",
+      "title_sv": "Fester, gerilla, badgäster och en bobsläde: The Guardians bästa fotografier 2026",
       "title_en": "Revellers, guerillas, bathers and a bobsleigh: the Guardian’s best photographs of 2026",
-      "summary_sv": "Guardian photographers document life across the world this year in a selection of some our favourite commissioned work Protests, bushfires and the Dolly Parton festival: Guardian Australia’s best photos of 2026",
+      "summary_sv": "Guardian-fotografer dokumenterar livet över hela världen i år i ett urval av några av våra favoritbeställningsverk Protests, bushfires and the Dolly Parton festival: Guardian Australia's best photos of 2026",
       "summary_en": "Guardian photographers document life across the world this year in a selection of some our favourite commissioned work Protests, bushfires and the Dolly Parton festival: Guardian Australia’s best photos of 2026",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
@@ -4284,8 +4360,8 @@
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
         "ukraina",
-        "uk",
-        "ryssland"
+        "ryssland",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -4305,8 +4381,8 @@
       "kallkategori": "Militäranalytiker & författare",
       "arkiverad": true,
       "tags": [
-        "Kyjiv",
-        "Ukraina"
+        "Ukraina",
+        "Kyjiv"
       ]
     },
     {
