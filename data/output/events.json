@@ -1,12 +1,51 @@
 {
-  "last_updated": "2026-12-31T02:02:18.795884+00:00",
+  "last_updated": "2026-12-31T02:38:53.881420+00:00",
   "total_active_events": 139,
   "events": [
+    {
+      "id": "evt-2026-12-31-a6d231",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T03:42:00+02:00",
+      "title_sv": "Ukrainas underrättelsetjänst avslöjar komponenter och tillverkare av ryska Kh-69-missiler",
+      "title_en": "Ukraine’s intelligence reveals components and manufacturers of Russian Kh-69 missile",
+      "summary_sv": "Ukrainas försvarsunderrättelsetjänst (HUR) har släppt detaljer om komponenterna som används i Rysslands kryssningsmissil Kh-69 och de företag som är involverade i dess tillverkning.",
+      "summary_en": "Ukraine’s Defense Intelligence (HUR) has released details of the components used in Russia’s Kh-69 cruise missile and the companies involved in its production.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ryssland",
+        "uk",
+        "ukraina",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4200298-ukraines-intelligence-reveals-components-and-manufacturers-of-russian-kh69-missile.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": false,
+      "tags": [
+        "Ukraina",
+        "Robotanfall"
+      ]
+    },
     {
       "id": "evt-2026-12-31-e5b816",
       "date": "2026-12-31",
       "timestamp": "2026-12-31T02:37:00+02:00",
-      "title_sv": "Ukrainska gränsvakter förstör det ryska Murom-M övervakningssystemet i södra Ukraina",
+      "title_sv": "Ukrainska gränsvakter förstör det ryska Murom-M-övervakningssystemet i södra Ukraina",
       "title_en": "Ukrainian border guards destroy Russian Murom-M surveillance system in Southern Ukraine",
       "summary_sv": "Personal från den ukrainska statens gränsbevakningstjänst har använt attackdrönare för att förstöra ett ryskt Murom-M övervakningssystem, antennutrustning och fiendens elektroniska krigföringstillgångar i Dniproflodens del av fronten.",
       "summary_en": "Ukrainian State Border Guard Service personnel have used strike drones to destroy a Russian Murom-M surveillance system, antenna equipment and enemy electronic warfare assets in the Dnipro River sector of the front.",
@@ -15,8 +54,8 @@
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
         "ryssland",
-        "ukraina",
         "uk",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -38,15 +77,15 @@
       "arkiverad": false,
       "tags": [
         "Ukraina",
-        "Dnipro",
-        "Drönare"
+        "Drönare",
+        "Dnipro"
       ]
     },
     {
       "id": "evt-2026-12-31-f58e6f",
       "date": "2026-12-31",
       "timestamp": "2026-12-31T01:32:00+02:00",
-      "title_sv": "Khmelnytskyi-regionen överlämnar fem fordon värda UAH 11,7 miljoner till AFU",
+      "title_sv": "Khmelnytskyi-regionen lämnar över fem fordon värda UAH 11,7 miljoner till AFU",
       "title_en": "Khmelnytskyi region hands over five vehicles worth UAH 11.7M to AFU",
       "summary_sv": "Khmelnytskyi-regionen har överlämnat fem fordon värda nästan 11,7 miljoner UAH till enheter inom Ukrainas väpnade styrkor.",
       "summary_en": "The Khmelnytskyi region has handed over five vehicles worth nearly UAH 11.7 million to units of the Armed Forces of Ukraine.",
@@ -54,8 +93,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -82,7 +121,7 @@
       "id": "evt-2026-12-31-27dbc4",
       "date": "2026-12-31",
       "timestamp": "2026-12-31T01:08:01+00:00",
-      "title_sv": "Ukrainas krigsgenomgång: Nyårsstilleståndet inleds efter fångväxling och dödliga attacker",
+      "title_sv": "Krigsbriefing i Ukraina: Nyårsstilleståndet inleds efter fångväxling och dödliga attacker",
       "title_en": "Ukraine war briefing: New Year truce begins after prisoner exchange and deadly strikes",
       "summary_sv": "När fångar väntade på att bli bussade över gränsen inför den 48 timmar långa vapenvilan, slog Ryssland till mot Ukraina med flygattacker.",
       "summary_en": "As prisoners were waiting to be bussed across the border ahead of the 48-hour ceasefire, Russia pounded Ukraine with air strikes.",
@@ -90,11 +129,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ryssland",
-        "uk",
         "ukraina",
         "usa",
-        "eu"
+        "eu",
+        "ryssland",
+        "uk"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -114,11 +153,11 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": false,
       "tags": [
+        "Kyjiv",
+        "Drönare",
         "Robotanfall",
         "Ukraina",
-        "Kyjiv",
-        "Civila mål",
-        "Drönare"
+        "Civila mål"
       ]
     },
     {
@@ -196,7 +235,7 @@
       "id": "evt-2026-12-30-54cb02",
       "date": "2026-12-30",
       "timestamp": "2026-12-30T23:18:16+00:00",
-      "title_sv": "Ukraina drabbats av en enorm missil- och drönsattack strax innan eldupphöret inleddes",
+      "title_sv": "Ukraina drabbades av enorma missil- och dröneattack strax innan eldupphöret inleddes",
       "title_en": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
       "summary_sv": "Ryska attacker kom när Trump sa att samtalet med Putin hade lämnat honom med en \"stark känsla\" av att Moskva ville avsluta kriget. Ryssland har inlett en enorm missil- och drönsattack mot Ukraina, strax innan den andra av tre korta vapenvila som markerar jul- och nyårshelgerna började på onsdagen.",
       "summary_en": "Russian attacks came as Trump said call with Putin had left him with ‘strong feeling’ that Moscow wanted to end war Russia has launched a huge missile and drone attack on Ukraine, shortly before the second of three short ceasefires marking the Christmas and new year holidays began on Wednesday.The latest deadly Russian strikes were continuing...",
@@ -205,8 +244,8 @@
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
         "ryssland",
-        "ukraina",
         "uk",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -245,8 +284,8 @@
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
         "ryssland",
-        "ukraina",
         "uk",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -306,8 +345,8 @@
       "arkiverad": false,
       "tags": [
         "Ukraina",
-        "Cherson",
-        "Drönare"
+        "Drönare",
+        "Cherson"
       ]
     },
     {
@@ -352,7 +391,7 @@
       "id": "evt-2026-12-30-dd78ec",
       "date": "2026-12-30",
       "timestamp": "2026-12-30T22:19:00+02:00",
-      "title_sv": "Rysk FPV-drönareattack på minibuss i Sloviansk skadar fem",
+      "title_sv": "Rysk FPV drönarattack på minibuss i Sloviansk skadar fem",
       "title_en": "Russian FPV drone strike on minibus in Sloviansk injures five",
       "summary_sv": "Ryska styrkor har attackerat en civil minibuss med en FPV-drönare i Sloviansk, Donetsk-regionen och skadat fem personer.",
       "summary_en": "Russian forces have attacked a civilian minibus with an FPV drone in Sloviansk, Donetsk region, injuring five people.",
@@ -383,8 +422,8 @@
       "arkiverad": false,
       "tags": [
         "Ukraina",
-        "Civila mål",
-        "Drönare"
+        "Drönare",
+        "Civila mål"
       ]
     },
     {
@@ -456,8 +495,8 @@
       "arkiverad": false,
       "tags": [
         "Ukraina",
-        "Zaporizjzja",
-        "Energi"
+        "Energi",
+        "Zaporizjzja"
       ]
     },
     {
@@ -466,15 +505,15 @@
       "timestamp": "2026-12-30T21:22:00+02:00",
       "title_sv": "Ukraina kommer att behöva bygga om vissa komponenter i energisystemet nästan från grunden – Zelensky",
       "title_en": "Ukraine will have to rebuild some energy system components almost from scratch – Zelensky",
-      "summary_sv": "Ukraina kommer att behöva bygga om vissa energisystemkomponenter nästan från grunden – Zelensky Vissa komponenter i Ukrainas energisystem kommer att behöva byggas om nästan från grunden efter en annan massiv rysk attack.",
+      "summary_sv": "Ukraina kommer att behöva bygga om vissa energisystemkomponenter nästan från grunden – Zelensky Vissa komponenter i Ukrainas energisystem kommer att behöva byggas om nästan från grunden efter ytterligare en massiv rysk attack.",
       "summary_en": "Ukraine will have to rebuild some energy system components almost from scratch – Zelensky Some components of Ukraine’s energy system will have to be rebuilt almost from scratch following another massive Russian attack.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
         "ryssland",
-        "ukraina",
         "uk",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -505,14 +544,14 @@
       "timestamp": "2026-12-30T21:16:00+02:00",
       "title_sv": "Ukrainsk polis kommer att begränsa trafiken på broar och annan kritisk infrastruktur om den hotas",
       "title_en": "Ukrainian police will restrict traffic on bridges and other critical infrastructure if threatened",
-      "summary_sv": "Ukrainsk polis kommer tillfälligt att begränsa trafiken på broar och andra kritiska infrastrukturplatser om de får rapporter om potentiella hot, sa den nationella polischefen Ivan Vyhivskyi den 30 december.",
+      "summary_sv": "Ukrainsk polis kommer tillfälligt att begränsa trafiken på broar och andra kritiska infrastrukturplatser om de får rapporter om potentiella hot, sade nationella polischefen Ivan Vyhivskyi den 30 december.",
       "summary_en": "Ukrainian police will temporarily restrict traffic on bridges and other critical infrastructure sites if they receive reports of potential threats, National Police chief Ivan Vyhivskyi said on Dec. 30.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -549,8 +588,8 @@
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
         "ryssland",
-        "ukraina",
         "uk",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -587,8 +626,8 @@
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
         "ryssland",
-        "ukraina",
         "uk",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -625,8 +664,8 @@
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
         "ryssland",
-        "ukraina",
         "uk",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -663,8 +702,8 @@
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
         "ryssland",
-        "ukraina",
         "uk",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -701,8 +740,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -777,8 +816,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
         "uk",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -853,9 +892,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "eu",
-        "ukraina",
         "uk",
+        "ukraina",
+        "eu",
         "usa"
       ],
       "syfte": {
@@ -932,8 +971,8 @@
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
         "ryssland",
-        "ukraina",
         "uk",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -1007,8 +1046,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -1083,8 +1122,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1120,8 +1159,8 @@
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
         "ryssland",
-        "ukraina",
         "uk",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -1158,11 +1197,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ryssland",
-        "uk",
         "ukraina",
         "usa",
-        "eu"
+        "eu",
+        "ryssland",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1230,15 +1269,15 @@
       "timestamp": "2026-12-30T18:33:47+00:00",
       "title_sv": "Ukrainare hoppas på andrum inför nyårs vapenvila",
       "title_en": "Ukrainians hope for respite ahead of new year ceasefire",
-      "summary_sv": "Ryssland och Ukraina har handlat med dödliga attacker innan en två dagar lång vapenvila träder i kraft för att markera det nya året.",
+      "summary_sv": "Ryssland och Ukraina har handlat med dödliga attacker innan en tvådagars vapenvila träder i kraft för att markera det nya året.",
       "summary_en": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
         "ryssland",
-        "ukraina",
         "uk",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -1275,8 +1314,8 @@
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
         "ryssland",
-        "ukraina",
         "uk",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -1354,8 +1393,8 @@
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
         "ryssland",
-        "ukraina",
         "uk",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -1420,9 +1459,9 @@
       "id": "evt-2026-12-30-d117b3",
       "date": "2026-12-30",
       "timestamp": "2026-12-30T17:49:00+02:00",
-      "title_sv": "Fyra till sjukhus efter explosion i kontorsbyggnad i Kyjivs Sviatoshynskyi-distrikt",
+      "title_sv": "Fyra på sjukhus efter explosion i kontorsbyggnad i Kyjivs Sviatoshynskyi-distrikt",
       "title_en": "Four hospitalized after explosion at office building in Kyiv’s Sviatoshynskyi district",
-      "summary_sv": "En explosion inträffade i en kontorsbyggnad i Kyjivs Sviatoshynskyi-distrikt den 30 december. Rapporter i sociala medier indikerade att en del av en byggnad nära köpcentret Akadem City i stadsdelen Akademmistechko hade kollapsat. Ingen varning för flyganfall fanns i staden vid den tiden. Rikspolisen rapporterade explosionen.",
+      "summary_sv": "En explosion inträffade i en kontorsbyggnad i Kyjivs Sviatoshynskyi-distrikt den 30 december. Rapporter i sociala medier indikerade att en del av en byggnad nära köpcentret Akadem City i stadsdelen Akademmistechko hade kollapsat. Ingen varning för flyganfall fanns i staden vid den tidpunkten. Rikspolisen rapporterade explosionen.",
       "summary_en": "An explosion occurred in an office building in Kyiv’s Sviatoshynskyi district on Dec. 30. Social media reports indicated that part of a building near the Akadem City shopping mall in the Akademmistechko neighborhood had collapsed. No air raid alert was in effect in the city at the time. The National Police reported the explosion.",
       "location_name": "Kyjiv",
       "tidshorisont": "dagligen",
@@ -1449,8 +1488,8 @@
       "arkiverad": false,
       "tags": [
         "Ukraina",
-        "Civila mål",
-        "Kyjiv"
+        "Kyjiv",
+        "Civila mål"
       ]
     },
     {
@@ -1504,8 +1543,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -1542,8 +1581,8 @@
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
         "ryssland",
-        "ukraina",
         "uk",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -1657,8 +1696,8 @@
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
         "ryssland",
-        "ukraina",
         "uk",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -2633,8 +2672,8 @@
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
         "ryssland",
-        "ukraina",
         "uk",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -2656,8 +2695,8 @@
       "arkiverad": false,
       "tags": [
         "Ukraina",
-        "Krym",
         "Drönare",
+        "Krym",
         "Infrastruktur"
       ]
     },
@@ -2665,7 +2704,7 @@
       "id": "evt-2026-12-30-ca3e35",
       "date": "2026-12-30",
       "timestamp": "2026-12-30T13:33:43+00:00",
-      "title_sv": "Ryssland ställer Ukrainas ståljättar på tomgång och blockerar Odesas hamnar. Den ekonomiska nedgången 2026 kommer sannolikt att bli djupare än prognosen i oktober, säger tankesmedjan Kyjiv",
+      "title_sv": "Ryssland sysslar med Ukrainas ståljättar och blockerar Odesas hamnar. Den ekonomiska nedgången 2026 kommer sannolikt att bli djupare än prognosen i oktober, säger tankesmedjan Kyjiv",
       "title_en": "Russia idles Ukraine’s steel giants and blockades Odesa’s ports. 2026 economic slump will likely be deeper than forecast in October, Kyiv think tank says",
       "summary_sv": "Odesas hamnar flyttade 261 000 ton last under första halvan av december, mot 3 miljoner ett år tidigare, efter att ryska attacker drev bort fartyg.",
       "summary_en": "Odesa's ports moved 261,000 tons of cargo in the first half of December, against 3 million a year earlier, after Russian attacks drove ships away.",
@@ -2674,8 +2713,8 @@
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
         "ryssland",
-        "ukraina",
         "uk",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -3065,11 +3104,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
-        "ryssland",
-        "uk",
         "ukraina",
         "usa",
-        "eu"
+        "eu",
+        "ryssland",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -3149,8 +3188,8 @@
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
         "ryssland",
-        "ukraina",
         "uk",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -3540,8 +3579,8 @@
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
         "ryssland",
-        "ukraina",
         "uk",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -3880,7 +3919,7 @@
       "id": "evt-2026-12-30-e74280",
       "date": "2026-12-30",
       "timestamp": "2026-12-30T11:15:49+00:00",
-      "title_sv": "Ryssland befäster sin motorväg till Krim mot drönare. Ukrainas obemannade befälhavare säger att tillräckligt med rätt drönare för upp till 4 500 $ vardera skulle låta honom stoppa det",
+      "title_sv": "Ryssland befäster sin motorväg till Krim mot drönare. Ukrainas befälhavare för obemannade styrkor säger att tillräckligt med rätt drönare för upp till 4 500 $ vardera skulle låta honom stoppa det",
       "title_en": "Russia fortifies its highway to Crimea against drones. Ukraine’s unmanned forces commander says enough of the right drones at up to $4,500 each would let him stop it",
       "summary_sv": "Brovdi har redan namngett sortimentet och nyttolasten han vill ha, och säger att tillverkarens varumärke inte betyder något för honom.",
       "summary_en": "Brovdi has already named the range and the payload he wants, and says the maker's brand means nothing to him.",
@@ -3889,8 +3928,8 @@
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
         "ryssland",
-        "ukraina",
         "uk",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -3912,8 +3951,8 @@
       "arkiverad": false,
       "tags": [
         "Ukraina",
-        "Krym",
         "Drönare",
+        "Krym",
         "Infrastruktur"
       ]
     },
@@ -3923,14 +3962,14 @@
       "timestamp": "2026-12-30T11:11:41+00:00",
       "title_sv": "Italien ger sig själv ytterligare ett år på sig för att beväpna Ukraina – men vice premiärminister Salvini säger att Rom inte kommer att godkänna några nya vapen före sitt nästa val, någonstans från sen vår till hösten",
       "title_en": "Italy gives itself another year to arm Ukraine—but Deputy PM Salvini says Rome will approve no new weapons before its next election, due anywhere from late spring to autumn",
-      "summary_sv": "Tills dess skulle Ukraina inte få några italienska vapen utöver de redan godkända, och en del av den utrustningen väntade fortfarande på reservdelar och tullpapper i mitten av december.",
+      "summary_sv": "Tills dess skulle Ukraina inte få några italienska vapen utöver de som redan godkänts, och en del av den utrustningen väntade fortfarande på reservdelar och tullpapper i mitten av december.",
       "summary_en": "Until then, Ukraine would get no Italian weapons beyond those already approved, and part of that equipment was still waiting for spare parts and customs papers in mid-December.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
         "uk",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -3996,17 +4035,17 @@
       "timestamp": "2026-12-30T11:01:49+00:00",
       "title_sv": "EU förbjuder helt rysk flytande gas från den 1 januari. Moskvas flaggskepp Arctic-fabrik förlorar marknad som tog cirka 80 % av sin last i år",
       "title_en": "EU fully bans Russian liquefied gas from 1 January. Moscow’s flagship Arctic plant loses market that took about 80% of its cargo this year",
-      "summary_sv": "Moskva hävdar att de har nya köpare, men Asien är en längre resa, och ett förbud i Storbritannien som utökas samma dag begränsar brittiska försäkringar för dessa resor.",
+      "summary_sv": "Moskva hävdar att det har nya köpare, men Asien är en längre resa, och ett förbud i Storbritannien som utökas samma dag begränsar brittiska försäkringar för dessa resor.",
       "summary_en": "Moscow claims it has new buyers, but Asia is a longer voyage, and a UK ban widening the same day restricts British insurance for those trips.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ryssland",
-        "uk",
         "ukraina",
         "usa",
-        "eu"
+        "eu",
+        "ryssland",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -4345,15 +4384,15 @@
       "timestamp": "2026-12-30T10:10:47+00:00",
       "title_sv": "Några anställda som chaufförer, skickade till krig: Burundi protesterar mot Moskva. Ukraina säger att Ryssland undertecknade nästan 700 burundier på nio månader, upp från 30 2025",
       "title_en": "Some hired as drivers, sent to war: Burundi protests to Moscow. Ukraine says Russia signed nearly 700 Burundians in nine months, up from 30 in 2025",
-      "summary_sv": "Burundi har också bett Ukraina, som håller sju burundiska krigsfångar, att skydda rekryterna och skicka hem dem.",
+      "summary_sv": "Burundi har också bett Ukraina, som har sju burundiska krigsfångar, att skydda rekryterna och skicka hem dem.",
       "summary_en": "Burundi has also asked Ukraine, which holds seven Burundian prisoners of war, to protect the recruits and send them home.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
         "ryssland",
-        "ukraina",
         "uk",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -4545,8 +4584,8 @@
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
         "ryssland",
-        "ukraina",
         "uk",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -4691,7 +4730,7 @@
       "id": "evt-2026-12-30-e91fdf",
       "date": "2026-12-30",
       "timestamp": "2026-12-30T09:34:55+00:00",
-      "title_sv": "Ukrainska missiler träffade sannolikt en rysk flygbas med glidbombjet, säger övervakare",
+      "title_sv": "Ukrainska missiler träffar sannolikt en rysk flygbas som är värd för glidbombjet, säger övervakare",
       "title_en": "Ukrainian missiles likely hit a Russian air base hosting glide-bomb jets, monitors say",
       "summary_sv": "Ryssland tillbringade samma natt med att skjuta mot Ukrainas elnät, vilket lämnade huvudstaden och andra delar av landet med nödstopp.",
       "summary_en": "Russia spent the same night firing at Ukraine's power grid, leaving the capital and other parts of the country with emergency outages.",
@@ -4700,8 +4739,8 @@
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
         "ryssland",
-        "ukraina",
         "uk",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -4723,15 +4762,15 @@
       "arkiverad": false,
       "tags": [
         "Ukraina",
-        "Robotanfall",
-        "Energi"
+        "Energi",
+        "Robotanfall"
       ]
     },
     {
       "id": "evt-2026-12-30-8e47f0",
       "date": "2026-12-30",
       "timestamp": "2026-12-30T09:28:02+00:00",
-      "title_sv": "Ryssland lämnar Kyjiv och nio ukrainska oblaster under nödavbrott samma dag som dess vapenvila beräknas",
+      "title_sv": "Ryssland lämnar Kyjiv och nio ukrainska oblaster under nödstopp samma dag som dess vapenvila beräknas",
       "title_en": "Russia leaves Kyiv and nine Ukrainian oblasts under emergency outages on the day its truce is due",
       "summary_sv": "Upprepade attacker och varningar om flyganfall hämmar reparationspersonalen i Kyjiv.",
       "summary_en": "Repeat strikes and air raid alerts are hampering the repair crews in Kyiv.",
@@ -4740,8 +4779,8 @@
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
         "ryssland",
-        "ukraina",
         "uk",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -5085,8 +5124,8 @@
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
         "ryssland",
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -5314,8 +5353,8 @@
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
         "ryssland",
-        "ukraina",
         "uk",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -5336,44 +5375,6 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Ukraina"
-      ]
-    },
-    {
-      "id": "evt-2026-12-30-9cdc92",
-      "date": "2026-12-30",
-      "timestamp": "2026-12-30T04:27:00+02:00",
-      "title_sv": "Spox Trehubov säger att ryska styrkor sannolikt inte kommer att fånga Vovchansk 2027",
-      "title_en": "Spox Trehubov says Russian forces are unlikely to capture Vovchansk in 2027",
-      "summary_sv": "Staden Vovchansk i Charkiv-regionen har totalförstörts som ett resultat av systematiska attacker från ryska styrkor som försöker driva försvarsstyrkorna ur den, men det är osannolikt att de kommer att lyckas med det ens 2027.",
-      "summary_en": "The town of Vovchansk in the Kharkiv region has been completely destroyed as a result of systematic attacks by Russian forces seeking to drive the Defence Forces out of it, but it is unlikely they will succeed in doing so even by 2027.",
-      "location_name": "Charkiv",
-      "tidshorisont": "dagligen",
-      "geografiskt_omrade": "resten_av_varlden",
-      "parter_intressenter": [
-        "usa",
-        "ukraina",
-        "ryssland"
-      ],
-      "syfte": {
-        "kategori": "taktiskt_mal",
-        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
-        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
-      },
-      "egenskaper_anfallsmal": "militara_resurser",
-      "niva_vetskap_sannolikhet": {
-        "procent": 95,
-        "niva": "hog",
-        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
-        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
-      },
-      "effekt_maluppfyllnad": "delvis",
-      "kalla": "Ukrinform",
-      "kallurl": "https://www.ukrinform.net/rubric-ato/4199919-spox-trehubov-says-russian-forces-are-unlikely-to-capture-vovchansk-in-2027.html",
-      "kallkategori": "Statlig nyhetsbyrå",
-      "arkiverad": false,
-      "tags": [
-        "Charkiv",
         "Ukraina"
       ]
     }
