@@ -1,7 +1,45 @@
 {
-  "total_archived_events": 11302,
-  "last_archived_rotation": "2026-12-31T01:02:21.275818+00:00",
+  "total_archived_events": 11304,
+  "last_archived_rotation": "2026-12-31T01:32:36.608033+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-30-060164",
+      "date": "2026-12-30",
+      "timestamp": "2026-12-30T03:31:00+02:00",
+      "title_sv": "Frihandelsavtalet mellan Kanada och Ukraina har betydande potential – expert",
+      "title_en": "Canada-Ukraine free trade agreement has significant potential – expert",
+      "summary_sv": "Företag i Ukraina och Kanada bör inte förbise de möjligheter som de två ländernas frihandelsavtal erbjuder.",
+      "summary_en": "Businesses in Ukraine and Canada should not overlook the opportunities offered by the two countries' free trade agreement.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "usa",
+        "ukraina",
+        "uk"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-economy/4199875-canadaukraine-free-trade-agreement-has-significant-potential-expert.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina",
+        "Infrastruktur"
+      ]
+    },
     {
       "id": "evt-2026-12-30-c78873",
       "date": "2026-12-30",
@@ -79,6 +117,53 @@
         "Drönare",
         "Ukraina"
       ]
+    },
+    {
+      "id": "evt-2026-12-30-f69ed0",
+      "date": "2026-12-30",
+      "timestamp": "2026-12-30T01:13:22+00:00",
+      "title_sv": "Krigsgenomgång i Ukraina: Ryska luftattacker drabbade Kyjiv före nyårsvapenvilan",
+      "title_en": "Ukraine war briefing: Russian air strikes hit Kyiv ahead of New Year ceasefire",
+      "summary_sv": "Ny attack mot den ukrainska huvudstaden kommer före ett planerat semestervapenstillestånd och fångbyte.",
+      "summary_en": "Fresh attack on ​Ukrainian capital comes before a planned holiday truce and prisoner swap.",
+      "location_name": "Kyjiv",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ukraina",
+        "uk",
+        "usa",
+        "ryssland"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "bekraftad",
+        "motivering_sv": "Bekräftad av 2 samstämmiga rapporter från The Guardian (Ukraine) samt räddningstjänsten DSNS.",
+        "motivering_en": "Confirmed by 2 corroborating reports from The Guardian (Ukraine) and official emergency services."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "The Guardian (Ukraine)",
+      "kallurl": "https://www.theguardian.com/world/2026/dec/30/ukraine-war-briefing-russian-air-strikes-hit-kyiv-ahead-of-new-year-ceasefire",
+      "kallkategori": "Internationellt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Kyjiv",
+        "Ukraina"
+      ],
+      "relaterade_kallor": [
+        {
+          "kalla": "The Guardian (Ukraine)",
+          "titel": "Krigsgenomgång i Ukraina: Ryska luftattacker drabbade Kyjiv före nyårsvapenvilan",
+          "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-war-briefing-russian-air-strikes-hit-kyiv-ahead-of-new-year-ceasefire"
+        }
+      ],
+      "cluster_count": 2
     },
     {
       "id": "evt-2026-12-30-f55bc6",
@@ -315,10 +400,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ryssland",
         "usa",
         "ukraina",
-        "uk"
+        "uk",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -338,8 +423,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Infrastruktur"
+        "Infrastruktur",
+        "Ukraina"
       ]
     },
     {
@@ -1464,10 +1549,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ryssland",
         "usa",
         "ukraina",
-        "uk"
+        "uk",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1487,8 +1572,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Infrastruktur"
+        "Infrastruktur",
+        "Ukraina"
       ]
     },
     {
@@ -2486,8 +2571,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Infrastruktur"
+        "Infrastruktur",
+        "Ukraina"
       ]
     },
     {
