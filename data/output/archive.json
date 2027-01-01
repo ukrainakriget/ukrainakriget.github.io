@@ -1,7 +1,85 @@
 {
-  "total_archived_events": 11481,
-  "last_archived_rotation": "2027-01-01T12:35:25.291431+00:00",
+  "total_archived_events": 11485,
+  "last_archived_rotation": "2027-01-01T13:05:58.313675+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-31-2ab616",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T15:00:00+02:00",
+      "title_sv": "Russian forces suffer 1,933 casualties, lose 24 artillery systems in 24 hours",
+      "title_en": "Russian forces suffer 1,933 casualties, lose 24 artillery systems in 24 hours",
+      "summary_sv": "Russian forces suffered approximately 1,933 casualties over the past 24 hours, bringing Moscow's total combat losses to an estimated 1,715,077 killed and wounded since the start of the war, Ukraine’s General Staff reported on December 31.",
+      "summary_en": "Russian forces suffered approximately 1,933 casualties over the past 24 hours, bringing Moscow's total combat losses to an estimated 1,715,077 killed and wounded since the start of the war, Ukraine’s General Staff reported on December 31.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "ryssland",
+      "parter_intressenter": [
+        "usa",
+        "ukraina",
+        "uk",
+        "ryssland"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "The New Voice of Ukraine",
+      "kallurl": "https://english.nv.ua/russian-war/ukraine-reports-1-933-russian-troop-losses-in-one-day-50672274.html",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Infrastruktur",
+        "Ukraina"
+      ]
+    },
+    {
+      "id": "evt-2026-12-31-a1e6ed",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T14:41:00+02:00",
+      "title_sv": "Russian drone hits car in Charkiv, killing driver",
+      "title_en": "Russian drone hits car in Kharkiv, killing driver",
+      "summary_sv": "A man was killed when a Russian Molniya drone struck a private vehicle in Charkiv’s Nemyshlianskyi district.",
+      "summary_en": "A man was killed when a Russian Molniya drone struck a private vehicle in Kharkiv’s Nemyshlianskyi district.",
+      "location_name": "Charkiv",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ukraina",
+        "usa",
+        "ryssland"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4200676-russian-drone-hits-car-in-kharkiv-killing-driver.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Charkiv",
+        "Ukraina",
+        "Drönare"
+      ]
+    },
     {
       "id": "evt-2026-12-31-e7f5a5",
       "date": "2026-12-31",
@@ -150,6 +228,83 @@
         "Kyjiv",
         "Ukraina",
         "Civila mål"
+      ]
+    },
+    {
+      "id": "evt-2026-12-31-2cbe3d",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T12:50:39+00:00",
+      "title_sv": "Giving up Donetsk Oblast would not stop Russia’s war, US think tank says. Moscow also wants two cities it does not hold: Zaporizjzja and Kherson",
+      "title_en": "Giving up Donetsk Oblast would not stop Russia’s war, US think tank says. Moscow also wants two cities it does not hold: Zaporizhzhia and Kherson",
+      "summary_sv": "Vladimir Putin told Donald Trump on 30 December that Russia's army holds the initiative, the Kremlin says. The think tank calls that claim inaccurate.",
+      "summary_en": "Vladimir Putin told Donald Trump on 30 December that Russia's army holds the initiative, the Kremlin says. The think tank calls that claim inaccurate.",
+      "location_name": "Zaporizjzja",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "ockuperade_ukraina",
+      "parter_intressenter": [
+        "ryssland",
+        "usa",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Euromaidan Press",
+      "kallurl": "https://euromaidanpress.com/2026/12/31/giving-up-donetsk-oblast-would-not-stop-russias-war-us-think-tank-says-moscow-also-wants-two-cities-it-does-not-hold-zaporizhzhia-and-kherson/",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina",
+        "Zaporizjzja"
+      ]
+    },
+    {
+      "id": "evt-2026-12-31-e739a0",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T12:47:25+00:00",
+      "title_sv": "Ukraine and Russia hold almost equal numbers of prisoners of war for the first time during the full-scale war, Kyiv says. 700 more Ukrainians come home, only one Azov fighter among them",
+      "title_en": "Ukraine and Russia hold almost equal numbers of prisoners of war for the first time during the full-scale war, Kyiv says. 700 more Ukrainians come home, only one Azov fighter among them",
+      "summary_sv": "Ukraine's negotiators say Russia did not finish the legal steps to free convicted Azov fighters in time for the 30 December exchange, and they expect more Azov fighters home around 7 January.",
+      "summary_en": "Ukraine's negotiators say Russia did not finish the legal steps to free convicted Azov fighters in time for the 30 December exchange, and they expect more Azov fighters home around 7 January.",
+      "location_name": "Kyjiv",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "resten_av_varlden",
+      "parter_intressenter": [
+        "usa",
+        "ryssland",
+        "uk",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Euromaidan Press",
+      "kallurl": "https://euromaidanpress.com/2026/12/31/ukraine-and-russia-hold-almost-equal-numbers-of-prisoners-of-war-for-the-first-time-during-the-full-scale-war-kyiv-says-700-more-ukrainians-come-home-only-one-azov-fighter-among-them/",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Kyjiv",
+        "Ukraina"
       ]
     },
     {
@@ -677,8 +832,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -944,10 +1099,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ryssland",
         "usa",
-        "ukraina",
-        "uk"
+        "ryssland",
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1022,8 +1177,8 @@
       "parter_intressenter": [
         "eu",
         "ryssland",
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1229,8 +1384,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Infrastruktur"
+        "Infrastruktur",
+        "Ukraina"
       ]
     },
     {
@@ -1321,11 +1476,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "kina",
+        "ryssland",
+        "ukraina",
         "usa",
         "uk",
-        "ukraina",
-        "ryssland"
+        "kina"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1345,8 +1500,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
         "Energi",
+        "Ukraina",
         "Drönare"
       ]
     },
@@ -1515,11 +1670,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "eu",
+        "ryssland",
+        "ukraina",
         "usa",
         "uk",
-        "ukraina",
-        "ryssland"
+        "eu"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -1539,11 +1694,11 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
+        "Kyjiv",
         "Ukraina",
-        "Civila mål",
         "Robotanfall",
-        "Drönare",
-        "Kyjiv"
+        "Civila mål",
+        "Drönare"
       ]
     },
     {
