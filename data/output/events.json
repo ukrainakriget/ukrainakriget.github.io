@@ -1,22 +1,60 @@
 {
-  "last_updated": "2027-01-01T04:32:10.980522+00:00",
+  "last_updated": "2027-01-01T05:03:35.965112+00:00",
   "total_active_events": 89,
   "events": [
+    {
+      "id": "evt-2027-01-01-e2db71",
+      "date": "2027-01-01",
+      "timestamp": "2027-01-01T06:21:00+02:00",
+      "title_sv": "Mobilisering oumbärlig för att upprätthålla Ukrainas försvar – Budanov",
+      "title_en": "Mobilization indispensable to sustaining Ukraine’s defense – Budanov",
+      "summary_sv": "Ukraina kan inte avbryta mobiliseringen i detta skede, eftersom det behöver fylla på sina led med tanke på storleken på Rysslands militära gruppering och pågående förluster, enligt Kyrylo Budanov.",
+      "summary_en": "Ukraine cannot suspend mobilization at this stage, as it needs to replenish its ranks in view of the size of Russia’s military grouping and ongoing losses, according to Kyrylo Budanov.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ryssland",
+        "usa",
+        "uk",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4200814-mobilization-indispensable-to-sustaining-ukraines-defense-budanov.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": false,
+      "tags": [
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2027-01-01-71fd1c",
       "date": "2027-01-01",
       "timestamp": "2027-01-01T05:25:00+02:00",
-      "title_sv": "Budanov: Ukraina arbetar på en färdplan för att få ett slut på kriget, territoriet förblir den viktigaste problematiken",
+      "title_sv": "Budanov: Ukraina arbetar på en färdplan för att få ett slut på kriget, territoriet är fortfarande den viktigaste problematiken",
       "title_en": "Budanov: Ukraine working on roadmap to end war, territory remains main sticking point",
-      "summary_sv": "Ukraina arbetar på en steg-för-steg färdplan för att avsluta kriget, men den territoriella frågan är fortfarande den svåraste i förhandlingarna med Ryssland.",
+      "summary_sv": "Ukraina arbetar på en steg-för-steg-färdplan för att avsluta kriget, men den territoriella frågan är fortfarande den svåraste i förhandlingarna med Ryssland.",
       "summary_en": "Ukraine is working on a step-by-step roadmap to end the war, but the territorial issue remains the most difficult one in negotiations with Russia.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
+        "ryssland",
         "usa",
         "uk",
-        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -46,7 +84,7 @@
       "timestamp": "2027-01-01T04:33:00+02:00",
       "title_sv": "Zelenskij avfärdar Zaluzhnyi som Ukrainas ambassadör i Storbritannien",
       "title_en": "Zelensky dismisses Zaluzhnyi as Ukraine’s ambassador to the UK",
-      "summary_sv": "President Volodymyr Zelensky har avskedat Valerii Zaluzhnyi från hans positioner som Ukrainas ambassadör i Förenade kungariket Storbritannien och Nordirland och ständig representant vid Internationella sjöfartsorganisationen (IMO).",
+      "summary_sv": "President Volodymyr Zelensky har avskedat Valerii Zaluzhnyi från sina poster som Ukrainas ambassadör i Storbritannien och Nordirland och ständig representant vid Internationella sjöfartsorganisationen (IMO).",
       "summary_en": "President Volodymyr Zelensky has dismissed Valerii Zaluzhnyi from his positions as Ukraine’s Ambassador to the United Kingdom of Great Britain and Northern Ireland and Permanent Representative to the International Maritime Organization (IMO).",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
@@ -109,9 +147,9 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Kyjiv",
+        "Ukraina",
         "Energi",
-        "Ukraina"
+        "Kyjiv"
       ]
     },
     {
@@ -126,11 +164,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "eu",
         "usa",
         "uk",
         "ukraina",
-        "ryssland"
+        "ryssland",
+        "eu"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -151,15 +189,15 @@
       "arkiverad": false,
       "tags": [
         "Infrastruktur",
-        "Drönare",
-        "Ukraina"
+        "Ukraina",
+        "Drönare"
       ]
     },
     {
       "id": "evt-2027-01-01-81a878",
       "date": "2027-01-01",
       "timestamp": "2027-01-01T03:39:00+02:00",
-      "title_sv": "Europa importerade rekordhöga LNG-volymer i december",
+      "title_sv": "Europa importerar rekordhöga LNG-volymer i december",
       "title_en": "Europe imports record high LNG volumes in December",
       "summary_sv": "Europas LNG-import nådde en månadsrekord i december, vilket ökade utbudet under uppvärmningssäsongens topp.",
       "summary_en": "Europe’s LNG imports reached a record monthly high in December, boosting supplies during the peak of the heating season.",
@@ -204,9 +242,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
+        "ryssland",
         "usa",
         "eu",
-        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -227,8 +265,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Polen"
+        "Polen",
+        "Ukraina"
       ]
     },
     {
@@ -244,8 +282,8 @@
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
         "usa",
-        "ukraina",
-        "kina"
+        "kina",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -273,7 +311,7 @@
       "id": "evt-2027-01-01-066af1",
       "date": "2027-01-01",
       "timestamp": "2027-01-01T01:48:00+02:00",
-      "title_sv": "Ukraina rapporterar rekordstora ryska fångster 2026 och överträffade Moskva med 1 899",
+      "title_sv": "Ukraina rapporterar rekordstora ryska fångar 2026 och överträffade Moskva med 1 899",
       "title_en": "Ukraine reports record Russian POW captures in 2026, surpassing Moscow by 1,899",
       "summary_sv": "Ukraina tog 1 899 fler krigsfångar 2026 än vad Ryssland gjorde, medan antalet ukrainska tjänstemän som tillfångatogs av ryska styrkor sjönk till mindre än en tredjedel av föregående års totala antal.",
       "summary_en": "Ukraine took 1,899 more prisoners of war in 2026 than Russia did, while the number of Ukrainian service members captured by Russian forces fell to less than one-third of the previous year’s total.",
@@ -281,9 +319,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
+        "ryssland",
         "usa",
         "uk",
-        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -320,9 +358,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
+        "ryssland",
         "usa",
         "uk",
-        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -358,11 +396,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "eu",
         "usa",
         "uk",
         "ukraina",
-        "ryssland"
+        "ryssland",
+        "eu"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -382,27 +420,27 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Kyjiv",
         "Civila mål",
-        "Drönare",
-        "Ukraina"
+        "Ukraina",
+        "Kyjiv",
+        "Drönare"
       ]
     },
     {
       "id": "evt-2027-01-01-aece47",
       "date": "2027-01-01",
       "timestamp": "2027-01-01T00:51:00+02:00",
-      "title_sv": "Satellitbild pekar på förlusten av rysk Su-34 efter ukrainsk attack på Khanskaya flygfält",
+      "title_sv": "Satellitbilden pekar på förlusten av rysk Su-34 efter ukrainsk attack på Khanskaya flygfält",
       "title_en": "Satellite image points to Russian Su-34 loss after Ukrainian strike on Khanskaya airfield",
-      "summary_sv": "En rysk Su-34-jaktbombplan förstördes sannolikt av brand i en ukrainsk försvarsattack på Khanskayas militärflygfält nära Maykop i Rysslands republiken Adygea, rapporterade flyganalysuttaget Avi Vector tillsammans med en satellitbild som publicerades den 31 december.",
+      "summary_sv": "En rysk Su-34-jaktbombplan förstördes sannolikt av brand i en ukrainsk försvarsattack på Khanskayas militära flygfält nära Maykop i Rysslands republiken Adygea, rapporterade flyganalysföretaget Avi Vector tillsammans med en satellitbild som publicerades den 31 december.",
       "summary_en": "A Russian Su-34 fighter-bomber was likely destroyed by fire in a Ukrainian Defense Forces strike on the Khanskaya military airfield near Maykop in Russia’s Republic of Adygea, aviation analysis outlet Avi Vector reported alongside a satellite image published on Dec. 31.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
+        "ryssland",
         "usa",
         "uk",
-        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -431,9 +469,9 @@
       "id": "evt-2027-01-01-a183ad",
       "date": "2027-01-01",
       "timestamp": "2027-01-01T00:36:00+02:00",
-      "title_sv": "Invånare i Zhytomyr-regionen återvänder från fångenskap efter att ha antagits döda och sedan förklarats försvunna",
+      "title_sv": "Invånare i Zhytomyr-regionen återvänder från fångenskapen efter att ha antagits död och sedan förklarats försvunnen",
       "title_en": "Zhytomyr region resident returns from captivity after being presumed dead and then declared missing",
-      "summary_sv": "Under den tredje etappen av fångutbytet den 30 december återvände 38-årige Oleksandr Korkushko från byn Haievychi i Zhytomyr-regionen hem. Han hade först antagits död, sedan förklarats försvunnen i aktion, innan hans fångenskap så småningom bekräftades.",
+      "summary_sv": "Under den tredje etappen av fångväxlingen den 30 december återvände 38-årige Oleksandr Korkushko från byn Haievychi i Zhytomyr-regionen hem. Han hade först antagits död, sedan förklarats försvunnen i aktion, innan hans fångenskap så småningom bekräftades.",
       "summary_en": "During the third stage of the prisoner exchange on December 30, 38-year-old Oleksandr Korkushko from the village of Haievychi in the Zhytomyr region returned home. He had initially been presumed dead, then declared missing in action, before his captivity was eventually confirmed.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
@@ -475,8 +513,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "usa",
         "ryssland",
+        "usa",
         "ukraina"
       ],
       "syfte": {
@@ -497,8 +535,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Kyjiv",
-        "Ukraina"
+        "Ukraina",
+        "Kyjiv"
       ]
     },
     {
@@ -543,7 +581,7 @@
       "timestamp": "2026-12-31T23:22:00+02:00",
       "title_sv": "Ukrainska trupper satte upp nyårsträdet dekorerat med militära lappar på toppen av ett torn i Kupiansk",
       "title_en": "Ukrainian troops put up New Year’s tree decorated with military patches atop a tower in Kupiansk",
-      "summary_sv": "Soldater från Ukrainas 101:a separata generalstabsskyddsbrigad satte upp ett nyårsträd dekorerat med militära lappar på toppen av ett torn i Kupiansk, Charkiv oblast.",
+      "summary_sv": "Soldater från Ukrainas 101:a separata generalstabsskyddsbrigad satte upp ett nyårsträd dekorerat med militärlappar på toppen av ett torn i Kupiansk, Charkiv oblast.",
       "summary_en": "Soldiers of Ukraine’s 101st Separate General Staff Protection Brigade put up a New Year’s tree decorated with military patches atop a tower in Kupiansk, Kharkiv Oblast.",
       "location_name": "Charkiv",
       "tidshorisont": "dagligen",
@@ -586,9 +624,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
+        "ryssland",
         "usa",
         "uk",
-        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -609,8 +647,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
         "Pokrovsk",
+        "Infrastruktur",
         "Ukraina"
       ]
     },
@@ -626,9 +664,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
+        "ryssland",
         "usa",
         "uk",
-        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -650,16 +688,16 @@
       "arkiverad": false,
       "tags": [
         "Charkiv",
-        "Drönare",
+        "Ukraina",
         "Energi",
-        "Ukraina"
+        "Drönare"
       ]
     },
     {
       "id": "evt-2026-12-31-0bbbf0",
       "date": "2026-12-31",
       "timestamp": "2026-12-31T22:14:00+02:00",
-      "title_sv": "Sikorski föreslår att Ryssland lämnar tillbaka kärnvapen till Ukraina som svar på Lavrovs krav från Nato",
+      "title_sv": "Sikorski föreslår att Ryssland lämnar tillbaka kärnvapen till Ukraina som svar på Lavrovs Nato-krav",
       "title_en": "Sikorski suggests Russia return nuclear weapons to Ukraine in response to Lavrov’s NATO demands",
       "summary_sv": "Polens utrikesminister Radosław Sikorski svarade på Rysslands utrikesminister Sergey Lavrovs krav på NATO genom att föreslå Ryssland att vrida tillbaka klockan till 1994 och återlämna kärnstridsspetsar till Ukraina.",
       "summary_en": "Polish Foreign Minister Radosław Sikorski responded to Russian Foreign Minister Sergey Lavrov’s demands over NATO by suggesting Russia turn back the clock to 1994 and return nuclear warheads to Ukraine.",
@@ -667,9 +705,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
+        "ryssland",
         "usa",
         "uk",
-        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -699,15 +737,15 @@
       "timestamp": "2026-12-31T21:58:29+02:00",
       "title_sv": "\"Whale\", \"Vivaldi\" och \"Bear Trap\": Budanov lyfter fram framgångarna för ukrainska operationer",
       "title_en": "“Whale,” “Vivaldi,” and “Bear Trap”: Budanov highlights success of Ukrainian  operations",
-      "summary_sv": "\"Whale\", \"Vivaldi\" och \"Bear Trap\": Budanov lyfter fram framgångarna för ukrainska operationer Ukrainska styrkor har uppnått betydande framgångar i de motoffensiva operationerna \"Whale\", \"Vivaldi\" och \"Bear Trap\", inklusive att trycka tillbaka ryska trupper från Dnipropetrovsk-regionen.",
+      "summary_sv": "\"Whale\", \"Vivaldi\" och \"Bear Trap\": Budanov lyfter fram framgångarna med ukrainska operationer Ukrainska styrkor har uppnått betydande framgångar i de motoffensiva operationerna \"Whale\", \"Vivaldi\" och \"Bear Trap\", inklusive att trycka tillbaka ryska trupper från Dnipropetrovsk-regionen.",
       "summary_en": "“Whale,” “Vivaldi,” and “Bear Trap”: Budanov highlights success of Ukrainian operations Ukrainian forces have achieved significant gains in the counteroffensive operations “Whale,” “Vivaldi,” and “Bear Trap,” including pushing Russian troops back from Dnipropetrovsk region.",
       "location_name": "Dnipro",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
+        "ryssland",
         "usa",
         "uk",
-        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -738,14 +776,14 @@
       "timestamp": "2026-12-31T21:26:01+02:00",
       "title_sv": "Ryssland har brutit mot nyårsvapenvilan nästan 4 000 gånger – generalstaben",
       "title_en": "Russia has violated New Year ceasefire nearly 4,000 times – General Staff",
-      "summary_sv": "Ryssland har begått 3 940 brott mot vapenvilan under den andra fasen av vapenvilan, dödade tre civila och skadade 11 andra.",
+      "summary_sv": "Ryssland har begått 3 940 överträdelser av vapenvilan under den andra fasen av vapenvilan, dödade tre civila och skadade 11 andra.",
       "summary_en": "Russia has committed 3,940 ceasefire violations during the second phase of the truce, killing three civilians and injuring 11 others.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "usa",
         "ryssland",
+        "usa",
         "ukraina"
       ],
       "syfte": {
@@ -782,9 +820,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
+        "ryssland",
         "usa",
         "uk",
-        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -921,7 +959,7 @@
       "id": "evt-2026-12-31-c45486",
       "date": "2026-12-31",
       "timestamp": "2026-12-31T20:25:00+02:00",
-      "title_sv": "Ukraina hämtar hem 350 krigsfångar på nyårsafton i den fjärde fasen av det stora fångutbytet",
+      "title_sv": "Ukraina hämtar hem 350 krigsfångar på nyårsafton i fjärde fasen av det stora fångutbytet",
       "title_en": "Ukraine brings home 350 POWs on New Year’s Eve in fourth phase of major prisoner exchange",
       "summary_sv": "Ukraina säkrade frigivningen av ytterligare 350 ukrainska tjänstemän från rysk fångenskap som en del av den fjärde fasen av ett krigsfångeutbyte, meddelade president Volodymyr Zelenskyy den 31 december.",
       "summary_en": "Ukraine secured the release of another 350 Ukrainian service members from Russian captivity as part of the fourth phase of a prisoner-of-war exchange, President Volodymyr Zelenskyy announced on Dec. 31.",
@@ -929,9 +967,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
+        "ryssland",
         "usa",
         "uk",
-        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -967,9 +1005,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
+        "ryssland",
         "usa",
         "uk",
-        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -1121,9 +1159,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "eu",
-        "uk",
         "usa",
+        "uk",
+        "eu",
         "ukraina"
       ],
       "syfte": {
@@ -1234,9 +1272,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
+        "ryssland",
         "usa",
         "uk",
-        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -1257,9 +1295,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
+        "Ukraina",
         "Robotanfall",
-        "Drönare",
-        "Ukraina"
+        "Drönare"
       ]
     },
     {
@@ -1380,15 +1418,15 @@
       "timestamp": "2026-12-31T18:20:00+02:00",
       "title_sv": "Putin uppmanar ryssarna att skaffa fler barn, utelämnar Ukraina och fredssamtal från nyårstalet",
       "title_en": "Putin urges Russians to have more children, omits Ukraine and peace talks from New Year’s speech",
-      "summary_sv": "Den ryska diktatorn Vladimir Putin tackade ryssarna för att de stödde kriget mot Ukraina, lovade \"seger\" och uppmanade dem att skaffa fler barn i sitt traditionella nyårstal, rapporterade ryska oppositionsmedier den 31 december efter att talet först sändes till invånarna i Kamchatka och Chukotka.",
+      "summary_sv": "Den ryske diktatorn Vladimir Putin tackade ryssarna för att de stödde kriget mot Ukraina, lovade \"seger\" och uppmanade dem att skaffa fler barn i sitt traditionella nyårstal, rapporterade ryska oppositionsmedia den 31 december efter att talet först sändes till invånarna i Kamchatka och Chukotka.",
       "summary_en": "Russian dictator Vladimir Putin thanked Russians for supporting the war against Ukraine, promised “victory” and urged them to have more children in his traditional New Year’s address, Russian opposition media reported on Dec. 31 after the speech was first broadcast to residents of Kamchatka and Chukotka.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
+        "ryssland",
         "usa",
         "uk",
-        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -1464,9 +1502,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
+        "ryssland",
         "usa",
         "uk",
-        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -1487,8 +1525,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Cherson",
-        "Ukraina"
+        "Ukraina",
+        "Cherson"
       ]
     },
     {
@@ -1690,9 +1728,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "eu",
-        "uk",
         "usa",
+        "uk",
+        "eu",
         "ukraina"
       ],
       "syfte": {
@@ -1804,12 +1842,12 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "eu",
         "usa",
         "uk",
-        "kina",
         "ukraina",
-        "ryssland"
+        "kina",
+        "ryssland",
+        "eu"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1829,9 +1867,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
+        "Ukraina",
         "Robotanfall",
-        "Drönare",
-        "Ukraina"
+        "Drönare"
       ]
     },
     {
@@ -1876,15 +1914,15 @@
       "timestamp": "2026-12-31T15:00:00+02:00",
       "title_sv": "Ryska styrkor lider 1 933 dödsoffer, förlorar 24 artillerisystem på 24 timmar",
       "title_en": "Russian forces suffer 1,933 casualties, lose 24 artillery systems in 24 hours",
-      "summary_sv": "Ryska styrkor har lidit cirka 1 933 dödsoffer under det senaste dygnet, vilket bringar Moskvas totala stridsförluster till uppskattningsvis 1 715 077 dödade och skadade sedan krigets början, rapporterade Ukrainas generalstab den 31 december.",
+      "summary_sv": "Ryska styrkor led cirka 1 933 dödsoffer under det senaste dygnet, vilket ger Moskvas totala stridsförluster till uppskattningsvis 1 715 077 dödade och skadade sedan krigets början, rapporterade Ukrainas generalstab den 31 december.",
       "summary_en": "Russian forces suffered approximately 1,933 casualties over the past 24 hours, bringing Moscow's total combat losses to an estimated 1,715,077 killed and wounded since the start of the war, Ukraine’s General Staff reported on December 31.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
+        "ryssland",
         "usa",
         "uk",
-        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -1998,9 +2036,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
+        "ryssland",
         "usa",
         "uk",
-        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -2037,9 +2075,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
+        "ryssland",
         "usa",
         "uk",
-        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -2060,10 +2098,10 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Charkiv",
         "Civila mål",
-        "Drönare",
-        "Ukraina"
+        "Charkiv",
+        "Ukraina",
+        "Drönare"
       ]
     },
     {
@@ -2078,9 +2116,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
+        "ryssland",
         "usa",
         "uk",
-        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -2101,10 +2139,10 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Infrastruktur",
-        "Drönare",
         "Krym",
-        "Ukraina"
+        "Ukraina",
+        "Drönare",
+        "Infrastruktur"
       ]
     },
     {
@@ -2231,8 +2269,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "usa",
         "ryssland",
+        "usa",
         "ukraina"
       ],
       "syfte": {
@@ -2253,8 +2291,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Zaporizjzja",
-        "Ukraina"
+        "Ukraina",
+        "Zaporizjzja"
       ]
     },
     {
@@ -2269,9 +2307,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
+        "ryssland",
         "usa",
         "uk",
-        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -2292,8 +2330,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Kyjiv",
-        "Ukraina"
+        "Ukraina",
+        "Kyjiv"
       ]
     },
     {
@@ -2815,7 +2853,7 @@
       "timestamp": "2026-12-31T10:01:25+00:00",
       "title_sv": "Gästkrönika: Summering av året",
       "title_en": "Gästkrönika: Summering av året",
-      "summary_sv": "Dags att sommaren gångna året med ett gästinlägg. Först och främst ska det handla om Ukraina, men även om varför gästinläggsfrekvensen har gått ner på senaste året.",
+      "summary_sv": "Dags att sommaren gångna året med ett gästinlägg. Först och främst ska det handla om Ukraina, men även om varför gästinläggsfrekvensen har gått ner på det senaste året.",
       "summary_en": "Dags att summera gångna året med ett gästinlägg. Först och främst ska det handla om Ukraina, men även om varför gästinläggsfrekvensen har gått ner på senaste året.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
@@ -3088,9 +3126,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
+        "ryssland",
         "usa",
         "uk",
-        "ryssland",
         "ukraina"
       ],
       "syfte": {
@@ -3164,9 +3202,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "eu",
-        "uk",
         "ryssland",
+        "uk",
+        "eu",
         "ukraina"
       ],
       "syfte": {
@@ -3347,7 +3385,7 @@
       "timestamp": "2026-12-31T06:45:42+00:00",
       "title_sv": "Torsdagsbriefing: Hur var det att rapportera om de största berättelserna 2026?",
       "title_en": "Thursday briefing: What was it like to report on the biggest stories of 2026?",
-      "summary_sv": "I dagens nyhetsbrev: Från sport till upplopp, krig till översvämningar, våra skribenter över hela världen ser tillbaka på händelserna som betydde mest i år och reflekterar över hur vi täckte dem God morgon. Jag vet att vi alla säger detta varje år, men det känns som att 2026 års nyhetscykel har varit särskilt obeveklig.",
+      "summary_sv": "I dagens nyhetsbrev: Från sport till upplopp, krig till översvämningar, våra skribenter över hela världen ser tillbaka på de händelser som betydde mest i år och reflekterar över hur vi täckte dem God morgon. Jag vet att vi alla säger detta varje år, men det känns som att 2026 års nyhetscykel har varit särskilt obeveklig.",
       "summary_en": "In today’s newsletter: ​From sport to riots, wars to floods, our writers across the world look back on the events that mattered most this year, and reflect on how we covered them Good morning. I know we all say this every year, but it does feel that 2026’s news cycle has been particularly relentless.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
@@ -3374,47 +3412,6 @@
       "arkiverad": false,
       "tags": [
         "Infrastruktur",
-        "Ukraina"
-      ]
-    },
-    {
-      "id": "evt-2026-12-31-264a50",
-      "date": "2026-12-31",
-      "timestamp": "2026-12-31T05:00:43+00:00",
-      "title_sv": "Kinesiska motorer driver en ny våg av ryska drönare, säger experter",
-      "title_en": "Chinese engines are powering new wave of Russian drones, experts say",
-      "summary_sv": "Många av de senaste jetdrivna drönarna som orsakar förödelse i Ukraina tycks inkludera kinesisk teknik med dubbla användningsområden. En ny generation jetdrivna drönare som orsakar förödelse i Ukraina drivs av motorer som mestadels kommer från Kina, enligt experter.",
-      "summary_en": "Many of latest jet-powered drones wreaking havoc in Ukraine appear to include Chinese dual-use technologies A new generation of jet-powered drones wreaking havoc on Ukraine are powered by engines that mostly come from China, according to experts.Russia’s latest model of attack drone can reach speeds of up to 370mph (600km/h), making it extremely...",
-      "location_name": "Ukraina (nationellt)",
-      "tidshorisont": "dagligen",
-      "geografiskt_omrade": "resten_av_varlden",
-      "parter_intressenter": [
-        "usa",
-        "uk",
-        "kina",
-        "ukraina",
-        "ryssland"
-      ],
-      "syfte": {
-        "kategori": "strategiskt_mal",
-        "beskrivning_sv": "Strategiskt mål: Slå ut civil energiförsörjning och vinterberedskap.",
-        "beskrivning_en": "Strategic goal: Incapacitate civilian heating and electrical resilience ahead of winter."
-      },
-      "egenskaper_anfallsmal": "energiproduktion",
-      "niva_vetskap_sannolikhet": {
-        "procent": 95,
-        "niva": "hog",
-        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
-        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
-      },
-      "effekt_maluppfyllnad": "delvis",
-      "kalla": "The Guardian (Ukraine)",
-      "kallurl": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
-      "kallkategori": "Internationellt nyhetsmedium",
-      "arkiverad": false,
-      "tags": [
-        "Drönare",
-        "Energi",
         "Ukraina"
       ]
     }
