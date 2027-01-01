@@ -1,7 +1,44 @@
 {
-  "last_updated": "2027-01-01T09:06:05.015767+00:00",
-  "total_active_events": 84,
+  "last_updated": "2027-01-01T09:35:49.193623+00:00",
+  "total_active_events": 83,
   "events": [
+    {
+      "id": "evt-2027-01-01-dcaadc",
+      "date": "2027-01-01",
+      "timestamp": "2027-01-01T11:23:00+02:00",
+      "title_sv": "Three people, including two children, killed in high-rise fire in Kyiv",
+      "title_en": "Three people, including two children, killed in high-rise fire in Kyiv",
+      "summary_sv": "Three people, including two children, were killed in a fire at a high-rise residential building in Kyiv's Darnytskyi district.",
+      "summary_en": "Three people, including two children, were killed in a fire at a high-rise residential building in Kyiv's Darnytskyi district.",
+      "location_name": "Kyjiv",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "akta_syfte",
+        "beskrivning_sv": "Äkta syfte: Terrorisering och psykologisk utmattning av civilbefolkningen i urbana områden.",
+        "beskrivning_en": "Underlying purpose: Psychological attrition and terrorizing the civilian urban populace."
+      },
+      "egenskaper_anfallsmal": "helt_civila",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-emergencies/4200887-three-people-including-two-children-killed-in-highrise-fire-in-kyiv.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": false,
+      "tags": [
+        "Civila mål",
+        "Kyjiv",
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2027-01-01-f5bb58",
       "date": "2027-01-01",
@@ -50,11 +87,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "usa",
-        "kina",
-        "ryssland",
         "uk",
-        "ukraina"
+        "usa",
+        "ukraina",
+        "ryssland",
+        "kina"
       ],
       "syfte": {
         "kategori": "operationellt_mal",
@@ -90,11 +127,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "usa",
-        "ryssland",
-        "eu",
         "uk",
-        "ukraina"
+        "usa",
+        "ukraina",
+        "ryssland",
+        "eu"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -118,6 +155,44 @@
       ]
     },
     {
+      "id": "evt-2027-01-01-a0af65",
+      "date": "2027-01-01",
+      "timestamp": "2027-01-01T10:20:00+02:00",
+      "title_sv": "Earthquake hits Odesa Oblast near Vylkove at depth of 12 km on Dec. 31",
+      "title_en": "Earthquake hits Odesa Oblast near Vylkove at depth of 12 km on Dec. 31",
+      "summary_sv": "A magnitude 3.0 earthquake struck Odesa Oblast's Izmail district on the evening of Dec. 31, registering as imperceptible to humans at a depth of 12 kilometers, Ukraine's Main Center of Special Monitoring reported.",
+      "summary_en": "A magnitude 3.0 earthquake struck Odesa Oblast's Izmail district on the evening of Dec. 31, registering as imperceptible to humans at a depth of 12 kilometers, Ukraine's Main Center of Special Monitoring reported.",
+      "location_name": "Odesa",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ukraina",
+        "uk"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "The New Voice of Ukraine",
+      "kallurl": "https://english.nv.ua/nation/earthquake-in-odesa-oblast-3-0-magnitude-tremors-recorded-in-vylkove-municipality-50672476.html",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": false,
+      "tags": [
+        "Infrastruktur",
+        "Odesa",
+        "Ukraina"
+      ]
+    },
+    {
       "id": "evt-2027-01-01-bcfb05",
       "date": "2027-01-01",
       "timestamp": "2027-01-01T10:03:00+02:00",
@@ -129,9 +204,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "usa",
         "ukraina",
-        "ryssland"
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -151,8 +226,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Cherson"
+        "Cherson",
+        "Ukraina"
       ]
     },
     {
@@ -167,9 +242,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "usa",
         "ukraina",
-        "ryssland"
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -206,9 +281,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "usa",
         "ukraina",
-        "ryssland"
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -244,10 +319,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "usa",
         "ukraina",
+        "ryssland",
         "uk",
-        "ryssland"
+        "usa"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -320,8 +395,8 @@
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
         "ukraina",
-        "uk",
-        "ryssland"
+        "ryssland",
+        "uk"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -342,8 +417,8 @@
       "arkiverad": false,
       "tags": [
         "Infrastruktur",
-        "Ukraina",
-        "Charkiv"
+        "Charkiv",
+        "Ukraina"
       ]
     },
     {
@@ -358,10 +433,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "usa",
         "ukraina",
+        "ryssland",
         "uk",
-        "ryssland"
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -467,10 +542,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "usa",
         "ukraina",
+        "ryssland",
         "uk",
-        "ryssland"
+        "usa"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -505,10 +580,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "usa",
         "ukraina",
+        "ryssland",
         "uk",
-        "ryssland"
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -543,10 +618,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "usa",
         "ukraina",
+        "ryssland",
         "uk",
-        "ryssland"
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -638,9 +713,9 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Energi",
+        "Kyjiv",
         "Ukraina",
-        "Kyjiv"
+        "Energi"
       ]
     },
     {
@@ -655,11 +730,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "usa",
-        "ryssland",
-        "eu",
         "uk",
-        "ukraina"
+        "usa",
+        "ukraina",
+        "ryssland",
+        "eu"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -733,10 +808,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
-        "usa",
         "ukraina",
+        "ryssland",
         "eu",
-        "ryssland"
+        "usa"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -810,10 +885,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "usa",
         "ukraina",
+        "ryssland",
         "uk",
-        "ryssland"
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -887,11 +962,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "usa",
-        "ryssland",
-        "eu",
         "uk",
-        "ukraina"
+        "usa",
+        "ukraina",
+        "ryssland",
+        "eu"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -912,8 +987,8 @@
       "arkiverad": false,
       "tags": [
         "Civila mål",
-        "Ukraina",
         "Kyjiv",
+        "Ukraina",
         "Drönare"
       ]
     },
@@ -929,10 +1004,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "usa",
         "ukraina",
+        "ryssland",
         "uk",
-        "ryssland"
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1004,9 +1079,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "usa",
         "ukraina",
-        "ryssland"
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1026,8 +1101,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Kyjiv"
+        "Kyjiv",
+        "Ukraina"
       ]
     },
     {
@@ -1099,8 +1174,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Charkiv"
+        "Charkiv",
+        "Ukraina"
       ]
     },
     {
@@ -1155,10 +1230,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "usa",
         "ukraina",
+        "ryssland",
         "uk",
-        "ryssland"
+        "usa"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1178,10 +1253,10 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Energi",
-        "Ukraina",
+        "Drönare",
         "Charkiv",
-        "Drönare"
+        "Ukraina",
+        "Energi"
       ]
     },
     {
@@ -1196,10 +1271,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "usa",
         "ukraina",
+        "ryssland",
         "uk",
-        "ryssland"
+        "usa"
       ],
       "syfte": {
         "kategori": "operationellt_mal",
@@ -1311,10 +1386,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "usa",
         "ukraina",
+        "ryssland",
         "uk",
-        "ryssland"
+        "usa"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -1458,10 +1533,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "usa",
         "ukraina",
+        "ryssland",
         "uk",
-        "ryssland"
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1496,10 +1571,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "usa",
         "ukraina",
+        "ryssland",
         "uk",
-        "ryssland"
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1650,10 +1725,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "usa",
         "ukraina",
         "uk",
-        "eu"
+        "eu",
+        "usa"
       ],
       "syfte": {
         "kategori": "operationellt_mal",
@@ -1763,10 +1838,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "usa",
         "ukraina",
+        "ryssland",
         "uk",
-        "ryssland"
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1915,10 +1990,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "usa",
         "ukraina",
+        "ryssland",
         "uk",
-        "ryssland"
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1993,10 +2068,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "usa",
         "ukraina",
+        "ryssland",
         "uk",
-        "ryssland"
+        "usa"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -2016,8 +2091,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Cherson"
+        "Cherson",
+        "Ukraina"
       ]
     },
     {
@@ -2219,10 +2294,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "usa",
         "ukraina",
         "uk",
-        "eu"
+        "eu",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2333,12 +2408,12 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
+        "uk",
         "usa",
-        "kina",
+        "ukraina",
         "ryssland",
         "eu",
-        "uk",
-        "ukraina"
+        "kina"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -2527,10 +2602,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "usa",
         "ukraina",
+        "ryssland",
         "uk",
-        "ryssland"
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2566,10 +2641,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "usa",
         "ukraina",
+        "ryssland",
         "uk",
-        "ryssland"
+        "usa"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -2590,8 +2665,8 @@
       "arkiverad": false,
       "tags": [
         "Civila mål",
-        "Ukraina",
         "Charkiv",
+        "Ukraina",
         "Drönare"
       ]
     },
@@ -2607,10 +2682,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "usa",
         "ukraina",
+        "ryssland",
         "uk",
-        "ryssland"
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2760,9 +2835,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "usa",
         "ukraina",
-        "ryssland"
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2782,8 +2857,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Zaporizjzja"
+        "Zaporizjzja",
+        "Ukraina"
       ]
     },
     {
@@ -2798,10 +2873,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "usa",
         "ukraina",
+        "ryssland",
         "uk",
-        "ryssland"
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2821,8 +2896,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Kyjiv"
+        "Kyjiv",
+        "Ukraina"
       ]
     },
     {
@@ -3057,132 +3132,6 @@
         "Krym",
         "Ukraina"
       ]
-    },
-    {
-      "id": "evt-2026-12-31-0e4449",
-      "date": "2026-12-31",
-      "timestamp": "2026-12-31T11:33:00+02:00",
-      "title_sv": "Ukrainas militärchef säger att de territoriella vinsterna 2026 översteg de tre föregående åren tillsammans",
-      "title_en": "Ukraine’s military chief says territorial gains in 2026 exceeded previous three years combined",
-      "summary_sv": "Ukrainska styrkor återtog kontrollen över mer territorium 2026 än under de tre föregående åren tillsammans, sade försvarsmaktens överbefälhavare Mykhailo Drapatyi i ett årsslutsmeddelande på Facebook den 31 december.",
-      "summary_en": "Ukrainian forces regained control of more territory in 2026 than in the previous three years combined, Armed Forces Commander-in-Chief Mykhailo Drapatyi said in a year-end message on Facebook on Dec. 31.",
-      "location_name": "Ukraina (nationellt)",
-      "tidshorisont": "dagligen",
-      "geografiskt_omrade": "fria_ukraina",
-      "parter_intressenter": [
-        "uk",
-        "usa",
-        "ukraina"
-      ],
-      "syfte": {
-        "kategori": "strategiskt_mal",
-        "beskrivning_sv": "Strategiskt mål: Konsolidera internationella allianser och försvarssamarbete.",
-        "beskrivning_en": "Strategic goal: Consolidate international alliances and security agreements."
-      },
-      "egenskaper_anfallsmal": "diplomatiskt_politiskt",
-      "niva_vetskap_sannolikhet": {
-        "procent": 95,
-        "niva": "hog",
-        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
-        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
-      },
-      "effekt_maluppfyllnad": "delvis",
-      "kalla": "The New Voice of Ukraine",
-      "kallurl": "https://english.nv.ua/nation/drapatyi-sums-up-2026-warns-of-new-challenges-in-winter-50672293.html",
-      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
-      "arkiverad": false,
-      "tags": [
-        "Ukraina"
-      ]
-    },
-    {
-      "id": "evt-2026-12-31-153efd",
-      "date": "2026-12-31",
-      "timestamp": "2026-12-31T11:30:00+02:00",
-      "title_sv": "Demokraterna vill att Steve Witkoff och Jared Kushner ska tas bort från Ukraina-förhandlingarna",
-      "title_en": "Democrats want Steve Witkoff and Jared Kushner removed from Ukraine talks",
-      "summary_sv": "USA:s demokrater siktar på att avlägsna sändebuden Steve Witkoff och Jared Kushner från fredssamtalen i Ukraina senast i mars, även om president Donald Trump inte har några planer på att ersätta dem, skrev RBC-Ukraine den 31 december med hänvisning till sina källor.",
-      "summary_en": "U.S. Democrats aim to remove envoys Steve Witkoff and Jared Kushner from Ukraine peace talks by March, though President Donald Trump has no plans to replace them, RBC-Ukraine wrote on Dec. 31, citing its sources.",
-      "location_name": "Ukraina (nationellt)",
-      "tidshorisont": "dagligen",
-      "geografiskt_omrade": "resten_av_varlden",
-      "parter_intressenter": [
-        "ukraina",
-        "usa",
-        "uk"
-      ],
-      "syfte": {
-        "kategori": "strategiskt_mal",
-        "beskrivning_sv": "Strategiskt mål: Konsolidera internationella allianser och försvarssamarbete.",
-        "beskrivning_en": "Strategic goal: Consolidate international alliances and security agreements."
-      },
-      "egenskaper_anfallsmal": "diplomatiskt_politiskt",
-      "niva_vetskap_sannolikhet": {
-        "procent": 95,
-        "niva": "hog",
-        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
-        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
-      },
-      "effekt_maluppfyllnad": "delvis",
-      "kalla": "The New Voice of Ukraine",
-      "kallurl": "https://english.nv.ua/nation/u-s-democrats-want-witkoff-kushner-out-of-ukraine-talks-media-reports-50672280.html",
-      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
-      "arkiverad": false,
-      "tags": [
-        "Ukraina"
-      ]
-    },
-    {
-      "id": "evt-2026-12-31-50f2a8",
-      "date": "2026-12-31",
-      "timestamp": "2026-12-31T11:23:00+02:00",
-      "title_sv": "Drapatyi i nyårstal: Ryssland kommer att förlora. Frågan är bara hur snart",
-      "title_en": "Drapatyi in New Year’s address: Russia will lose. The only question is how soon",
-      "summary_sv": "Ukraina har styrkan att besegra ryska inkräktare, och de kommer att förlora. Den enda frågan är hur snart vi kan få det att hända, har överbefälhavaren för Ukrainas väpnade styrkor generallöjtnant Mykhailo Drapatyi sagt.",
-      "summary_en": "Ukraine has the strength to defeat Russian invaders, and they will lose. The only question is how soon we can make that happen, Commander-in-Chief of the Armed Forces of Ukraine Lieutenant General Mykhailo Drapatyi has said.",
-      "location_name": "Ukraina (nationellt)",
-      "tidshorisont": "dagligen",
-      "geografiskt_omrade": "eu_ees",
-      "parter_intressenter": [
-        "eu",
-        "ukraina",
-        "uk",
-        "ryssland",
-        "usa"
-      ],
-      "syfte": {
-        "kategori": "strategiskt_mal",
-        "beskrivning_sv": "Strategiskt mål: Konsolidera internationella allianser och försvarssamarbete.",
-        "beskrivning_en": "Strategic goal: Consolidate international alliances and security agreements."
-      },
-      "egenskaper_anfallsmal": "diplomatiskt_politiskt",
-      "niva_vetskap_sannolikhet": {
-        "procent": 95,
-        "niva": "bekraftad",
-        "motivering_sv": "Bekräftad av 2 samstämmiga rapporter från Ukrinform samt räddningstjänsten DSNS.",
-        "motivering_en": "Confirmed by 2 corroborating reports from Ukrinform and official emergency services."
-      },
-      "effekt_maluppfyllnad": "delvis",
-      "kalla": "Ukrinform",
-      "kallurl": "https://www.ukrinform.net/rubric-society/4200602-drapatyi-in-new-years-address-russia-will-lose-the-only-question-is-how-soon.html",
-      "kallkategori": "Statlig nyhetsbyrå",
-      "arkiverad": false,
-      "tags": [
-        "Ukraina"
-      ],
-      "relaterade_kallor": [
-        {
-          "kalla": "Ukrinform",
-          "titel": "Drapatyi i nyårstal: Ryssland kommer att förlora. Frågan är bara hur snart",
-          "url": "https://www.ukrinform.net/rubric-society/4200602-drapatyi-in-new-years-address-russia-will-lose-the-only-question-is-how-soon.html"
-        },
-        {
-          "kalla": "Ukrinform",
-          "titel": "Drapatyi i nyårstal: Ryssland kommer att förlora. Frågan är bara hur snart",
-          "url": "https://www.ukrinform.net/rubric-ato/4200602-drapatyi-in-new-years-address-russia-will-lose-the-only-question-is-how-soon.html"
-        }
-      ],
-      "cluster_count": 2
     },
     {
       "id": "evt-2026-12-31-007233",
