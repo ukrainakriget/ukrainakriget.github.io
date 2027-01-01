@@ -1,7 +1,47 @@
 {
-  "total_archived_events": 11520,
-  "last_archived_rotation": "2027-01-01T20:33:06.536803+00:00",
+  "total_archived_events": 11521,
+  "last_archived_rotation": "2027-01-01T21:02:35.751409+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-31-27164a",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T22:45:25+02:00",
+      "title_sv": "Krigsuppdatering: 96 stridssammandrabbningar registrerade trots vapenvila, de flesta på Pokrovsk-axeln – Generalstab",
+      "title_en": "War update: 96 combat clashes recorded despite ceasefire, most on Pokrovsk axis – General Staff",
+      "summary_sv": "Trots vapenvilan registrerades 96 stridsförhandlingar mellan ukrainska och ryska styrkor den 31 december, med de tyngsta striderna rapporterade på Pokrovsk-axeln.",
+      "summary_en": "Despite the ceasefire, 96 combat engagements between Ukrainian and Russian forces were recorded on December 31, with the heaviest fighting reported on the Pokrovsk axis.",
+      "location_name": "Pokrovsk-sektorn",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ryssland",
+        "ukraina",
+        "usa",
+        "uk"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4200821-war-update-96-combat-clashes-recorded-despite-ceasefire-most-on-pokrovsk-axis-general-staff.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina",
+        "Pokrovsk",
+        "Infrastruktur"
+      ]
+    },
     {
       "id": "evt-2026-12-31-0bbbf0",
       "date": "2026-12-31",
@@ -314,9 +354,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
-        "ryssland",
         "uk",
+        "ryssland",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -581,9 +621,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
-        "ryssland",
         "uk",
+        "ryssland",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -604,9 +644,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
         "Drönare",
-        "Robotanfall"
+        "Robotanfall",
+        "Ukraina"
       ]
     },
     {
@@ -1151,12 +1191,12 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "eu",
-        "ryssland",
-        "ukraina",
-        "kina",
         "uk",
-        "usa"
+        "ryssland",
+        "usa",
+        "eu",
+        "ukraina",
+        "kina"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1176,9 +1216,9 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
         "Drönare",
-        "Robotanfall"
+        "Robotanfall",
+        "Ukraina"
       ]
     },
     {
@@ -1345,9 +1385,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
-        "ryssland",
         "uk",
+        "ryssland",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -1368,15 +1408,15 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Infrastruktur"
+        "Infrastruktur",
+        "Ukraina"
       ]
     },
     {
       "id": "evt-2026-12-31-8e9fb9",
       "date": "2026-12-31",
       "timestamp": "2026-12-31T14:08:27+00:00",
-      "title_sv": "Rysk drönare dödar barn i Charkiv den första heldagen av nyårsvapenvilan, säger borgmästaren. Timmar före pausen lämnade rysk beskjutning en nyfödd i kritiskt tillstånd i Cherson",
+      "title_sv": "Rysk drönare dödar barn i Charkiv den första hela dagen av nyårsvapenvilan, säger borgmästaren. Timmar före pausen lämnade rysk beskjutning en nyfödd i kritiskt tillstånd i Cherson",
       "title_en": "Russian drone kills child in Kharkiv on first full day of New Year truce, mayor says. Hours before the pause, Russian shelling left a newborn in critical condition in Kherson",
       "summary_sv": "Moskva gånger sina massattacker runt de korta semesterpauserna så att ukrainska civila inte får någon verklig lättnad, säger en amerikansk tankesmedja.",
       "summary_en": "Moscow times its mass strikes around the short holiday pauses so that Ukrainian civilians get no real relief, a US think tank says.",
@@ -1384,9 +1424,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ukraina",
-        "ryssland",
         "uk",
+        "ryssland",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -1407,10 +1447,10 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Civila mål",
+        "Drönare",
         "Charkiv",
-        "Drönare"
+        "Civila mål",
+        "Ukraina"
       ]
     },
     {
@@ -1425,9 +1465,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "ukraina",
-        "ryssland",
         "uk",
+        "ryssland",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -1448,10 +1488,10 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
         "Drönare",
         "Infrastruktur",
-        "Krym"
+        "Krym",
+        "Ukraina"
       ]
     },
     {
@@ -1578,8 +1618,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "ukraina",
         "ryssland",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -1600,8 +1640,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Zaporizjzja"
+        "Zaporizjzja",
+        "Ukraina"
       ]
     },
     {
@@ -1616,9 +1656,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
-        "ryssland",
         "uk",
+        "ryssland",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -1639,8 +1679,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Kyjiv"
+        "Kyjiv",
+        "Ukraina"
       ]
     },
     {
@@ -2162,14 +2202,14 @@
       "timestamp": "2026-12-31T10:01:25+00:00",
       "title_sv": "Gästkrönika: Summering av året",
       "title_en": "Gästkrönika: Summering av året",
-      "summary_sv": "Dags att sommaren gångna året med ett gästinlägg. Först och främst ska det handla om Ukraina, men även om varför gästinläggsfrekvensen har gått ner på det senaste året.",
+      "summary_sv": "Dags att sommaren gångna året med ett gästinlägg. Först och främst ska det handla om Ukraina, men även om varför gästinläggsfrekvensen har gått ner på senaste året.",
       "summary_en": "Dags att summera gångna året med ett gästinlägg. Först och främst ska det handla om Ukraina, men även om varför gästinläggsfrekvensen har gått ner på senaste året.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
