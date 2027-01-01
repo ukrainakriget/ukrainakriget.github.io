@@ -1,7 +1,45 @@
 {
-  "total_archived_events": 11452,
-  "last_archived_rotation": "2027-01-01T06:02:52.815431+00:00",
+  "total_archived_events": 11453,
+  "last_archived_rotation": "2027-01-01T06:32:06.072364+00:00",
   "events": [
+    {
+      "id": "evt-2026-12-31-bdb7ee",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T08:10:00+02:00",
+      "title_sv": "Rysslands dödsoffer i Ukraina har ökat med 1 933 under det senaste dygnet",
+      "title_en": "Russia’s war casualty toll in Ukraine up by 1,933 over past day",
+      "summary_sv": "Rysslands totala stridsförluster sedan början av sin fullskaliga invasion av Ukraina den 24 februari 2022 uppgick till cirka 1 715 077 personer per den 31 december 2026, inklusive 1 933 under det senaste dygnet.",
+      "summary_en": "Russia's total combat losses since the beginning of its full-scale invasion of Ukraine on February 24, 2022, stood at approximately 1,715,077 personnel as of December 31, 2026, including 1,933 over the past day.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ryssland",
+        "ukraina",
+        "usa",
+        "uk"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4200530-russias-war-casualty-toll-in-ukraine-up-by-1933-over-past-day.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2026-12-31-e4179e",
       "date": "2026-12-31",
@@ -203,10 +241,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
         "kina",
         "ryssland",
         "uk",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -227,9 +265,9 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Energi",
+        "Ukraina",
         "Drönare",
-        "Ukraina"
+        "Energi"
       ]
     },
     {
@@ -397,10 +435,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ukraina",
-        "ryssland",
         "eu",
+        "ryssland",
         "uk",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -421,11 +459,11 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
+        "Ukraina",
+        "Robotanfall",
         "Civila mål",
         "Drönare",
-        "Kyjiv",
-        "Ukraina",
-        "Robotanfall"
+        "Kyjiv"
       ]
     },
     {
@@ -512,9 +550,9 @@
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
         "ukraina",
-        "ryssland",
+        "usa",
         "uk",
-        "usa"
+        "ryssland"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -534,8 +572,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Drönare",
         "Ukraina",
+        "Drönare",
         "Robotanfall"
       ]
     },
