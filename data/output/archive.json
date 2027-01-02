@@ -1,7 +1,84 @@
 {
-  "total_archived_events": 11546,
-  "last_archived_rotation": "2027-01-02T08:04:59.372582+00:00",
+  "total_archived_events": 11548,
+  "last_archived_rotation": "2027-01-02T08:35:24.147809+00:00",
   "events": [
+    {
+      "id": "evt-2027-01-01-37a525",
+      "date": "2027-01-01",
+      "timestamp": "2027-01-01T10:29:00+02:00",
+      "title_sv": "EUCOM utvärderar Ukraina-Ryssland nyårs vapenvila",
+      "title_en": "EUCOM assesses Ukraine-Russia New Year’s Ceasefire",
+      "summary_sv": "U.S. European Command (EUCOM) säger att vapenvilan mellan Ukraina och Ryssland fortsätter att gälla, även om perioder av aktivitet har observerats längs kontaktlinjen.",
+      "summary_en": "The U.S. European Command (EUCOM) says the ceasefire between Ukraine and Russia remains in effect, although periods of activity have been observed along the line of contact.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "eu_ees",
+      "parter_intressenter": [
+        "eu",
+        "ryssland",
+        "usa",
+        "uk",
+        "ukraina"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "militara_resurser",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "Ukrinform",
+      "kallurl": "https://www.ukrinform.net/rubric-ato/4200868-eucom-assesses-ukrainerussia-new-years-ceasefire.html",
+      "kallkategori": "Statlig nyhetsbyrå",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina"
+      ]
+    },
+    {
+      "id": "evt-2027-01-01-a0af65",
+      "date": "2027-01-01",
+      "timestamp": "2027-01-01T10:20:00+02:00",
+      "title_sv": "Jordbävning drabbade Odesa Oblast nära Vylkove på ett djup av 12 km den 31 december",
+      "title_en": "Earthquake hits Odesa Oblast near Vylkove at depth of 12 km on Dec. 31",
+      "summary_sv": "En jordbävning med magnituden 3,0 drabbade Odesa Oblasts Izmail-distrikt på kvällen den 31 december och registrerades som omärklig för människor på ett djup av 12 kilometer, rapporterade Ukrainas huvudcentrum för specialövervakning.",
+      "summary_en": "A magnitude 3.0 earthquake struck Odesa Oblast's Izmail district on the evening of Dec. 31, registering as imperceptible to humans at a depth of 12 kilometers, Ukraine's Main Center of Special Monitoring reported.",
+      "location_name": "Odesa",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ukraina",
+        "uk"
+      ],
+      "syfte": {
+        "kategori": "taktiskt_mal",
+        "beskrivning_sv": "Taktiskt mål: Neka fienden manöverutrymme och stabilisera frontavsnittet.",
+        "beskrivning_en": "Tactical goal: Interdict hostile maneuver and secure key tactical strongpoints."
+      },
+      "egenskaper_anfallsmal": "civil_infrastruktur",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "The New Voice of Ukraine",
+      "kallurl": "https://english.nv.ua/nation/earthquake-in-odesa-oblast-3-0-magnitude-tremors-recorded-in-vylkove-municipality-50672476.html",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina",
+        "Infrastruktur",
+        "Odesa"
+      ]
+    },
     {
       "id": "evt-2027-01-01-bcfb05",
       "date": "2027-01-01",
@@ -694,9 +771,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ukraina",
         "eu",
         "ryssland",
+        "ukraina",
         "uk",
         "usa"
       ],
@@ -718,10 +795,10 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Drönare",
         "Kyjiv",
-        "Civila mål"
+        "Civila mål",
+        "Ukraina",
+        "Drönare"
       ]
     },
     {
@@ -962,9 +1039,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
         "uk",
         "ryssland",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -985,10 +1062,10 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
         "Energi",
-        "Drönare",
-        "Charkiv"
+        "Ukraina",
+        "Charkiv",
+        "Drönare"
       ]
     },
     {
