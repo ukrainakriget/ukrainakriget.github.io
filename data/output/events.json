@@ -1,7 +1,45 @@
 {
-  "last_updated": "2027-01-02T00:03:02.683738+00:00",
-  "total_active_events": 86,
+  "last_updated": "2027-01-02T00:13:50.453485+00:00",
+  "total_active_events": 88,
   "events": [
+    {
+      "id": "evt-2027-01-02-04942a",
+      "date": "2027-01-02",
+      "timestamp": "2027-01-02T01:55:00+02:00",
+      "title_sv": "Ukraina spårar ur Rysslands Donetsk-offensiv, ändrar krigets gång 2026 - ISW",
+      "title_en": "Ukraine derails Russia’s Donetsk offensive, shifts the course of war in 2026 — ISW",
+      "summary_sv": "Ukrainska styrkor förändrade i grunden krigets dynamik 2026, omintetgjorde Rysslands planerade kampanj för att erövra Donetsk oblast och förändrade mönstret för positionskrigföring som hade dominerat frontlinjerna sedan 2023, sa analytiker vid Institutet för studier av krig (ISW) i sin årsslutsbedömning den 31 december.",
+      "summary_en": "Ukrainian forces fundamentally changed the dynamics of the war in 2026, thwarting Russia’s planned campaign to seize Donetsk Oblast and altering the pattern of positional warfare that had dominated the front lines since 2023, analysts at the Institute for the Study of War (ISW) said in their year-end assessment on Dec. 31.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "ockuperade_ukraina",
+      "parter_intressenter": [
+        "uk",
+        "ukraina",
+        "ryssland",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "strategiskt_mal",
+        "beskrivning_sv": "Strategiskt mål: Konsolidera internationella allianser och försvarssamarbete.",
+        "beskrivning_en": "Strategic goal: Consolidate international alliances and security agreements."
+      },
+      "egenskaper_anfallsmal": "diplomatiskt_politiskt",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "delvis",
+      "kalla": "The New Voice of Ukraine",
+      "kallurl": "https://english.nv.ua/nation/ukraine-reshapes-war-in-2026-russia-would-need-60-plus-years-to-seize-rest-of-donetsk-oblast-isw-50672532.html",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": false,
+      "tags": [
+        "Ukraina"
+      ]
+    },
     {
       "id": "evt-2027-01-02-1a094e",
       "date": "2027-01-02",
@@ -14,8 +52,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -50,9 +88,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ukraina",
-        "eu",
         "usa",
+        "eu",
+        "ukraina",
         "ryssland"
       ],
       "syfte": {
@@ -74,8 +112,8 @@
       "arkiverad": false,
       "tags": [
         "Ukraina",
-        "Polen",
-        "Drönare"
+        "Drönare",
+        "Polen"
       ]
     },
     {
@@ -90,11 +128,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ukraina",
-        "uk",
-        "ryssland",
         "eu",
-        "usa"
+        "uk",
+        "usa",
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -119,10 +157,53 @@
       ]
     },
     {
+      "id": "evt-2027-01-02-c3815f",
+      "date": "2027-01-02",
+      "timestamp": "2027-01-02T00:12:06+00:00",
+      "title_sv": "Ukraina krigsgenomgång: Kyjiv och Moskva anklagar varandra för flera brott mot vapenvilan när nyårs vapenvila tar slut",
+      "title_en": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends",
+      "summary_sv": "US European Command erkänner aktivitet ⁠på kontaktlinjen men hyllar bristen på långdistansattacker som en \"anmärkningsvärd milstolpe\".",
+      "summary_en": "US European Command acknowledges activity ⁠on the line of contact but hails lack of long-range strikes as a ‘notable milestone.’",
+      "location_name": "Kyjiv",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "ryssland",
+      "parter_intressenter": [
+        "eu",
+        "uk",
+        "usa",
+        "ukraina",
+        "ryssland"
+      ],
+      "syfte": {
+        "kategori": "akta_syfte",
+        "beskrivning_sv": "Äkta syfte: Terrorisering och psykologisk utmattning av civilbefolkningen i urbana områden.",
+        "beskrivning_en": "Underlying purpose: Psychological attrition and terrorizing the civilian urban populace."
+      },
+      "egenskaper_anfallsmal": "helt_civila",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "The Guardian (Ukraine)",
+      "kallurl": "https://www.theguardian.com/world/2027/jan/02/ukraine-war-briefing-kyiv-and-moscow-accuse-each-other-of-multiple-ceasefire-violations-as-new-years-truce-ends",
+      "kallkategori": "Internationellt nyhetsmedium",
+      "arkiverad": false,
+      "tags": [
+        "Kyjiv",
+        "Drönare",
+        "Ukraina",
+        "Robotanfall",
+        "Civila mål"
+      ]
+    },
+    {
       "id": "evt-2027-01-01-02bf82",
       "date": "2027-01-01",
       "timestamp": "2027-01-01T23:48:00+02:00",
-      "title_sv": "Den ukrainska skelettföraren Heraskevych delar med sig av hjärtliga nyårsönskningar och ett festligt foto",
+      "title_sv": "Den ukrainska skelettracern Heraskevych delar med sig av hjärtliga nyårsönskningar och ett festligt foto",
       "title_en": "Ukrainian skeleton racer Heraskevych shares heartfelt New Year’s wishes and festive photo",
       "summary_sv": "Den ukrainske skelettföraren Vladyslav Heraskevych tilltalade sina följare på sociala medier.",
       "summary_en": "Ukrainian skeleton racer Vladyslav Heraskevych addressed his social media followers.",
@@ -130,8 +211,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -166,8 +247,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
-        "ukraina",
         "uk",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -188,8 +269,8 @@
       "kallkategori": "Statlig nyhetsbyrå",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Svarta"
+        "Svarta",
+        "Ukraina"
       ]
     },
     {
@@ -204,10 +285,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ukraina",
-        "usa",
         "uk",
-        "ryssland"
+        "ukraina",
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -227,15 +308,15 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Luftförsvar"
+        "Luftförsvar",
+        "Ukraina"
       ]
     },
     {
       "id": "evt-2027-01-01-936338",
       "date": "2027-01-01",
       "timestamp": "2027-01-01T23:00:00+00:00",
-      "title_sv": "Fyra flottor från Svarta havet möts i Istanbul när ryska drönareattacker träffar handelsfartyg",
+      "title_sv": "Fyra flottor från Svarta havet ska mötas i Istanbul när ryska drönareattacker träffar handelsfartyg",
       "title_en": "Four Black Sea navies to meet in Istanbul as Russian drone strikes hit merchant ships",
       "summary_sv": "Türkiye är värd för samtalen den 7 januari. Ryska attacker dödade 45 köpmanssjömän mellan juli och mitten av november, av en räkning.",
       "summary_en": "Türkiye is to host the 7 January talks. Russian attacks killed 45 merchant sailors between July and mid-November, by one count.",
@@ -243,8 +324,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ukrainas_granser",
       "parter_intressenter": [
-        "ukraina",
         "usa",
+        "ukraina",
         "ryssland"
       ],
       "syfte": {
@@ -265,8 +346,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
         "Svarta",
+        "Ukraina",
         "Drönare"
       ]
     },
@@ -282,10 +363,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
-        "usa",
         "uk",
-        "ryssland"
+        "ukraina",
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -306,8 +387,8 @@
       "arkiverad": false,
       "tags": [
         "Ukraina",
-        "Drönare",
-        "Infrastruktur"
+        "Infrastruktur",
+        "Drönare"
       ]
     },
     {
@@ -322,10 +403,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
-        "usa",
         "uk",
-        "ryssland"
+        "ukraina",
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -361,10 +442,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
-        "kina",
         "usa",
-        "ryssland"
+        "ukraina",
+        "ryssland",
+        "kina"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -385,15 +466,15 @@
       "arkiverad": false,
       "tags": [
         "Ukraina",
-        "Energi",
-        "Drönare"
+        "Drönare",
+        "Energi"
       ]
     },
     {
       "id": "evt-2027-01-01-41821e",
       "date": "2027-01-01",
       "timestamp": "2027-01-01T22:04:00+02:00",
-      "title_sv": "Hur mycket Rysslands massattacker kostar och om Ukraina kan störa produktionen av ballistiska missiler",
+      "title_sv": "Hur mycket kostar Rysslands massmissilattacker och om Ukraina kan störa produktionen av ballistiska missiler",
       "title_en": "How much Russia’s mass missile attacks cost and whether Ukraine can disrupt ballistic missile production",
       "summary_sv": "Mitt i en brist på Patriot-interceptorer har Ukraina börjat rikta in sig på ryska missilkomponenttillverkare med djupa attacker, vilket fick NV att tillsammans med experter utvärdera den potentiella effekten och när det kan bli uppenbart.",
       "summary_en": "Amid a shortage of Patriot interceptors, Ukraine has begun targeting Russian missile component manufacturers with deep strikes, prompting NV to assess with experts the potential impact and when it could become apparent.",
@@ -401,10 +482,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
-        "usa",
         "uk",
-        "ryssland"
+        "ukraina",
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -440,8 +521,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
-        "usa"
+        "usa",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -469,7 +550,7 @@
       "id": "evt-2027-01-01-4879ae",
       "date": "2027-01-01",
       "timestamp": "2027-01-01T21:43:00+02:00",
-      "title_sv": "Ukrenergo uppdaterar strömförsörjningsprognosen för 1 januari eftersom planerade avbrott påverkar flera ukrainska oblaster",
+      "title_sv": "Ukrenergo uppdaterar strömförsörjningsprognosen för den 1 januari eftersom planerade avbrott påverkar flera ukrainska oblaster",
       "title_en": "Ukrenergo updates power supply forecast for Jan. 1 as scheduled outages affect several Ukrainian oblasts",
       "summary_sv": "Schemalagda strömavbrott kommer att påverka hushåll och industrikonsumenter i flera ukrainska oblaster den 1 januari 2027, rapporterade Ukrainas nationella elnätsoperatör Ukrenergo.",
       "summary_en": "Scheduled power outages will affect households and industrial consumers in several Ukrainian oblasts on Jan. 1, 2027, Ukraine’s national power grid operator Ukrenergo reported.",
@@ -477,8 +558,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
         "uk",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -515,8 +596,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -588,8 +669,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
         "uk",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -626,10 +707,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
-        "usa",
         "uk",
-        "ryssland"
+        "ukraina",
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -701,9 +782,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ukraina",
+        "uk",
         "eu",
-        "uk"
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -738,10 +819,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ockuperade_ukraina",
       "parter_intressenter": [
-        "ukraina",
-        "usa",
         "uk",
-        "ryssland"
+        "ukraina",
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -777,9 +858,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ukraina",
-        "eu",
         "uk",
+        "eu",
+        "ukraina",
         "ryssland"
       ],
       "syfte": {
@@ -815,9 +896,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ukraina",
-        "eu",
         "uk",
+        "eu",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -854,11 +935,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ukraina",
-        "uk",
-        "ryssland",
         "eu",
-        "usa"
+        "uk",
+        "usa",
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -879,8 +960,8 @@
       "arkiverad": false,
       "tags": [
         "Ukraina",
-        "Kyjiv",
-        "Infrastruktur"
+        "Infrastruktur",
+        "Kyjiv"
       ]
     },
     {
@@ -947,8 +1028,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
         "uk",
+        "ukraina",
         "usa"
       ],
       "syfte": {
@@ -985,8 +1066,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
-        "usa"
+        "usa",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1021,10 +1102,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
-        "usa",
         "uk",
-        "ryssland"
+        "ukraina",
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1094,10 +1175,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
-        "usa",
         "uk",
-        "ryssland"
+        "ukraina",
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1170,11 +1251,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
         "uk",
-        "ryssland",
         "kina",
-        "usa"
+        "usa",
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1194,10 +1275,10 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": false,
       "tags": [
-        "Ukraina",
-        "Energi",
         "Luftförsvar",
-        "Drönare"
+        "Ukraina",
+        "Drönare",
+        "Energi"
       ]
     },
     {
@@ -1212,10 +1293,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
-        "usa",
         "uk",
-        "ryssland"
+        "ukraina",
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1361,11 +1442,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ukraina",
-        "uk",
-        "ryssland",
         "eu",
-        "usa"
+        "uk",
+        "usa",
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1476,10 +1557,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "fria_ukraina",
       "parter_intressenter": [
-        "ukraina",
-        "usa",
         "uk",
-        "ryssland"
+        "ukraina",
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1515,9 +1596,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ukraina",
-        "eu",
         "uk",
+        "eu",
+        "ukraina",
         "ryssland"
       ],
       "syfte": {
@@ -1591,9 +1672,9 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "eu_ees",
       "parter_intressenter": [
-        "ukraina",
+        "uk",
         "eu",
-        "uk"
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1665,10 +1746,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
-        "usa",
         "uk",
-        "ryssland"
+        "ukraina",
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1740,10 +1821,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ukraina",
-        "usa",
         "uk",
-        "ryssland"
+        "ukraina",
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -1928,10 +2009,10 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ukraina",
-        "usa",
         "uk",
-        "ryssland"
+        "ukraina",
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -1952,8 +2033,8 @@
       "arkiverad": false,
       "tags": [
         "Ukraina",
-        "Kyjiv",
-        "Infrastruktur"
+        "Infrastruktur",
+        "Kyjiv"
       ]
     },
     {
@@ -2043,8 +2124,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
-        "uk"
+        "uk",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2399,8 +2480,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ukraina",
-        "usa"
+        "usa",
+        "ukraina"
       ],
       "syfte": {
         "kategori": "taktiskt_mal",
@@ -2698,16 +2779,16 @@
       "timestamp": "2027-01-01T09:00:00+00:00",
       "title_sv": "Nyårsvapenvila stoppar långväga attacker mot Ukraina men inte strider vid fronten, och sex civila har dött",
       "title_en": "New Year truce halts long-range strikes on Ukraine but not fighting at the front, and six civilians have died",
-      "summary_sv": "Amerikanska övervakare rapporterade inga långdistansattacker, men Ukraina har räknat till 5 726 ryska överträdelser av vapenvilan sedan pausen började.",
+      "summary_sv": "Amerikanska övervakare rapporterade inga långväga attacker, men Ukraina har räknat 5 726 ryska överträdelser av vapenvilan sedan pausen började.",
       "summary_en": "US monitors reported no long-range strikes, but Ukraine has counted 5,726 Russian ceasefire violations since the pause began.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "resten_av_varlden",
       "parter_intressenter": [
-        "ukraina",
-        "usa",
         "uk",
-        "ryssland"
+        "ukraina",
+        "ryssland",
+        "usa"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -2779,8 +2860,8 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ukraina",
         "uk",
+        "ukraina",
         "ryssland"
       ],
       "syfte": {
@@ -2802,8 +2883,8 @@
       "arkiverad": false,
       "tags": [
         "Ukraina",
-        "Charkiv",
-        "Infrastruktur"
+        "Infrastruktur",
+        "Charkiv"
       ]
     },
     {
@@ -3270,11 +3351,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ukraina",
-        "uk",
-        "ryssland",
         "eu",
-        "usa"
+        "uk",
+        "usa",
+        "ukraina",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -3296,8 +3377,8 @@
       "tags": [
         "Ukraina",
         "Kyjiv",
-        "Civila mål",
-        "Drönare"
+        "Drönare",
+        "Civila mål"
       ]
     }
   ],
