@@ -1,7 +1,46 @@
 {
-  "total_archived_events": 11552,
-  "last_archived_rotation": "2027-01-02T09:03:53.010529+00:00",
+  "total_archived_events": 11553,
+  "last_archived_rotation": "2027-01-02T09:32:55.994219+00:00",
   "events": [
+    {
+      "id": "evt-2027-01-01-a2af9e",
+      "date": "2027-01-01",
+      "timestamp": "2027-01-01T11:25:00+02:00",
+      "title_sv": "Six civilians killed as Russia breaches New Year ceasefire nearly 6,000 times",
+      "title_en": "Six civilians killed as Russia breaches New Year ceasefire nearly 6,000 times",
+      "summary_sv": "Russian forces violated the New Year ceasefire 5,726 times, killing six civilians and injuring 15 others, Ukraine’s General Staff reported on Jan. 1.",
+      "summary_en": "Russian forces violated the New Year ceasefire 5,726 times, killing six civilians and injuring 15 others, Ukraine’s General Staff reported on Jan. 1.",
+      "location_name": "Ukraina (nationellt)",
+      "tidshorisont": "dagligen",
+      "geografiskt_omrade": "fria_ukraina",
+      "parter_intressenter": [
+        "ryssland",
+        "uk",
+        "ukraina",
+        "usa"
+      ],
+      "syfte": {
+        "kategori": "akta_syfte",
+        "beskrivning_sv": "Äkta syfte: Terrorisering och psykologisk utmattning av civilbefolkningen i urbana områden.",
+        "beskrivning_en": "Underlying purpose: Psychological attrition and terrorizing the civilian urban populace."
+      },
+      "egenskaper_anfallsmal": "helt_civila",
+      "niva_vetskap_sannolikhet": {
+        "procent": 95,
+        "niva": "hog",
+        "motivering_sv": "Hög trovärdighet: Verifierad via officiella ukrainska myndigheter, räddningstjänsten DSNS och etablerade nyhetsbyråer.",
+        "motivering_en": "High confidence: Corroborated by official Ukrainian emergency services (DSNS) and international wire agencies."
+      },
+      "effekt_maluppfyllnad": "fullbordad",
+      "kalla": "The New Voice of Ukraine",
+      "kallurl": "https://english.nv.ua/russian-war/russia-violates-new-year-ceasefire-more-than-5-700-times-ukraine-s-general-staff-says-50672469.html",
+      "kallkategori": "Oberoende ukrainskt nyhetsmedium",
+      "arkiverad": true,
+      "tags": [
+        "Ukraina",
+        "Civila mål"
+      ]
+    },
     {
       "id": "evt-2027-01-01-f5bb58",
       "date": "2027-01-01",
@@ -276,7 +315,7 @@
       "timestamp": "2027-01-01T09:00:00+00:00",
       "title_sv": "Nyårsvapenvila stoppar långväga attacker mot Ukraina men inte strider vid fronten, och sex civila har dött",
       "title_en": "New Year truce halts long-range strikes on Ukraine but not fighting at the front, and six civilians have died",
-      "summary_sv": "Amerikanska övervakare rapporterade inga långväga attacker, men Ukraina har räknat 5 726 ryska överträdelser av vapenvilan sedan pausen började.",
+      "summary_sv": "Amerikanska övervakare rapporterade inga långdistansattacker, men Ukraina har räknat till 5 726 ryska överträdelser av vapenvilan sedan pausen började.",
       "summary_en": "US monitors reported no long-range strikes, but Ukraine has counted 5,726 Russian ceasefire violations since the pause began.",
       "location_name": "Ukraina (nationellt)",
       "tidshorisont": "dagligen",
@@ -284,8 +323,8 @@
       "parter_intressenter": [
         "ryssland",
         "ukraina",
-        "uk",
-        "usa"
+        "usa",
+        "uk"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -305,8 +344,8 @@
       "kallkategori": "Oberoende ukrainskt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Ukraina",
-        "Civila mål"
+        "Civila mål",
+        "Ukraina"
       ]
     },
     {
@@ -925,11 +964,11 @@
       "tidshorisont": "dagligen",
       "geografiskt_omrade": "ryssland",
       "parter_intressenter": [
-        "ryssland",
-        "eu",
         "uk",
         "usa",
-        "ukraina"
+        "ukraina",
+        "eu",
+        "ryssland"
       ],
       "syfte": {
         "kategori": "akta_syfte",
@@ -949,10 +988,10 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Drönare",
+        "Civila mål",
         "Kyjiv",
-        "Ukraina",
-        "Civila mål"
+        "Drönare",
+        "Ukraina"
       ]
     },
     {
@@ -1195,8 +1234,8 @@
       "parter_intressenter": [
         "ryssland",
         "ukraina",
-        "uk",
-        "usa"
+        "usa",
+        "uk"
       ],
       "syfte": {
         "kategori": "strategiskt_mal",
@@ -1216,8 +1255,8 @@
       "kallkategori": "Internationellt nyhetsmedium",
       "arkiverad": true,
       "tags": [
-        "Drönare",
         "Energi",
+        "Drönare",
         "Ukraina",
         "Charkiv"
       ]
